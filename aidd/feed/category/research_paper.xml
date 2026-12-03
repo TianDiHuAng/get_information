@@ -5,67 +5,67 @@
 <link>http://10.4.2.231:8124/</link>
 <description>按结构化分类过滤：research_paper</description>
 <language>zh-CN</language>
-<lastBuildDate>Tue, 24 Nov 2026 03:05:52 +0000</lastBuildDate>
+<lastBuildDate>Thu, 03 Dec 2026 04:52:48 +0000</lastBuildDate>
 <atom:link href="http://10.4.2.231:8124/feed/category/research_paper.xml" rel="self" type="application/rss+xml"/>
 <item>
-<title>STAT+：Kymera Therapeutics湿疹中期试验成功，挑战Dupixent（3 篇报道）</title>
-<link>https://www.statnews.com/2026/11/23/kymera-therapeutics-eczema-trial-success-potential-dupixent-rival</link>
-<guid isPermaLink="true">https://www.statnews.com/2026/11/23/kymera-therapeutics-eczema-trial-success-potential-dupixent-rival</guid>
-<pubDate>Mon, 23 Nov 2026 12:00:00 +0000</pubDate>
-<description>Kymera Therapeutics周一宣布，其试验性疗法能有效且安全地治疗湿疹患者皮肤瘙痒和炎症。</description>
+<title>生物工艺搅拌桨的平均性能会掩盖局部热点</title>
+<link>https://www.genengnews.com/topics/bioprocessing/bioprocess-impeller-performance-averages-hide-hot-spots</link>
+<guid isPermaLink="true">https://www.genengnews.com/topics/bioprocessing/bioprocess-impeller-performance-averages-hide-hot-spots</guid>
+<pubDate>Wed, 02 Dec 2026 17:00:50 +0000</pubDate>
+<description>生物反应器放大影响搅拌桨性能，因此工程师应考虑搅拌桨类型、位置和配置。研究报告指出，最低平均剪切……</description>
 <category>research_paper</category>
-<source>stat</source>
+<source>gen</source>
 </item>
 <item>
-<title>仅基于拓扑的局部网络对齐（第二部分）：DijSLA——用于跨物种GO注释预测的随机贪心扩展</title>
-<link>https://arxiv.org/abs/2611.26926</link>
-<guid isPermaLink="true">https://arxiv.org/abs/2611.26926</guid>
-<pubDate>Mon, 23 Nov 2026 05:00:00 +0000</pubDate>
-<description>序列相似性长期以来一直是蛋白质功能预测的重要信号，而网络拓扑的预测价值……</description>
+<title>聚乙二醇化聚乙烯亚胺包覆的载甲氨蝶呤介孔二氧化硅纳米载体肺部递送治疗肺癌</title>
+<link>https://www.nature.com/articles/s41598-026-76705-4</link>
+<guid isPermaLink="true">https://www.nature.com/articles/s41598-026-76705-4</guid>
+<pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+<description></description>
+<category>research_paper</category>
+<source>nature_drugdisc_aidd</source>
+</item>
+<item>
+<title>OpenNeuroPD：利用解耦表示与保形弃答，对帕金森病进行不确定性感知鉴别诊断</title>
+<link>https://arxiv.org/abs/2612.00401</link>
+<guid isPermaLink="true">https://arxiv.org/abs/2612.00401</guid>
+<pubDate>Wed, 02 Dec 2026 05:00:00 +0000</pubDate>
+<description>血液转录组特征可区分特发性帕金森病与健康对照，但最大规模研究的诊断结果……</description>
 <category>research_paper</category>
 <source>arxiv_qbio</source>
 </item>
 <item>
-<title>人工智能辅助设计具有定制二级结构基序的肽</title>
-<link>https://pubmed.ncbi.nlm.nih.gov/43070950</link>
-<guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43070950</guid>
-<pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
-<description>《化学信息与建模杂志》刊载。蛋白质的氨基酸序列决定其折叠结构及功能。研究探讨利用人工智能设计具有定制二级结构基序、且采用精简氨基酸字母表的肽。</description>
+<title>大语言模型评估试验方案中的临床药理学：利福平概念验证</title>
+<link>https://pubmed.ncbi.nlm.nih.gov/43120221</link>
+<guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43120221</guid>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+<description>研究使用ChatGPT分析NCT02153528开放标签随机试验方案，考察大语言模型能否提取和评估其中的临床药理学内容。</description>
 <category>research_paper</category>
-<source>pubmed_jcim</source>
+<source>pubmed_aidd_llm</source>
 </item>
 <item>
-<title>环糊精结合常数的三级噪声下限及其对描述符预测的意义</title>
-<link>https://pubmed.ncbi.nlm.nih.gov/43070958</link>
-<guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43070958</guid>
-<pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
-<description>环糊精包合常数的回归和机器学习模型常报告接近0.9的交叉验证Q²，但训练数据汇编结果的可重复性尚未量化。研究对其进行三级噪声下限量化。</description>
+<title>药物不良反应AI审查与WHO-UMC评估：药师对照验证及结构化偏倚分析</title>
+<link>https://pubmed.ncbi.nlm.nih.gov/43123255</link>
+<guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43123255</guid>
+<pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+<description>研究验证了执行型AI智能体自动审查药物不良反应报告并按WHO-UMC标准评估因果关系的能力，与临床药师直接比较，并分析偏倚。</description>
 <category>research_paper</category>
-<source>pubmed_jcim</source>
+<source>pubmed_aidd_llm</source>
 </item>
 <item>
-<title>Kymera的STAT6降解剂在特应性皮炎中期试验达标</title>
-<link>https://endpoints.news/kymeras-stat6-degrader-clears-mid-stage-test-in-atopic-dermatitis</link>
-<guid isPermaLink="true">https://endpoints.news/kymeras-stat6-degrader-clears-mid-stage-test-in-atopic-dermatitis</guid>
-<pubDate>Mon, 23 Nov 2026 12:00:56 +0000</pubDate>
-<description>Kymera Therapeutics计划明年开展口服湿疹药物的3期试验。该药在中期研究中的结果超过华尔街的成功预期。</description>
+<title>J&amp;J口服药Icotyde有望用于克罗恩病</title>
+<link>https://www.biopharmadive.com/news/johnson-jnj-icotyde-crohns-disease-study-results/876034</link>
+<guid isPermaLink="true">https://www.biopharmadive.com/news/johnson-jnj-icotyde-crohns-disease-study-results/876034</guid>
+<pubDate>Tue, 01 Dec 2026 23:15:00 +0000</pubDate>
+<description>新研究显示，Icotyde治疗克罗恩病的疗效可能与注射用生物制剂相当。J&amp;J预计该药年销售额将超过100亿美元。</description>
 <category>research_paper</category>
-<source>endpoints</source>
+<source>biopharmadive</source>
 </item>
 <item>
-<title>残基接触能统计分析揭示离子通道折叠决定因素</title>
-<link>https://journals.plos.org/ploscompbiol/article/asset?id=10.1371%2Fjournal.pcbi.1014990.XML</link>
-<guid isPermaLink="true">https://journals.plos.org/ploscompbiol/article/asset?id=10.1371%2Fjournal.pcbi.1014990.XML</guid>
-<pubDate>Mon, 23 Nov 2026 14:00:00 +0000</pubDate>
-<description>研究分析四聚体和假四聚体阳离子通道的残基接触能，探讨其折叠决定因素。这些通道是多种药物和毒素的靶点。</description>
-<category>research_paper</category>
-<source>plos_compbiol</source>
-</item>
-<item>
-<title>苯并氧硼杂环靶向CPSF3并通过SUMO依赖途径使其降解</title>
-<link>https://www.nature.com/articles/s41467-026-79400-0</link>
-<guid isPermaLink="true">https://www.nature.com/articles/s41467-026-79400-0</guid>
-<pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
+<title>环磷酰胺化疗引发卵巢毒性早期p53调控的细胞毒性基因表达变化</title>
+<link>https://www.nature.com/articles/s41420-026-03406-2</link>
+<guid isPermaLink="true">https://www.nature.com/articles/s41420-026-03406-2</guid>
+<pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
 <description></description>
 <category>research_paper</category>
 <source>nature_drugdisc_aidd</source>

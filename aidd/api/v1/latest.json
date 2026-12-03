@@ -1,253 +1,30 @@
 {
  "version": "1",
- "generated_at": "2026-11-24T10:45:57+08:00",
- "count": 101,
+ "generated_at": "2026-12-03T12:50:58+08:00",
+ "count": 164,
  "items": [
   {
-   "title": "仅基于拓扑的局部网络对齐（第二部分）：DijSLA——用于跨物种GO注释预测的随机贪心扩展",
-   "url": "https://arxiv.org/abs/2611.26926",
-   "source": "arxiv_qbio",
-   "layer": "primary",
-   "region": "overseas",
-   "published": "2026-11-23T05:00:00+00:00",
-   "summary": "序列相似性长期以来一直是蛋白质功能预测的重要信号，而网络拓扑的预测价值……",
-   "score": 70.2,
-   "attention": null,
-   "structure": {
-    "category": "research_paper",
-    "tags": [],
-    "subjects": [],
-    "scope": "single"
-   },
-   "event": {
-    "id": null,
-    "size": 1,
-    "sources": 1,
-    "heat": 0.0,
-    "representative": true
-   }
-  },
-  {
-   "title": "肢带型肌营养不良迎来首款FDA批准药物",
-   "url": "https://www.statnews.com/2026/11/23/fda-approves-bridgebio-lgmd-drug-welgemda",
-   "source": "stat",
-   "layer": "primary",
-   "region": "overseas",
-   "published": "2026-11-23T21:23:42+00:00",
-   "summary": "长期被忽视的一种肌营养不良症终于有了首款药物，预计每年可为BridgeBio带来10亿美元收入。",
-   "score": 71.1,
-   "attention": {
-    "score": 68,
-    "threshold": 36,
-    "selected": true,
-    "itype": "regulatory",
-    "axes": {
-     "sig": 7.5,
-     "nov": 5.5,
-     "cred": 7.0,
-     "reson": 6.5,
-     "act": 2.0
-    },
-    "reason": "FDA 首次批准 LGMD 2i/R9 治疗药物，是罕见病领域的重要监管与商业化里程碑；材料明确给出适用亚型、患者规模和"
-   },
-   "structure": {
-    "category": "industry_event",
-    "tags": [
-     "医疗",
-     "价格"
-    ],
-    "subjects": [
-     "BridgeBio",
-     "美国食品药品监督管理局"
-    ],
-    "scope": "single"
-   },
-   "event": {
-    "id": 1,
-    "size": 2,
-    "sources": 2,
-    "heat": 1.65,
-    "representative": false
-   }
-  },
-  {
-   "title": "Capricor的杜氏肌营养不良细胞疗法再次遭FDA拒绝",
-   "url": "https://www.manufacturingchemist.com/capricor-second-fda-rejection-duchenne-cell-therapy-trial-data",
+   "title": "Shionogi拟斥资15.5亿美元收购F2G",
+   "url": "https://www.manufacturingchemist.com/shionogi-acquire-f2g-1-55bn-deal-olorofim-antifungal",
    "source": "manufacturingchemist",
    "layer": "broad",
    "region": "overseas",
-   "published": "2026-11-23T11:21:00+00:00",
-   "summary": "FDA第二次就deramiocel发出完整回应函，指出关键HOPE-3研究存在严重的临床试验数据完整性缺陷。",
-   "score": 68.5,
+   "published": "2026-12-01T12:16:00+00:00",
+   "summary": "首付款8亿美元。交易将纳入同类首创的在研口服抗真菌药olorofim，该药在侵袭性曲霉病Ⅲ期OASIS试验中达到非劣效性终点。",
+   "score": 66.7,
    "attention": {
-    "score": 68,
-    "threshold": 46,
-    "selected": true,
-    "itype": "regulatory",
-    "axes": {
-     "sig": 7.0,
-     "nov": 6.0,
-     "cred": 7.0,
-     "reson": 7.0,
-     "act": 2.0
-    },
-    "reason": "FDA 第二次拒批并指出关键 III 期试验存在无法事后补救的数据完整性问题，显著影响该疗法的审批前景，也为临床证据可信"
-   },
-   "structure": {
-    "category": "industry_event",
-    "tags": [
-     "医疗"
-    ],
-    "subjects": [
-     "Capricor Therapeutics",
-     "美国食品药品监督管理局"
-    ],
-    "scope": "single"
-   },
-   "event": {
-    "id": 2,
-    "size": 4,
-    "sources": 2,
-    "heat": 1.45,
-    "representative": false
-   }
-  },
-  {
-   "title": "BCR-MERFISH揭示抗体生成细胞的多样性与空间分布",
-   "url": "https://www.genengnews.com/topics/omics/bcr-merfish-reveals-diversity-and-spatial-organization-of-antibody-producing-cells",
-   "source": "gen",
-   "layer": "primary",
-   "region": "overseas",
-   "published": "2026-11-23T21:12:59+00:00",
-   "summary": "BCR-MERFISH是一种新型成像技术，可绘制组织中抗体生成免疫细胞的分布与多样性，为研究免疫反应和炎症提供信息。",
-   "score": 66.9,
-   "attention": {
-    "score": 65,
-    "threshold": 36,
-    "selected": true,
-    "itype": "research_paper",
-    "axes": {
-     "sig": 5.0,
-     "nov": 7.5,
-     "cred": 8.0,
-     "reson": 6.0,
-     "act": 4.0
-    },
-    "reason": "Nature Methods论文以小鼠肠道超过30万细胞、434个浆细胞群的实测展示了BCR-MERFISH对抗体细胞克"
-   },
-   "structure": {
-    "category": "research_paper",
-    "tags": [
-     "医疗"
-    ],
-    "subjects": [
-     "Boston Children’s Hospital"
-    ],
-    "scope": "single"
-   },
-   "event": {
-    "id": null,
-    "size": 1,
-    "sources": 1,
-    "heat": 0.0,
-    "representative": true
-   }
-  },
-  {
-   "title": "STAT+：Kymera Therapeutics湿疹中期试验成功，挑战Dupixent",
-   "url": "https://www.statnews.com/2026/11/23/kymera-therapeutics-eczema-trial-success-potential-dupixent-rival",
-   "source": "stat",
-   "layer": "primary",
-   "region": "overseas",
-   "published": "2026-11-23T12:00:00+00:00",
-   "summary": "Kymera Therapeutics周一宣布，其试验性疗法能有效且安全地治疗湿疹患者皮肤瘙痒和炎症。",
-   "score": 66.4,
-   "attention": {
-    "score": 65,
-    "threshold": 36,
-    "selected": true,
-    "itype": "clinical_data",
-    "axes": {
-     "sig": 7.0,
-     "nov": 6.0,
-     "cred": 6.0,
-     "reson": 7.0,
-     "act": 2.0
-    },
-    "reason": "II期在三种剂量下均达主要及次要终点，并报告疗效和安全性数字，是重要临床信号；但材料未给样本量且主要依据公司公告，证据强"
-   },
-   "structure": {
-    "category": "research_paper",
-    "tags": [
-     "医疗"
-    ],
-    "subjects": [
-     "Kymera Therapeutics"
-    ],
-    "scope": "single"
-   },
-   "event": {
-    "id": 4,
-    "size": 3,
-    "sources": 2,
-    "heat": 1.407,
-    "representative": true
-   }
-  },
-  {
-   "title": "STAT+：新生物技术公司拟开发下一代多发性骨髓瘤CAR-T疗法",
-   "url": "https://www.statnews.com/2026/11/23/caronilex-dual-targeting-car-t-overcomes-myeloma-resistance",
-   "source": "stat",
-   "layer": "primary",
-   "region": "overseas",
-   "published": "2026-11-23T09:30:00+00:00",
-   "summary": "多发性骨髓瘤常会复发。一种新型CAR-T疗法计划增加一个靶点，以避开肿瘤。",
-   "score": 66.3,
-   "attention": {
-    "score": 65,
-    "threshold": 36,
-    "selected": true,
-    "itype": "clinical_data",
-    "axes": {
-     "sig": 7.0,
-     "nov": 6.0,
-     "cred": 6.0,
-     "reson": 7.0,
-     "act": 2.0
-    },
-    "reason": "早期试验报告 TriPRIL 在 15 名复发或难治性多发性骨髓瘤患者中有 12 名出现癌症迹象减少或消失，且不少人既往"
-   },
-   "structure": null,
-   "event": {
-    "id": null,
-    "size": 1,
-    "sources": 1,
-    "heat": 0.0,
-    "representative": true
-   }
-  },
-  {
-   "title": "Lilly acquires LoQus23 for up to $725m to advance Huntington’s disease drug",
-   "url": "https://www.manufacturingchemist.com/lilly-acquires-loqus23-725m-huntington-s-disease-drug",
-   "source": "manufacturingchemist",
-   "layer": "broad",
-   "region": "overseas",
-   "published": "2026-11-23T10:55:00+00:00",
-   "summary": "The acquisition gives Eli Lilly control of LQT-23, a preclinical oral MSH3 inhibitor designed to slow disease-associated DNA repeat expansion, with clinical development preparation",
-   "score": 64.6,
-   "attention": {
-    "score": 65,
+    "score": 70,
     "threshold": 46,
     "selected": true,
     "itype": "industry_event",
     "axes": {
-     "sig": 7.0,
-     "nov": 5.0,
-     "cred": 5.5,
-     "reson": 7.0,
-     "act": 2.0
+     "sig": 8.0,
+     "nov": 6.0,
+     "cred": 6.0,
+     "reson": 7.5,
+     "act": 1.5
     },
-    "reason": "礼来以最高7.25亿美元收购LoQus23及其临床前口服MSH3抑制剂，体现对亨廷顿病DNA重复扩增路线的实质押注，但尚"
+    "reason": "1.55亿美元级交易及III期达到非劣效终点，使首创口服抗真菌药进入关键商业化阶段，但摘要未提供试验样本量和具体数据。"
    },
    "structure": {
     "category": "industry_event",
@@ -255,129 +32,49 @@
      "医疗"
     ],
     "subjects": [
-     "Eli Lilly",
-     "LoQus23"
+     "Shionogi",
+     "F2G"
     ],
     "scope": "single"
    },
    "event": {
-    "id": 5,
-    "size": 3,
-    "sources": 3,
-    "heat": 1.968,
-    "representative": false
-   }
-  },
-  {
-   "title": "环糊精结合常数的三级噪声下限及其对描述符预测的意义",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43070958",
-   "source": "pubmed_jcim",
-   "layer": "primary",
-   "region": "overseas",
-   "published": "2026-11-23",
-   "summary": "环糊精包合常数的回归和机器学习模型常报告接近0.9的交叉验证Q²，但训练数据汇编结果的可重复性尚未量化。研究对其进行三级噪声下限量化。",
-   "score": 64.3,
-   "attention": null,
-   "structure": {
-    "category": "research_paper",
-    "tags": [],
-    "subjects": [],
-    "scope": "single"
-   },
-   "event": {
-    "id": null,
-    "size": 1,
-    "sources": 1,
-    "heat": 0.0,
-    "representative": true
-   }
-  },
-  {
-   "title": "人工智能辅助设计具有定制二级结构基序的肽",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43070950",
-   "source": "pubmed_jcim",
-   "layer": "primary",
-   "region": "overseas",
-   "published": "2026-11-23",
-   "summary": "《化学信息与建模杂志》刊载。蛋白质的氨基酸序列决定其折叠结构及功能。研究探讨利用人工智能设计具有定制二级结构基序、且采用精简氨基酸字母表的肽。",
-   "score": 64.3,
-   "attention": null,
-   "structure": {
-    "category": "research_paper",
-    "tags": [],
-    "subjects": [],
-    "scope": "single"
-   },
-   "event": {
-    "id": null,
-    "size": 1,
-    "sources": 1,
-    "heat": 0.0,
-    "representative": true
-   }
-  },
-  {
-   "title": "STAT+：Medicare预计第三轮药价谈判可节省92亿美元",
-   "url": "https://www.statnews.com/2026/11/23/medicare-drug-price-negotiations-announcement-third-round",
-   "source": "stat",
-   "layer": "primary",
-   "region": "overseas",
-   "published": "2026-11-24T00:19:48+00:00",
-   "summary": "特朗普政府称，由于药价谈判，联邦政府明年通过Medicare采购药物预计可节省92亿美元。",
-   "score": 65.5,
-   "attention": {
-    "score": 63,
-    "threshold": 36,
-    "selected": true,
-    "itype": "regulatory",
-    "axes": {
-     "sig": 6.5,
-     "nov": 5.5,
-     "cred": 6.0,
-     "reson": 7.0,
-     "act": 3.5
-    },
-    "reason": "第三轮 Medicare 药价谈判首次纳入 Part B 医生诊疗用药，并披露预计节省 92 亿美元，显示美国支付端对药"
-   },
-   "structure": null,
-   "event": {
-    "id": 3,
+    "id": 8,
     "size": 2,
     "sources": 2,
-    "heat": 1.865,
+    "heat": 0.667,
     "representative": true
    }
   },
   {
-   "title": "EU approves olezarsen for broader severe sHTG population",
-   "url": "https://pharmafile.com/news/eu-approves-olezarsen-for-broader-severe-shtg-population",
-   "source": "pharmafile",
-   "layer": "broad",
-   "region": "overseas",
-   "published": "2026-11-23T09:00:00+00:00",
-   "summary": "The European Commission has approved olezarsen (Tryngolza) as an adjunct to diet and other lipid-lowering therapies for adults with severe hypertriglyceridaemia (sHTG) and fasting",
-   "score": 58.8,
+   "title": "再次提速：7个月拿下 siRNA 候选 晶泰 Kodexia™打造可复制的新药研发能力",
+   "url": "https://www.xtalpi.com/7%e4%b8%aa%e6%9c%88%e6%8b%bf%e4%b8%8b-sirna-%e5%80%99%e9%80%89-%e6%99%b6%e6%b3%b0-kodexia%e6%89%93%e9%80%a0%e5%8f%af%e5%a4%8d%e5%88%b6%e7%9a%84%e6%96%b0%e8%8d%af%e7%a0%94%e5%8f%91%e8%83%bd",
+   "source": "xtalpi",
+   "layer": "primary",
+   "region": "domestic",
+   "published": "2026-12-02T06:10:46+00:00",
+   "summary": "近日，晶泰科技（2228.HK）宣布，其自主研发的 siRNA 药物开发平台 Kodexia™ 完成又一款临床前候选化合物（PCC）确认。自项目立项至 PCC 确认仅用 7 个月，较公司首个 siRNA 项目的 9 个月进一步缩短约 22%，较行业平均水平缩短约 50%。 这是Kodexia™在两个不同靶点上先后完成的第二次 PCC 交付，也标志着平台从单次",
+   "score": 61.3,
    "attention": {
-    "score": 58,
-    "threshold": 46,
+    "score": 57,
+    "threshold": 36,
     "selected": true,
-    "itype": "regulatory",
+    "itype": "pipeline_progress",
     "axes": {
-     "sig": 6.5,
-     "nov": 4.0,
-     "cred": 6.0,
-     "reson": 6.0,
-     "act": 2.5
+     "sig": 6.0,
+     "nov": 6.0,
+     "cred": 4.5,
+     "reson": 6.5,
+     "act": 2.0
     },
-    "reason": "欧盟批准 olezarsen 扩大至更广泛的重度高甘油三酯血症成人适应证，是明确的监管与商业化里程碑，但材料未提供临床终"
+    "reason": "第二个不同靶点的siRNA候选分子在7个月内完成PCC确认，并披露相对参照分子的体外和非人灵长类药效结果；但缺少靶点、样"
    },
    "structure": {
-    "category": "industry_event",
+    "category": "research_paper",
     "tags": [
      "医疗"
     ],
     "subjects": [
-     "European Commission"
+     "晶泰科技"
     ],
     "scope": "single"
    },
@@ -390,35 +87,191 @@
    }
   },
   {
-   "title": "STAT+：Invivyd报告新冠抗体艰难研发取得积极结果",
-   "url": "https://www.statnews.com/2026/11/23/invivyd-covid-monoclonal-antibody-declaration-trial-vyd2311",
-   "source": "stat",
+   "title": "晶泰科技自研创新药KQTD-126提交中国IND申请",
+   "url": "https://www.xtalpi.com/%e6%99%b6%e6%b3%b0%e7%a7%91%e6%8a%80%e8%87%aa%e7%a0%94%e5%88%9b%e6%96%b0%e8%8d%afkqtd-126%e6%8f%90%e4%ba%a4%e4%b8%ad%e5%9b%bdind%e7%94%b3%e8%af%b7",
+   "source": "xtalpi",
+   "layer": "primary",
+   "region": "domestic",
+   "published": "2026-12-03T02:04:50+00:00",
+   "summary": "晶泰科技（2228.HK）近日宣布，其自主研发的肠道限制性高选择性 pan-TRK 抑制剂 KQTD-126，已向中国国家药品监督管理局（NMPA）提交新药临床试验（IND）申请。 此前，KQTD-126 已获得美国食品药品监督管理局（FDA）临床试验许可。随着本次中国 IND 提交，这款候选药物的临床开发在中美两地并行推进。 KQTD-126 主要面向肠易",
+   "score": 61.6,
+   "attention": {
+    "score": 56,
+    "threshold": 36,
+    "selected": true,
+    "itype": "pipeline_progress",
+    "axes": {
+     "sig": 6.5,
+     "nov": 4.5,
+     "cred": 4.5,
+     "reson": 6.0,
+     "act": 2.0
+    },
+    "reason": "候选药物已获 FDA 许可并提交中国 IND，体现 AI 设计管线推进至临床开发的重要里程碑；但疗效仍无临床数据，关键药"
+   },
+   "structure": {
+    "category": "industry_event",
+    "tags": [
+     "医疗"
+    ],
+    "subjects": [
+     "晶泰科技"
+    ],
+    "scope": "single"
+   },
+   "event": {
+    "id": null,
+    "size": 1,
+    "sources": 1,
+    "heat": 0.0,
+    "representative": true
+   }
+  },
+  {
+   "title": "提升卷曲乳杆菌的稳定性",
+   "url": "https://www.genengnews.com/topics/infectious-diseases/enhancing-the-stability-of-lactobacillus-crispatus-for-vaginal-probiotic-therapies",
+   "source": "gen",
    "layer": "primary",
    "region": "overseas",
-   "published": "2026-11-23T12:01:00+00:00",
-   "summary": "生物技术公司Invivyd报告，其单克隆抗体能有效保护人们免受新冠感染。该抗体是否存在市场需求仍待观察。",
-   "score": 58.4,
+   "published": "2026-12-02T20:20:23+00:00",
+   "summary": "研究人员开发出低成本、耐热配方，使有益阴道菌卷曲乳杆菌在极端温度下无需冷藏也能存活。",
+   "score": 58.7,
    "attention": {
     "score": 55,
+    "threshold": 36,
+    "selected": true,
+    "itype": "research_paper",
+    "axes": {
+     "sig": 4.5,
+     "nov": 6.0,
+     "cred": 7.0,
+     "reson": 4.5,
+     "act": 3.5
+    },
+    "reason": "高通量筛选并验证的配方可让阴道益生菌在高温储存后仍可检测存活、并在绵羊模型中持续至少一周，推进了活体疗法的制造与配送转化"
+   },
+   "structure": {
+    "category": "research_paper",
+    "tags": [
+     "医疗"
+    ],
+    "subjects": [],
+    "scope": "single"
+   },
+   "event": {
+    "id": null,
+    "size": 1,
+    "sources": 1,
+    "heat": 0.0,
+    "representative": true
+   }
+  },
+  {
+   "title": "超300亿元拿下AI制药史上最大融资，这家Biotech凭什么？ - ByDrug",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBxQllRWUhiODVudk94TEpLRm5OaDJPQ1B2OVVOZnJ5MWZsU3hvTFFYRWhMNjhBNk5RVlFIVVh4X2h4eGFxZGRJQ1FENlJTRGNnZnJrTElybnEwWk1oNk5rS0NGY3hVOFVxejA3MWFKTVYxcFJGTDQza3c3WnAzUQ?oc=5",
+   "source": "gn_aidd_rd",
+   "layer": "search",
+   "region": "domestic",
+   "published": "2026-12-02T09:47:00+00:00",
+   "summary": "超300亿元拿下AI制药史上最大融资，这家Biotech凭什么？ ByDrug",
+   "score": 52.3,
+   "attention": {
+    "score": 51,
+    "threshold": 50,
+    "selected": true,
+    "itype": "industry_event",
+    "axes": {
+     "sig": 5.0,
+     "nov": 2.5,
+     "cred": 3.0,
+     "reson": 7.0,
+     "act": 0.5
+    },
+    "reason": "若属实，超300亿元的融资对AIDD投融资具有风向标意义，但摘要仅复述标题，未披露公司、轮次、出资方或资金用途，既无法核"
+   },
+   "structure": {
+    "category": "industry_event",
+    "tags": [
+     "医疗"
+    ],
+    "subjects": [],
+    "scope": "single"
+   },
+   "event": {
+    "id": null,
+    "size": 1,
+    "sources": 1,
+    "heat": 0.0,
+    "representative": true
+   }
+  },
+  {
+   "title": "Bexicaserin在广泛DEE人群试验中取得成功",
+   "url": "https://pharmatimes.com/news/bexicaserin-succeeds-in-broad-dee-trial",
+   "source": "pharmatimes",
+   "layer": "broad",
+   "region": "overseas",
+   "published": "2026-12-01T12:36:38+00:00",
+   "summary": "这项后期研究为Bexicaserin的监管申报计划提供了支持。",
+   "score": 50.7,
+   "attention": {
+    "score": 50,
+    "threshold": 46,
+    "selected": true,
+    "itype": "clinical_data",
+    "axes": {
+     "sig": 6.5,
+     "nov": 3.5,
+     "cred": 3.5,
+     "reson": 6.0,
+     "act": 1.5
+    },
+    "reason": "晚期 DEE 试验成功并支持监管计划具有潜在重大临床意义，但仅有标题和摘要，缺少终点、样本量及疗效安全性数据，无法充分验"
+   },
+   "structure": {
+    "category": "research_paper",
+    "tags": [
+     "医疗"
+    ],
+    "subjects": [],
+    "scope": "single"
+   },
+   "event": {
+    "id": null,
+    "size": 1,
+    "sources": 1,
+    "heat": 0.0,
+    "representative": true
+   }
+  },
+  {
+   "title": "Argenx公布empasiprubart治疗多灶性运动神经病的III期数据",
+   "url": "https://endpoints.news/argenx-reports-phase-3-empasiprubart-data-in-multifocal-motor-neuropathy",
+   "source": "endpoints",
+   "layer": "primary",
+   "region": "overseas",
+   "published": "2026-12-02T11:20:29+00:00",
+   "summary": "Vyvgart生产商argenx的一款罕见神经系统疾病疗法在III期试验中取得成功，公司有望获批第二款药物。",
+   "score": 53.5,
+   "attention": {
+    "score": 49,
     "threshold": 36,
     "selected": true,
     "itype": "clinical_data",
     "axes": {
      "sig": 6.0,
-     "nov": 5.0,
-     "cred": 5.0,
-     "reson": 6.0,
-     "act": 2.0
+     "nov": 3.5,
+     "cred": 4.0,
+     "reson": 4.5,
+     "act": 1.0
     },
-    "reason": "逾2,300人试验报告单抗预防新冠有70%至90%保护效果并计划申请加速审批，具有临床与管线意义，但目前仅有公司新闻稿披"
+    "reason": "III期成功是重要管线里程碑，但材料未提供终点、样本量或具体数据，也未显示与AI方法有关，因此证据和信息增量有限、短期可"
    },
    "structure": {
     "category": "research_paper",
-    "tags": [
-     "医疗"
-    ],
+    "tags": [],
     "subjects": [
-     "Invivyd"
+     "argenx"
     ],
     "scope": "single"
    },
@@ -431,27 +284,110 @@
    }
   },
   {
-   "title": "Zolgensma肿瘤调查再引基因疗法安全关注",
-   "url": "https://www.pharmavoice.com/news/zolgensma-tumor-investigation-gene-therapy-safety/875539",
-   "source": "pharmavoice",
+   "title": "Lundbeck斥资数十亿美元收购的癫痫药取得试验进展",
+   "url": "https://www.biopharmadive.com/news/lundbeck-seizure-bexicaserin-dee-longboard-trial-ocean-results/876009",
+   "source": "biopharmadive",
    "layer": "broad",
    "region": "overseas",
-   "published": "2026-11-23T15:00:00+00:00",
-   "summary": "FDA调查Novartis的SMA重磅药物之际，药物研发者重新面对永久性基因药物的风险问题，尤其是常见疾病治疗。",
-   "score": 56.1,
+   "published": "2026-12-01T17:19:00+00:00",
+   "summary": "Longboard Pharmaceuticals开发的药物在减少发育性及癫痫性脑病患者每月发作次数方面显著优于安慰剂。",
+   "score": 50.2,
    "attention": {
-    "score": 52,
+    "score": 49,
     "threshold": 46,
     "selected": true,
     "itype": "clinical_data",
     "axes": {
-     "sig": 5.0,
+     "sig": 5.5,
+     "nov": 4.0,
+     "cred": 4.5,
+     "reson": 5.0,
+     "act": 1.5
+    },
+    "reason": "这款通过数十亿美元交易获得的药物在降低发育性和癫痫性脑病患者的月发作频率上显著优于安慰剂，为评估管线价值提供了新证据，但"
+   },
+   "structure": {
+    "category": "research_paper",
+    "tags": [
+     "医疗"
+    ],
+    "subjects": [
+     "Lundbeck",
+     "Longboard Pharmaceuticals"
+    ],
+    "scope": "single"
+   },
+   "event": {
+    "id": null,
+    "size": 1,
+    "sources": 1,
+    "heat": 0.0,
+    "representative": true
+   }
+  },
+  {
+   "title": "中国细胞疗法提速背后的隐忧",
+   "url": "https://www.genengnews.com/topics/bioprocessing/chinas-cell-therapy-speed-has-a-catch",
+   "source": "gen",
+   "layer": "primary",
+   "region": "overseas",
+   "published": "2026-12-02T17:00:40+00:00",
+   "summary": "中国可以加快细胞疗法首次人体试验，但过快启动可能增加后续生产难度。CTMC 首席执行官 Jason Bock 解释了场地转移和不完善检测方法等问题。",
+   "score": 52.9,
+   "attention": {
+    "score": 48,
+    "threshold": 36,
+    "selected": true,
+    "itype": "industry_event",
+    "axes": {
+     "sig": 3.0,
+     "nov": 4.0,
+     "cred": 5.5,
+     "reson": 6.0,
+     "act": 4.5
+    },
+    "reason": "文章基于业内人士观点指出中国自体细胞疗法早期试验提速可能带来跨境生产转移与可比性风险，但没有提供实证数据或具体项目结果，"
+   },
+   "structure": {
+    "category": "opinion_analysis",
+    "tags": [
+     "医疗"
+    ],
+    "subjects": [
+     "CTMC"
+    ],
+    "scope": "single"
+   },
+   "event": {
+    "id": null,
+    "size": 1,
+    "sources": 1,
+    "heat": 0.0,
+    "representative": true
+   }
+  },
+  {
+   "title": "Lilly 与 Biolojic Design 开展最高逾 10 亿美元的多特异性抗体合作",
+   "url": "https://www.genengnews.com/topics/drug-discovery/lilly-biolojic-design-launch-up-to-1b-multi-specific-antibody-collaboration",
+   "source": "gen",
+   "layer": "primary",
+   "region": "overseas",
+   "published": "2026-12-01T20:47:29+00:00",
+   "summary": "双方将应用 Biolojic Design 的 AI 抗体平台，该平台旨在设计“多重抗体”，即采用标准格式的多特异性抗体。",
+   "score": 51.9,
+   "attention": {
+    "score": 48,
+    "threshold": 36,
+    "selected": true,
+    "itype": "platform_release",
+    "axes": {
+     "sig": 6.0,
      "nov": 4.5,
-     "cred": 6.0,
-     "reson": 5.5,
+     "cred": 5.0,
+     "reson": 6.5,
      "act": 2.0
     },
-    "reason": "FDA 正调查 Zolgensma 治疗后儿童肿瘤报告，可能影响基因疗法的长期风险评估，但目前尚无因果结论或监管行动，且"
+    "reason": "Lilly 与 Biolojic Design 达成最高逾 10 亿美元的多特异性抗体合作，显示大型药企押注 AI 抗体"
    },
    "structure": {
     "category": "industry_event",
@@ -459,8 +395,8 @@
      "医疗"
     ],
     "subjects": [
-     "FDA",
-     "Novartis"
+     "Lilly",
+     "Biolojic Design"
     ],
     "scope": "single"
    },
@@ -473,32 +409,1432 @@
    }
   },
   {
-   "title": "借助智能体和形式化验证寻找更快的量子算法",
-   "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification",
-   "source": "deepmind",
+   "title": "生物工艺搅拌桨的平均性能会掩盖局部热点",
+   "url": "https://www.genengnews.com/topics/bioprocessing/bioprocess-impeller-performance-averages-hide-hot-spots",
+   "source": "gen",
    "layer": "primary",
    "region": "overseas",
-   "published": "2026-11-23T16:59:40+00:00",
-   "summary": "研究人员利用智能体团队和形式化验证，改进用于聚变和化学领域的量子算法。",
-   "score": 54.7,
+   "published": "2026-12-02T17:00:50+00:00",
+   "summary": "生物反应器放大影响搅拌桨性能，因此工程师应考虑搅拌桨类型、位置和配置。研究报告指出，最低平均剪切……",
+   "score": 52.1,
    "attention": {
-    "score": 50,
+    "score": 47,
     "threshold": 36,
     "selected": true,
-    "itype": "research_paper",
+    "itype": "pipeline_progress",
     "axes": {
-     "sig": 3.5,
-     "nov": 5.5,
+     "sig": 4.0,
+     "nov": 5.0,
      "cred": 6.0,
-     "reson": 4.0,
+     "reson": 5.0,
      "act": 5.0
     },
-    "reason": "工作展示了智能体结合 Lean 形式化验证优化量子算法并开放相关工具，但对药物发现只是远期计算潜力，且片段未给出具体资源"
+    "reason": "基于30,000 L与3,000 L生物反应器的多种搅拌桨配置模拟，明确显示平均剪切力可能掩盖局部峰值并为放大设计提供实"
+   },
+   "structure": {
+    "category": "research_paper",
+    "tags": [],
+    "subjects": [
+     "Boston Institute of Biotechnology (BIB)"
+    ],
+    "scope": "single"
+   },
+   "event": {
+    "id": null,
+    "size": 1,
+    "sources": 1,
+    "heat": 0.0,
+    "representative": true
+   }
+  },
+  {
+   "title": "CatalYm筹集1.53亿美元，竞逐癌症恶病质疗法市场",
+   "url": "https://endpoints.news/catalym-collects-153m-for-cancer-cachexia-competition-with-pfizer",
+   "source": "endpoints",
+   "layer": "primary",
+   "region": "overseas",
+   "published": "2026-12-02T12:00:25+00:00",
+   "summary": "这家拥有70名员工的德国生物科技公司押注能在癌症恶病质领域与Pfizer竞争，并筹集1.408亿欧元（1.53亿美元）推进计划。",
+   "score": 51.1,
+   "attention": {
+    "score": 46,
+    "threshold": 36,
+    "selected": true,
+    "itype": "industry_event",
+    "axes": {
+     "sig": 3.5,
+     "nov": 2.0,
+     "cred": 6.0,
+     "reson": 5.5,
+     "act": 1.0
+    },
+    "reason": "明确披露了1.53亿美元融资及癌症恶病质单药竞争方向，但缺乏候选药物、临床数据或技术细节，对AIDD研发方式和即时使用价"
+   },
+   "structure": {
+    "category": "industry_event",
+    "tags": [
+     "医疗"
+    ],
+    "subjects": [
+     "CatalYm",
+     "Pfizer"
+    ],
+    "scope": "single"
+   },
+   "event": {
+    "id": null,
+    "size": 1,
+    "sources": 1,
+    "heat": 0.0,
+    "representative": true
+   }
+  },
+  {
+   "title": "Lundbeck收购Longboard研发的癫痫药物获三期试验成功",
+   "url": "https://endpoints.news/lundbeck-scores-phase-3-win-for-epilepsy-drug-from-longboard",
+   "source": "endpoints",
+   "layer": "primary",
+   "region": "overseas",
+   "published": "2026-12-01T19:22:14+00:00",
+   "summary": "Lundbeck于2024年以26亿美元收购Longboard Pharmaceuticals，出价是最初报价的两倍。该药物周二在一组癫痫病症的三期试验中取得成功。",
+   "score": 49.5,
+   "attention": {
+    "score": 45,
+    "threshold": 36,
+    "selected": true,
+    "itype": "clinical_data",
+    "axes": {
+     "sig": 5.5,
+     "nov": 3.0,
+     "cred": 4.0,
+     "reson": 5.0,
+     "act": 1.5
+    },
+    "reason": "Longboard 癫痫药物取得 III 期成功且验证了 Lundbeck 以 26 亿美元收购该资产的战略价值，但摘要"
    },
    "structure": {
     "category": "research_paper",
     "tags": [
+     "医疗"
+    ],
+    "subjects": [
+     "Lundbeck"
+    ],
+    "scope": "single"
+   },
+   "event": {
+    "id": null,
+    "size": 1,
+    "sources": 1,
+    "heat": 0.0,
+    "representative": true
+   }
+  },
+  {
+   "title": "小鼠多巴胺调节身体运动的机制或揭示帕金森病线索",
+   "url": "https://www.genengnews.com/topics/translational-medicine/how-dopamine-modulates-body-movement-in-mice-may-provide-insights-into-parkinsons",
+   "source": "gen",
+   "layer": "primary",
+   "region": "overseas",
+   "published": "2026-12-02T20:59:04+00:00",
+   "summary": "小鼠研究发现，多巴胺可根据环境变化调节运动速度，为理解运动障碍提供线索。",
+   "score": 48.4,
+   "attention": {
+    "score": 42,
+    "threshold": 36,
+    "selected": true,
+    "itype": "clinical_data",
+    "axes": {
+     "sig": 3.0,
+     "nov": 6.0,
+     "cred": 5.0,
+     "reson": 4.0,
+     "act": 2.0
+    },
+    "reason": "小鼠研究提示，与奖赏反馈相关的短暂多巴胺信号会调整下一次动作的时机，为理解帕金森病的运动障碍提供了机制线索，但正文片段未"
+   },
+   "structure": {
+    "category": "research_paper",
+    "tags": [
+     "医疗"
+    ],
+    "subjects": [
+     "Harvard Medical School",
+     "Howard Hughes Medical Institute"
+    ],
+    "scope": "single"
+   },
+   "event": {
+    "id": null,
+    "size": 1,
+    "sources": 1,
+    "heat": 0.0,
+    "representative": true
+   }
+  },
+  {
+   "title": "癌症专科公司CatalYm再获1.53亿美元融资",
+   "url": "https://www.biopharmadive.com/news/catalym-series-e-cancer-visugromab-cachexia/876063",
+   "source": "biopharmadive",
+   "layer": "broad",
+   "region": "overseas",
+   "published": "2026-12-02T14:14:00+00:00",
+   "summary": "CatalYm押注其主力药物visugromab可增强检查点抑制剂及其他标准癌症疗法的效果，同时帮助应对脂肪和肌肉流失。",
+   "score": 46.3,
+   "attention": {
+    "score": 42,
+    "threshold": 46,
+    "selected": false,
+    "itype": "industry_event",
+    "axes": {
+     "sig": 4.0,
+     "nov": 2.5,
+     "cred": 3.0,
+     "reson": 5.5,
+     "act": 1.0
+    },
+    "reason": "153M美元融资显示资本继续押注visugromab与免疫检查点抑制剂联用及抗恶病质方向，但材料仅有标题和摘要，缺乏临床"
+   },
+   "structure": {
+    "category": "industry_event",
+    "tags": [
+     "医疗"
+    ],
+    "subjects": [
+     "CatalYm"
+    ],
+    "scope": "single"
+   },
+   "event": {
+    "id": null,
+    "size": 1,
+    "sources": 1,
+    "heat": 0.0,
+    "representative": true
+   }
+  },
+  {
+   "title": "STAT+：RSNA 2026聚焦放射学生成式AI",
+   "url": "https://www.statnews.com/2026/12/02/rsna-fda-generative-ai-radiology-liability-whole-body-mri-anxiety",
+   "source": "stat",
+   "layer": "primary",
+   "region": "overseas",
+   "published": "2026-12-02T20:23:44+00:00",
+   "summary": "本期STAT《RSNA 30秒快讯》介绍FDA对生成式AI的做法、法律责任及全身MRI的最新情况。",
+   "score": 41.2,
+   "attention": null,
+   "structure": {
+    "category": "opinion_analysis",
+    "tags": [
+     "医疗",
+     "法律"
+    ],
+    "subjects": [
+     "FDA",
+     "RSNA"
+    ],
+    "scope": "composite"
+   },
+   "event": {
+    "id": null,
+    "size": 1,
+    "sources": 1,
+    "heat": 0.0,
+    "representative": true
+   }
+  },
+  {
+   "title": "整合与自动化是个体化药物生产商的关键",
+   "url": "https://www.genengnews.com/topics/bioprocessing/integration-and-automation-key-for-personalized-med-makers",
+   "source": "gen",
+   "layer": "primary",
+   "region": "overseas",
+   "published": "2026-12-02T17:00:12+00:00",
+   "summary": "技术公司及 Moderna 合作伙伴 VERDOT 表示，小规模生产难以控制成本，自动化、整合单元操作和简化工艺有助于应对这一挑战。",
+   "score": 47.3,
+   "attention": {
+    "score": 41,
+    "threshold": 36,
+    "selected": true,
+    "itype": "platform_release",
+    "axes": {
+     "sig": 3.0,
+     "nov": 4.0,
+     "cred": 5.0,
+     "reson": 5.0,
+     "act": 3.5
+    },
+    "reason": "文章提供了个体化mRNA疗法小批量GMP生产中设备微型化、工艺集成和自动化的具体工程思路，并确认VERDOT与Moder"
+   },
+   "structure": {
+    "category": "opinion_analysis",
+    "tags": [
+     "医疗"
+    ],
+    "subjects": [
+     "VERDOT",
+     "Moderna"
+    ],
+    "scope": "single"
+   },
+   "event": {
+    "id": null,
+    "size": 1,
+    "sources": 1,
+    "heat": 0.0,
+    "representative": true
+   }
+  },
+  {
+   "title": "2026年11月生物科技领域最大融资轮次",
+   "url": "https://www.labiotech.eu/in-depth/biotech-funding-rounds-november-2026",
+   "source": "labiotech",
+   "layer": "broad",
+   "region": "overseas",
+   "published": "2026-12-02T14:00:37+00:00",
+   "summary": "Isomorphic Labs、Kymera Therapeutics和Windward Bio拿下了当月生物科技领域规模最大的几轮融资。",
+   "score": 44.7,
+   "attention": {
+    "score": 40,
+    "threshold": 46,
+    "selected": false,
+    "itype": "industry_event",
+    "axes": {
+     "sig": 3.0,
+     "nov": 3.0,
+     "cred": 4.0,
+     "reson": 5.0,
+     "act": 1.5
+    },
+    "reason": "月度融资榜点名 Isomorphic Labs，为 AIDD 投资与 BD 读者提供了资本动向线索，但摘要未披露融资金额"
+   },
+   "structure": {
+    "category": "industry_event",
+    "tags": [
+     "医疗"
+    ],
+    "subjects": [
+     "Isomorphic Labs",
+     "Kymera Therapeutics",
+     "Windward Bio"
+    ],
+    "scope": "composite"
+   },
+   "event": {
+    "id": null,
+    "size": 1,
+    "sources": 1,
+    "heat": 0.0,
+    "representative": true
+   }
+  },
+  {
+   "title": "Alterome获1.4亿美元研发KRAS药物",
+   "url": "https://www.biopharmadive.com/news/alterome-kras-drugs-cancer-series-c-rasonque-revmed/876030",
+   "source": "biopharmadive",
+   "layer": "broad",
+   "region": "overseas",
+   "published": "2026-12-02T12:00:00+00:00",
+   "summary": "这家生物科技公司正在研发一种药物，目标是比现有针对KRAS突变的抗癌药物更精准、疗效更广泛。",
+   "score": 44.5,
+   "attention": {
+    "score": 40,
+    "threshold": 46,
+    "selected": false,
+    "itype": "industry_event",
+    "axes": {
+     "sig": 3.5,
+     "nov": 2.0,
+     "cred": 3.0,
+     "reson": 5.5,
+     "act": 1.0
+    },
+    "reason": "140M 美元融资显示资本押注 KRAS 药物研发，但材料未提供融资条款、候选分子或实验数据，尚不能证明其疗效或技术优势"
+   },
+   "structure": {
+    "category": "industry_event",
+    "tags": [
+     "医疗"
+    ],
+    "subjects": [],
+    "scope": "single"
+   },
+   "event": {
+    "id": null,
+    "size": 1,
+    "sources": 1,
+    "heat": 0.0,
+    "representative": true
+   }
+  },
+  {
+   "title": "STAT+：备受关注的CatalYm实验性抗癌药获1.53亿美元融资",
+   "url": "https://www.statnews.com/2026/12/02/catalym-visugromab-fundraising-cancer-drug-trials",
+   "source": "stat",
+   "layer": "primary",
+   "region": "overseas",
+   "published": "2026-12-02T12:00:00+00:00",
+   "summary": "生物科技公司CatalYm表示，已筹集约1.53亿美元新资金，用于推进其备受关注的实验性抗癌药物的新临床试验。",
+   "score": 45.5,
+   "attention": {
+    "score": 39,
+    "threshold": 36,
+    "selected": true,
+    "itype": "industry_event",
+    "axes": {
+     "sig": 3.0,
+     "nov": 2.0,
+     "cred": 7.0,
+     "reson": 3.5,
+     "act": 1.0
+    },
+    "reason": "CatalYm 融资约 1.53 亿美元以推进 visugromab 的两项 II 期试验，金额和资金用途明确，但没有临"
+   },
+   "structure": {
+    "category": "industry_event",
+    "tags": [
+     "医疗"
+    ],
+    "subjects": [
+     "CatalYm"
+    ],
+    "scope": "single"
+   },
+   "event": {
+    "id": null,
+    "size": 1,
+    "sources": 1,
+    "heat": 0.0,
+    "representative": true
+   }
+  },
+  {
+   "title": "J&J口服药Icotyde有望用于克罗恩病",
+   "url": "https://www.biopharmadive.com/news/johnson-jnj-icotyde-crohns-disease-study-results/876034",
+   "source": "biopharmadive",
+   "layer": "broad",
+   "region": "overseas",
+   "published": "2026-12-01T23:15:00+00:00",
+   "summary": "新研究显示，Icotyde治疗克罗恩病的疗效可能与注射用生物制剂相当。J&J预计该药年销售额将超过100亿美元。",
+   "score": 41.8,
+   "attention": {
+    "score": 38,
+    "threshold": 46,
+    "selected": false,
+    "itype": "clinical_data",
+    "axes": {
+     "sig": 4.5,
+     "nov": 3.5,
+     "cred": 3.0,
+     "reson": 7.0,
+     "act": 2.0
+    },
+    "reason": "摘要称口服 Icotyde 在克罗恩病中可能媲美注射生物制剂，若获数据支持将影响治疗选择，但未提供终点、样本量或具体结果"
+   },
+   "structure": {
+    "category": "research_paper",
+    "tags": [
+     "医疗"
+    ],
+    "subjects": [
+     "J&J"
+    ],
+    "scope": "single"
+   },
+   "event": {
+    "id": null,
+    "size": 1,
+    "sources": 1,
+    "heat": 0.0,
+    "representative": true
+   }
+  },
+  {
+   "title": "基于DEXA数据的可解释骨质疏松分类：机器学习与模糊逻辑",
+   "url": "https://www.nature.com/articles/s41598-026-79133-6",
+   "source": "nature_compbio",
+   "layer": "primary",
+   "region": "overseas",
+   "published": "2026-12-03T00:00:00+00:00",
+   "summary": null,
+   "score": 37.3,
+   "attention": null,
+   "structure": {
+    "category": "research_paper",
+    "tags": [
+     "医疗"
+    ],
+    "subjects": [
+     "Sunway University"
+    ],
+    "scope": "single"
+   },
+   "event": {
+    "id": null,
+    "size": 1,
+    "sources": 1,
+    "heat": 0.0,
+    "representative": true
+   }
+  },
+  {
+   "title": "基于NHANES数据的2型糖尿病风险分层比较",
+   "url": "https://www.nature.com/articles/s41598-026-69827-2",
+   "source": "nature_compbio",
+   "layer": "primary",
+   "region": "overseas",
+   "published": "2026-12-03T00:00:00+00:00",
+   "summary": null,
+   "score": 37.3,
+   "attention": null,
+   "structure": {
+    "category": "research_paper",
+    "tags": [
+     "医疗"
+    ],
+    "subjects": [],
+    "scope": "single"
+   },
+   "event": {
+    "id": null,
+    "size": 1,
+    "sources": 1,
+    "heat": 0.0,
+    "representative": true
+   }
+  },
+  {
+   "title": "BRAINS：结合YOLOv8和三元组损失的盲文识别框架",
+   "url": "https://www.nature.com/articles/s41598-026-69815-6",
+   "source": "nature_compbio",
+   "layer": "primary",
+   "region": "overseas",
+   "published": "2026-12-03T00:00:00+00:00",
+   "summary": null,
+   "score": 37.3,
+   "attention": null,
+   "structure": {
+    "category": "research_paper",
+    "tags": [
+     "多模态",
+     "语音",
+     "微调"
+    ],
+    "subjects": [],
+    "scope": "single"
+   },
+   "event": {
+    "id": null,
+    "size": 1,
+    "sources": 1,
+    "heat": 0.0,
+    "representative": true
+   }
+  },
+  {
+   "title": "聚乙二醇化聚乙烯亚胺包覆的载甲氨蝶呤介孔二氧化硅纳米载体肺部递送治疗肺癌",
+   "url": "https://www.nature.com/articles/s41598-026-76705-4",
+   "source": "nature_drugdisc_aidd",
+   "layer": "primary",
+   "region": "overseas",
+   "published": "2026-12-03T00:00:00+00:00",
+   "summary": null,
+   "score": 44.5,
+   "attention": {
+    "score": 37,
+    "threshold": 36,
+    "selected": true,
+    "itype": "clinical_data",
+    "axes": {
+     "sig": 2.5,
+     "nov": 4.0,
+     "cred": 5.5,
+     "reson": 3.5,
+     "act": 2.5
+    },
+    "reason": "研究提供了甲氨蝶呤肺部递送载体的定量表征、气溶胶测试、细胞活性及体内定位证据，但未涉及 AI 或计算方法，且片段未披露体"
+   },
+   "structure": {
+    "category": "research_paper",
+    "tags": [
+     "医疗"
+    ],
+    "subjects": [],
+    "scope": "single"
+   },
+   "event": {
+    "id": null,
+    "size": 1,
+    "sources": 1,
+    "heat": 0.0,
+    "representative": true
+   }
+  },
+  {
+   "title": "CDC主任称将发布恢复美国麻疹消除状态计划",
+   "url": "https://www.statnews.com/2026/12/02/cdc-director-measles-elimination-status-remarks",
+   "source": "stat",
+   "layer": "primary",
+   "region": "overseas",
+   "published": "2026-12-02T22:59:42+00:00",
+   "summary": "CDC主任表示，该机构很快将发布旨在恢复美国麻疹消除状态的计划。",
+   "score": 37.1,
+   "attention": null,
+   "structure": {
+    "category": "industry_event",
+    "tags": [
+     "医疗"
+    ],
+    "subjects": [
+     "CDC"
+    ],
+    "scope": "single"
+   },
+   "event": {
+    "id": null,
+    "size": 1,
+    "sources": 1,
+    "heat": 0.0,
+    "representative": true
+   }
+  },
+  {
+   "title": "Kennedy对超加工食品的定义终于公布",
+   "url": "https://www.statnews.com/2026/12/02/ultra-processed-food-definition-maha-movement-rfk-jr",
+   "source": "stat",
+   "layer": "primary",
+   "region": "overseas",
+   "published": "2026-12-02T22:08:36+00:00",
+   "summary": "经历多次启动失败及食品业强烈反对后，Trump政府发布了联邦政府首个超加工食品定义。",
+   "score": 37.0,
+   "attention": null,
+   "structure": {
+    "category": "industry_event",
+    "tags": [],
+    "subjects": [
+     "Trump administration",
+     "Robert F. Kennedy Jr."
+    ],
+    "scope": "composite"
+   },
+   "event": {
+    "id": null,
+    "size": 1,
+    "sources": 1,
+    "heat": 0.0,
+    "representative": true
+   }
+  },
+  {
+   "title": "应用于超分辨率STED显微成像的基础模型",
+   "url": "https://www.nature.com/articles/s41592-026-03357-7",
+   "source": "nature_methods",
+   "layer": "primary",
+   "region": "overseas",
+   "published": "2026-12-02T00:00:00+08:00",
+   "summary": null,
+   "score": 37.4,
+   "attention": null,
+   "structure": {
+    "category": "research_paper",
+    "tags": [
+     "训练"
+    ],
+    "subjects": [],
+    "scope": "single"
+   },
+   "event": {
+    "id": 7,
+    "size": 2,
+    "sources": 1,
+    "heat": 0.345,
+    "representative": true
+   }
+  },
+  {
+   "title": "生命科学地产市场回暖的5个信号",
+   "url": "https://www.genengnews.com/topics/drug-discovery/5-signs-the-life-sciences-real-estate-market-is-starting-to-turn-the-corner",
+   "source": "gen",
+   "layer": "primary",
+   "region": "overseas",
+   "published": "2026-12-02T20:35:33+00:00",
+   "summary": "截至第三季度末，全国13个主要生命科学集群的企业正在寻求约1330万平方英尺的实验室和研发空间，增幅接近2。",
+   "score": 36.9,
+   "attention": null,
+   "structure": {
+    "category": "opinion_analysis",
+    "tags": [],
+    "subjects": [],
+    "scope": "single"
+   },
+   "event": {
+    "id": null,
+    "size": 1,
+    "sources": 1,
+    "heat": 0.0,
+    "representative": true
+   }
+  },
+  {
+   "title": "Jensen Huang加入GTC智能体安全小组",
+   "url": "https://blogs.nvidia.com/blog/jensen-huang-agent-safety-panel-gtc-dc",
+   "source": "nvidia_genai",
+   "layer": "primary",
+   "region": "overseas",
+   "published": "2026-12-02T19:50:45+00:00",
+   "summary": "NVIDIA创始人兼CEO Jensen Huang周三在华盛顿特区GTC大会上表示，安全与能力并非此消彼长。",
+   "score": 36.8,
+   "attention": null,
+   "structure": {
+    "category": "opinion_analysis",
+    "tags": [
      "智能体",
+     "安全对齐",
+     "开放权重"
+    ],
+    "subjects": [
+     "NVIDIA"
+    ],
+    "scope": "single"
+   },
+   "event": {
+    "id": null,
+    "size": 1,
+    "sources": 1,
+    "heat": 0.0,
+    "representative": true
+   }
+  },
+  {
+   "title": "STAT如何深入调查Epic Systems",
+   "url": "https://www.statnews.com/2026/12/02/stat-epic-systems-investigation-inside-look",
+   "source": "stat",
+   "layer": "primary",
+   "region": "overseas",
+   "published": "2026-12-02T18:00:34+00:00",
+   "summary": "STAT记者揭示了医疗行业最神秘且最具影响力的公司之一Epic Systems的内部运作方式，并介绍了调查过程。",
+   "score": 36.5,
+   "attention": null,
+   "structure": {
+    "category": "opinion_analysis",
+    "tags": [
+     "医疗"
+    ],
+    "subjects": [
+     "STAT",
+     "Epic Systems"
+    ],
+    "scope": "single"
+   },
+   "event": {
+    "id": null,
+    "size": 1,
+    "sources": 1,
+    "heat": 0.0,
+    "representative": true
+   }
+  },
+  {
+   "title": "STAT+：医疗行业存在AI编码膨胀问题，罚医生能解决吗？",
+   "url": "https://www.statnews.com/2026/12/02/will-penalizing-doctors-fix-healthcare-codemaxxing-problem-ai-prognosis",
+   "source": "stat",
+   "layer": "primary",
+   "region": "overseas",
+   "published": "2026-12-02T15:00:10+00:00",
+   "summary": "本期STAT《AI Prognosis》关注AI导致的编码膨胀、ChatGPT带来的健康隐私意外，以及其他医疗AI新闻。",
+   "score": 36.1,
+   "attention": null,
+   "structure": {
+    "category": "opinion_analysis",
+    "tags": [
+     "医疗"
+    ],
+    "subjects": [],
+    "scope": "composite"
+   },
+   "event": {
+    "id": null,
+    "size": 1,
+    "sources": 1,
+    "heat": 0.0,
+    "representative": true
+   }
+  },
+  {
+   "title": "更正：FoMo：视觉觅食的统一理论",
+   "url": "https://journals.plos.org/ploscompbiol/article/asset?id=10.1371%2Fjournal.pcbi.1014996.XML",
+   "source": "plos_compbiol",
+   "layer": "primary",
+   "region": "overseas",
+   "published": "2026-12-02T14:00:00+00:00",
+   "summary": "作者：Alasdair D. F. Clarke、Anna E. Hughes。",
+   "score": 36.0,
+   "attention": null,
+   "structure": {
+    "category": "research_paper",
+    "tags": [],
+    "subjects": [],
+    "scope": "single"
+   },
+   "event": {
+    "id": null,
+    "size": 1,
+    "sources": 1,
+    "heat": 0.0,
+    "representative": true
+   }
+  },
+  {
+   "title": "将回声定位建模为通过信息觅食主动获取信息",
+   "url": "https://journals.plos.org/ploscompbiol/article/asset?id=10.1371%2Fjournal.pcbi.1014983.XML",
+   "source": "plos_compbiol",
+   "layer": "primary",
+   "region": "overseas",
+   "published": "2026-12-02T14:00:00+00:00",
+   "summary": "作者：Wu-Jung Lee、John R. Buck、Peter L. Tyack。回声定位是一种闭环主动感知方式，动物会选择移动方式以获取信息，也会……",
+   "score": 36.0,
+   "attention": null,
+   "structure": {
+    "category": "research_paper",
+    "tags": [],
+    "subjects": [],
+    "scope": "single"
+   },
+   "event": {
+    "id": null,
+    "size": 1,
+    "sources": 1,
+    "heat": 0.0,
+    "representative": true
+   }
+  },
+  {
+   "title": "步行比可作为帕金森病步态神经运动控制指标",
+   "url": "https://journals.plos.org/digitalhealth/article/asset?id=10.1371%2Fjournal.pdig.0001844.XML",
+   "source": "plos_digitalhealth",
+   "layer": "primary",
+   "region": "overseas",
+   "published": "2026-12-02T14:00:00+00:00",
+   "summary": "研究使用样本熵验证步行比评估帕金森病患者步态神经运动控制的有效性。",
+   "score": 36.0,
+   "attention": null,
+   "structure": {
+    "category": "research_paper",
+    "tags": [
+     "医疗"
+    ],
+    "subjects": [],
+    "scope": "single"
+   },
+   "event": {
+    "id": null,
+    "size": 1,
+    "sources": 1,
+    "heat": 0.0,
+    "representative": true
+   }
+  },
+  {
+   "title": "KRAS领域热度升温，Alterome筹备1.4亿美元C轮融资",
+   "url": "https://endpoints.news/alterome-lines-up-140m-series-c-as-kras-momentum-builds",
+   "source": "endpoints",
+   "layer": "primary",
+   "region": "overseas",
+   "published": "2026-12-02T12:00:17+00:00",
+   "summary": "Alterome Therapeutics受益于上月公布的1/1b期癌症数据，以及Revolution Medicines的里程碑进展带动的RAS和KRAS领域关注度。",
+   "score": 43.1,
+   "attention": {
+    "score": 36,
+    "threshold": 36,
+    "selected": true,
+    "itype": "industry_event",
+    "axes": {
+     "sig": 3.0,
+     "nov": 2.0,
+     "cred": 2.5,
+     "reson": 5.0,
+     "act": 0.5
+    },
+    "reason": "标题称 Alterome 正筹备 1.4 亿美元 C 轮融资，但正文缺失，无法确认融资状态或条款；临床数据也未提供具体结"
+   },
+   "structure": {
+    "category": "industry_event",
+    "tags": [],
+    "subjects": [
+     "Alterome Therapeutics"
+    ],
+    "scope": "single"
+   },
+   "event": {
+    "id": null,
+    "size": 1,
+    "sources": 1,
+    "heat": 0.0,
+    "representative": true
+   }
+  },
+  {
+   "title": "Enterprise Therapeutics囊性纤维化药物获欧盟孤儿药资格",
+   "url": "https://pharmafile.com/news/enterprise-therapeutics-wins-eu-orphan-designation-for-cystic-fibrosis-drug",
+   "source": "pharmafile",
+   "layer": "broad",
+   "region": "overseas",
+   "published": "2026-12-01T09:00:00+00:00",
+   "summary": "Enterprise Therapeutics用于治疗囊性纤维化的在研药物ETD001获得欧盟孤儿药资格。",
+   "score": 39.2,
+   "attention": {
+    "score": 36,
+    "threshold": 46,
+    "selected": false,
+    "itype": "regulatory",
+    "axes": {
+     "sig": 3.5,
+     "nov": 2.0,
+     "cred": 4.5,
+     "reson": 4.5,
+     "act": 1.0
+    },
+    "reason": "ETD001 获欧盟孤儿药资格是有意义的监管里程碑，但不代表疗效获证或药物获批；摘要信息有限，也未提供临床数据或可立即采"
+   },
+   "structure": {
+    "category": "industry_event",
+    "tags": [
+     "医疗"
+    ],
+    "subjects": [
+     "Enterprise Therapeutics"
+    ],
+    "scope": "single"
+   },
+   "event": {
+    "id": null,
+    "size": 1,
+    "sources": 1,
+    "heat": 0.0,
+    "representative": true
+   }
+  },
+  {
+   "title": "两党议员反对削减Medicare医生报酬",
+   "url": "https://www.statnews.com/2026/12/02/health-news-bipartisan-lawmakers-oppose-medicare-pay-cut-for-doctors",
+   "source": "stat",
+   "layer": "primary",
+   "region": "overseas",
+   "published": "2026-12-02T12:55:43+00:00",
+   "summary": "据STAT查阅的一封信函草案，一批两党参议员正推动阻止原定实施的Medicare医生报酬削减。",
+   "score": 35.9,
+   "attention": null,
+   "structure": {
+    "category": "industry_event",
+    "tags": [
+     "医疗"
+    ],
+    "subjects": [],
+    "scope": "single"
+   },
+   "event": {
+    "id": null,
+    "size": 1,
+    "sources": 1,
+    "heat": 0.0,
+    "representative": true
+   }
+  },
+  {
+   "title": "STAT+：Shaq的公司如何搭上价值1600万美元的Medicaid合同",
+   "url": "https://www.statnews.com/2026/12/02/how-states-use-piggyback-contracts-medicaid-work-rules",
+   "source": "stat",
+   "layer": "primary",
+   "region": "overseas",
+   "published": "2026-12-02T09:30:00+00:00",
+   "summary": "各州为加快开发Medicaid新合规系统，绕过常规招标流程，采用跟随式合同。",
+   "score": 35.4,
+   "attention": null,
+   "structure": {
+    "category": "industry_event",
+    "tags": [],
+    "subjects": [
+     "SteadyIQ"
+    ],
+    "scope": "single"
+   },
+   "event": {
+    "id": null,
+    "size": 1,
+    "sources": 1,
+    "heat": 0.0,
+    "representative": true
+   }
+  },
+  {
+   "title": "观点：医疗AI基准测试一团乱象，亟待改变",
+   "url": "https://www.statnews.com/2026/12/02/medical-ai-benchmarks-taxonomy-stanford-medhelm-consortium",
+   "source": "stat",
+   "layer": "primary",
+   "region": "overseas",
+   "published": "2026-12-02T09:30:00+00:00",
+   "summary": "Simar Bajaj和Nigam Shah写道：“缺乏明确标准，医疗AI领域充斥着庞杂且不连贯的评分体系。”",
+   "score": 35.4,
+   "attention": null,
+   "structure": {
+    "category": "opinion_analysis",
+    "tags": [
+     "评测榜单",
+     "医疗"
+    ],
+    "subjects": [
+     "Stanford University",
+     "Stanford Health Care"
+    ],
+    "scope": "single"
+   },
+   "event": {
+    "id": null,
+    "size": 1,
+    "sources": 1,
+    "heat": 0.0,
+    "representative": true
+   }
+  },
+  {
+   "title": "观点：白宫在改革美国科学体系上做对了什么",
+   "url": "https://www.statnews.com/2026/12/02/white-house-science-report-training-scientists-phds-incentives",
+   "source": "stat",
+   "layer": "primary",
+   "region": "overseas",
+   "published": "2026-12-02T09:30:00+00:00",
+   "summary": "三位博士写道：“我们没有被赋予重塑科学体系的权力，而是被教导要忍受它。”",
+   "score": 35.4,
+   "attention": null,
+   "structure": {
+    "category": "opinion_analysis",
+    "tags": [
+     "教育"
+    ],
+    "subjects": [
+     "白宫"
+    ],
+    "scope": "single"
+   },
+   "event": {
+    "id": null,
+    "size": 1,
+    "sources": 1,
+    "heat": 0.0,
+    "representative": true
+   }
+  },
+  {
+   "title": "收紧疫苗豁免是应对麻疹激增的明智之举，还是会引发反弹？",
+   "url": "https://www.statnews.com/2026/12/02/measles-elimination-status-school-vaccine-exemptions",
+   "source": "stat",
+   "layer": "primary",
+   "region": "overseas",
+   "published": "2026-12-02T09:30:00+00:00",
+   "summary": "推动更严格的疫苗接种要求可能加深不信任，并为反疫苗运动提供招募机会。",
+   "score": 35.4,
+   "attention": null,
+   "structure": {
+    "category": "opinion_analysis",
+    "tags": [
+     "医疗"
+    ],
+    "subjects": [
+     "泛美卫生组织",
+     "美国"
+    ],
+    "scope": "single"
+   },
+   "event": {
+    "id": null,
+    "size": 1,
+    "sources": 1,
+    "heat": 0.0,
+    "representative": true
+   }
+  },
+  {
+   "title": "ProtoSynNet：基于LLM增强的原型元学习预测数据稀缺细胞系的药物协同",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43123747",
+   "source": "pubmed_aidd_llm",
+   "layer": "primary",
+   "region": "overseas",
+   "published": "2026-12-02",
+   "summary": "联合用药可降低个体化肿瘤治疗中的耐药性和毒性。现有预测方法多依赖大型数据集，泛化能力有限。",
+   "score": 40.9,
+   "attention": {
+    "score": 35,
+    "threshold": 36,
+    "selected": false,
+    "itype": "research_paper",
+    "axes": {
+     "sig": 4.0,
+     "nov": 4.0,
+     "cred": 3.0,
+     "reson": 5.0,
+     "act": 2.0
+    },
+    "reason": "LLM 增强的原型元学习针对数据稀缺细胞系的药物协同预测，但截断摘要未提供跨细胞系验证、基线对比或代码信息，尚无法判断性"
+   },
+   "structure": {
+    "category": "research_paper",
+    "tags": [
+     "医疗"
+    ],
+    "subjects": [],
+    "scope": "single"
+   },
+   "event": {
+    "id": null,
+    "size": 1,
+    "sources": 1,
+    "heat": 0.0,
+    "representative": true
+   }
+  },
+  {
+   "title": "AIBC2027预告｜人工智能与生物医药生态大会（第七届）将于2027年6月在上海举办！ - 智源社区",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1EMkJibEtkTUVXRWRrbDJLd0Jiel9DYTh5aWNvRW5XVXo1ak51TlNfWjVycVZRSjNaSk1ZZWZHTFY0RzljVmh3dg?oc=5",
+   "source": "gn_aidd_rd",
+   "layer": "search",
+   "region": "domestic",
+   "published": "2026-12-03T04:30:00+00:00",
+   "summary": "AIBC2027预告｜人工智能与生物医药生态大会（第七届）将于2027年6月在上海举办！ 智源社区",
+   "score": 35.8,
+   "attention": null,
+   "structure": {
+    "category": "industry_event",
+    "tags": [
+     "医疗"
+    ],
+    "subjects": [],
+    "scope": "single"
+   },
+   "event": {
+    "id": null,
+    "size": 1,
+    "sources": 1,
+    "heat": 0.0,
+    "representative": true
+   }
+  },
+  {
+   "title": "英矽智能CEO亲身上阵参加AI设计止痛药人体试验！ - 中国医药创新促进会",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1FV1gtODdBT3E2SEpWOXVBZklFTDdLcjJCSGF6YkZxaUNlN0gxdmIzYW9NaVB6VDFHa0s1a2pRVWFZdmhpQTFJQi1ab0tIMFlpZ2lrR1lZNzk1MVNobGxVeVprRjFhRU9IMF9jdGNYcDlWMHhkZWI2RGZR?oc=5",
+   "source": "gn_aidd_discover",
+   "layer": "search",
+   "region": "domestic",
+   "published": "2026-12-02T19:10:26+00:00",
+   "summary": "英矽智能CEO亲身上阵参加AI设计止痛药人体试验！ 中国医药创新促进会",
+   "score": 39.9,
+   "attention": {
+    "score": 35,
+    "threshold": 50,
+    "selected": false,
+    "itype": "pipeline_progress",
+    "axes": {
+     "sig": 3.5,
+     "nov": 3.0,
+     "cred": 3.5,
+     "reson": 6.0,
+     "act": 1.0
+    },
+    "reason": "标题暗示AI设计止痛药已进入人体试验，具备一定临床转化意义，但仅有标题和摘要，缺少候选药物、试验阶段、样本量及疗效安全性"
+   },
+   "structure": {
+    "category": "industry_event",
+    "tags": [
+     "医疗"
+    ],
+    "subjects": [
+     "英矽智能"
+    ],
+    "scope": "single"
+   },
+   "event": {
+    "id": null,
+    "size": 1,
+    "sources": 1,
+    "heat": 0.0,
+    "representative": true
+   }
+  },
+  {
+   "title": "Argenx 凭借新数据开辟第二大药物业务",
+   "url": "https://www.biopharmadive.com/news/argenx-empasiprubart-multifocal-motor-neuropathy-study-results/876123",
+   "source": "biopharmadive",
+   "layer": "broad",
+   "region": "overseas",
+   "published": "2026-12-02T15:42:00+00:00",
+   "summary": "三期试验结果超出华尔街预期，显示 Argenx 的疗法 empasiprubart 有望成为一种罕见肌肉衰弱疾病的新治疗标准。",
+   "score": 40.8,
+   "attention": {
+    "score": 35,
+    "threshold": 46,
+    "selected": false,
+    "itype": "clinical_data",
+    "axes": {
+     "sig": 4.0,
+     "nov": 2.5,
+     "cred": 3.5,
+     "reson": 4.0,
+     "act": 1.5
+    },
+    "reason": "III期结果可能改变罕见病治疗格局，但摘要未给出终点、样本量或具体数据，且与AIDD方法或管线无直接关联。"
+   },
+   "structure": {
+    "category": "research_paper",
+    "tags": [
+     "医疗"
+    ],
+    "subjects": [
+     "Argenx"
+    ],
+    "scope": "single"
+   },
+   "event": {
+    "id": null,
+    "size": 1,
+    "sources": 1,
+    "heat": 0.0,
+    "representative": true
+   }
+  },
+  {
+   "title": "接触意味着什么？有限接触时间如何改变网络中的疫情",
+   "url": "https://arxiv.org/abs/2612.00120",
+   "source": "arxiv_qbio",
+   "layer": "primary",
+   "region": "overseas",
+   "published": "2026-12-02T05:00:00+00:00",
+   "summary": "网络疫情模型通常假设总接触时间与节点度成正比。研究者分析社交和性接触数据，发现……",
+   "score": 34.9,
+   "attention": null,
+   "structure": {
+    "category": "research_paper",
+    "tags": [
+     "医疗"
+    ],
+    "subjects": [],
+    "scope": "single"
+   },
+   "event": {
+    "id": null,
+    "size": 1,
+    "sources": 1,
+    "heat": 0.0,
+    "representative": true
+   }
+  },
+  {
+   "title": "PathoInvariant-PD：机制引导的域不变学习，用于血液转录组早期检测帕金森病",
+   "url": "https://arxiv.org/abs/2612.00417",
+   "source": "arxiv_qbio",
+   "layer": "primary",
+   "region": "overseas",
+   "published": "2026-12-02T05:00:00+00:00",
+   "summary": "帕金森病的血液基因表达特征很少能在不同实验室中复现，原因包括效应较小、批次差异……",
+   "score": 34.9,
+   "attention": null,
+   "structure": {
+    "category": "research_paper",
+    "tags": [
+     "医疗"
+    ],
+    "subjects": [],
+    "scope": "single"
+   },
+   "event": {
+    "id": null,
+    "size": 1,
+    "sources": 1,
+    "heat": 0.0,
+    "representative": true
+   }
+  },
+  {
+   "title": "识别预测性认知地图中的方向与时间加权",
+   "url": "https://arxiv.org/abs/2612.00566",
+   "source": "arxiv_qbio",
+   "layer": "primary",
+   "region": "overseas",
+   "published": "2026-12-02T05:00:00+00:00",
+   "summary": "后继表示（SR）通过对未来状态的折扣占据情况来描述当前状态。对神经数据的解读……",
+   "score": 34.9,
+   "attention": null,
+   "structure": {
+    "category": "research_paper",
+    "tags": [],
+    "subjects": [],
+    "scope": "single"
+   },
+   "event": {
+    "id": null,
+    "size": 1,
+    "sources": 1,
+    "heat": 0.0,
+    "representative": true
+   }
+  },
+  {
+   "title": "1,135人中，HAP成分的屏状核身份定义分子模板与个体MRI脑连接组相吻合",
+   "url": "https://arxiv.org/abs/2612.00570",
+   "source": "arxiv_qbio",
+   "layer": "primary",
+   "region": "overseas",
+   "published": "2026-12-02T05:00:00+00:00",
+   "summary": "识别与人类脑连接相关的分子过程，有助于将宏观影像表型与作用机制联系起来……",
+   "score": 34.9,
+   "attention": null,
+   "structure": {
+    "category": "research_paper",
+    "tags": [],
+    "subjects": [],
+    "scope": "single"
+   },
+   "event": {
+    "id": null,
+    "size": 1,
+    "sources": 1,
+    "heat": 0.0,
+    "representative": true
+   }
+  },
+  {
+   "title": "将人类高速公路汇入决策建模为依赖注视的证据累积",
+   "url": "https://arxiv.org/abs/2612.00592",
+   "source": "arxiv_qbio",
+   "layer": "primary",
+   "region": "overseas",
+   "published": "2026-12-02T05:00:00+00:00",
+   "summary": "人类驾驶行为模型有助于开发和测试高级驾驶辅助系统及自动驾驶系统……",
+   "score": 34.9,
+   "attention": null,
+   "structure": {
+    "category": "research_paper",
+    "tags": [
+     "自动驾驶"
+    ],
+    "subjects": [],
+    "scope": "single"
+   },
+   "event": {
+    "id": null,
+    "size": 1,
+    "sources": 1,
+    "heat": 0.0,
+    "representative": true
+   }
+  },
+  {
+   "title": "为声音之美设计：和谐优化保留事件的声音化",
+   "url": "https://arxiv.org/abs/2612.00852",
+   "source": "arxiv_qbio",
+   "layer": "primary",
+   "region": "overseas",
+   "published": "2026-12-02T05:00:00+00:00",
+   "summary": "研究通过和谐优化，将日常生活和自然中的事件节奏转化为悦耳声音。",
+   "score": 34.9,
+   "attention": null,
+   "structure": {
+    "category": "research_paper",
+    "tags": [],
+    "subjects": [],
+    "scope": "single"
+   },
+   "event": {
+    "id": null,
+    "size": 1,
+    "sources": 1,
+    "heat": 0.0,
+    "representative": true
+   }
+  },
+  {
+   "title": "交际目标影响社会接触下语言多样性的存续",
+   "url": "https://arxiv.org/abs/2612.01160",
+   "source": "arxiv_qbio",
+   "layer": "primary",
+   "region": "overseas",
+   "published": "2026-12-02T05:00:00+00:00",
+   "summary": "研究社区接触时交际目标如何影响语言差异的保留与趋同。",
+   "score": 34.9,
+   "attention": null,
+   "structure": {
+    "category": "research_paper",
+    "tags": [],
+    "subjects": [],
+    "scope": "single"
+   },
+   "event": {
+    "id": null,
+    "size": 1,
+    "sources": 1,
+    "heat": 0.0,
+    "representative": true
+   }
+  },
+  {
+   "title": "Noema：用一个可提示模型构建数字视觉大脑",
+   "url": "https://arxiv.org/abs/2612.01183",
+   "source": "arxiv_qbio",
+   "layer": "primary",
+   "region": "overseas",
+   "published": "2026-12-02T05:00:00+00:00",
+   "summary": "Noema旨在用一个可提示模型，统一预测刺激反应和解码等人脑视觉建模任务。",
+   "score": 34.9,
+   "attention": null,
+   "structure": {
+    "category": "research_paper",
+    "tags": [],
+    "subjects": [],
+    "scope": "single"
+   },
+   "event": {
+    "id": null,
+    "size": 1,
+    "sources": 1,
+    "heat": 0.0,
+    "representative": true
+   }
+  },
+  {
+   "title": "复杂性作为应对寄生虫的进化响应",
+   "url": "https://arxiv.org/abs/2612.01587",
+   "source": "arxiv_qbio",
+   "layer": "primary",
+   "region": "overseas",
+   "published": "2026-12-02T05:00:00+00:00",
+   "summary": "研究寄生虫是否会推动生物进化出更复杂的结构，以降低感染易感性。",
+   "score": 34.9,
+   "attention": null,
+   "structure": {
+    "category": "research_paper",
+    "tags": [],
+    "subjects": [],
+    "scope": "single"
+   },
+   "event": {
+    "id": null,
+    "size": 1,
+    "sources": 1,
+    "heat": 0.0,
+    "representative": true
+   }
+  },
+  {
+   "title": "SPM 26：神经影像分析与计算建模进展",
+   "url": "https://arxiv.org/abs/2612.01608",
+   "source": "arxiv_qbio",
+   "layer": "primary",
+   "region": "overseas",
+   "published": "2026-12-02T05:00:00+00:00",
+   "summary": "arXiv:2612.01608v1 新提交 摘要：统计参数映射（SPM）是用于分析神经影像数据和检验假设的开源软件包，旨在",
+   "score": 34.9,
+   "attention": null,
+   "structure": {
+    "category": "research_paper",
+    "tags": [
      "开源"
     ],
     "subjects": [],
@@ -513,233 +1849,15 @@
    }
   },
   {
-   "title": "STAT+：抗癌药接连取得成功，Genmab开启新篇章",
-   "url": "https://www.statnews.com/2026/11/23/genmab-cancer-drugs-oncology-clinical-trials",
-   "source": "stat",
+   "title": "微生物群落中的资源竞争与环境筛选",
+   "url": "https://arxiv.org/abs/2612.01748",
+   "source": "arxiv_qbio",
    "layer": "primary",
    "region": "overseas",
-   "published": "2026-11-23T09:30:00+00:00",
-   "summary": "丹麦生物技术公司Genmab在抗癌药研发方面势头良好，一个月内三项后期临床试验取得成功。",
-   "score": 53.5,
-   "attention": {
-    "score": 49,
-    "threshold": 36,
-    "selected": true,
-    "itype": "clinical_data",
-    "axes": {
-     "sig": 6.0,
-     "nov": 3.0,
-     "cred": 4.5,
-     "reson": 6.5,
-     "act": 1.5
-    },
-    "reason": "三款抗癌药在一个月内相继通过关键性临床试验具有较高产业意义，但正文缺少终点、样本量和具体药物数据，且内容主要聚焦商业化执"
-   },
-   "structure": {
-    "category": "opinion_analysis",
-    "tags": [
-     "医疗"
-    ],
-    "subjects": [
-     "Genmab"
-    ],
-    "scope": "composite"
-   },
-   "event": {
-    "id": null,
-    "size": 1,
-    "sources": 1,
-    "heat": 0.0,
-    "representative": true
-   }
-  },
-  {
-   "title": "研究发现肝病潜在治疗靶点",
-   "url": "https://www.genengnews.com/topics/drug-discovery/metabolic-pathway-identified-as-potential-target-for-liver-diseases",
-   "source": "gen",
-   "layer": "primary",
-   "region": "overseas",
-   "published": "2026-11-23T20:55:58+00:00",
-   "summary": "研究发现，晚期纤维化小鼠和患者的肝脏中EPHX1酶水平升高，并显示EPHX1会降低EET水平，从而促进肝纤维化。",
-   "score": 51.7,
-   "attention": {
-    "score": 46,
-    "threshold": 36,
-    "selected": true,
-    "itype": "research_paper",
-    "axes": {
-     "sig": 3.5,
-     "nov": 5.0,
-     "cred": 6.0,
-     "reson": 5.5,
-     "act": 2.5
-    },
-    "reason": "研究结合患者样本与小鼠敲除实验提示 EPHX1 通过降低 EET 促进肝纤维化，为潜在靶点提供了机制证据，但尚无药物干预"
-   },
-   "structure": {
-    "category": "research_paper",
-    "tags": [
-     "医疗"
-    ],
-    "subjects": [
-     "大阪公立大学"
-    ],
-    "scope": "single"
-   },
-   "event": {
-    "id": null,
-    "size": 1,
-    "sources": 1,
-    "heat": 0.0,
-    "representative": true
-   }
-  },
-  {
-   "title": "Roche乳腺癌药片获FDA第二项批准，市场空间扩大",
-   "url": "https://endpoints.news/roche-wins-second-fda-approval-for-breast-cancer-pill-opening-up-bigger-market",
-   "source": "endpoints",
-   "layer": "primary",
-   "region": "overseas",
-   "published": "2026-11-23T17:44:26+00:00",
-   "summary": "Roche的乳腺癌药物giredestrant周一获得FDA第二项批准，为这家瑞士药企打开早期疾病领域更大的潜在市场。",
-   "score": 53.3,
-   "attention": {
-    "score": 46,
-    "threshold": 36,
-    "selected": true,
-    "itype": "regulatory",
-    "axes": {
-     "sig": 5.5,
-     "nov": 2.5,
-     "cred": 5.0,
-     "reson": 4.5,
-     "act": 1.0
-    },
-    "reason": "giredestrant获得FDA新增适应症批准并扩大早期乳腺癌市场，属于重要商业化里程碑，但与AIDD直接关联有限，且"
-   },
-   "structure": {
-    "category": "industry_event",
-    "tags": [
-     "医疗"
-    ],
-    "subjects": [
-     "Roche"
-    ],
-    "scope": "single"
-   },
-   "event": {
-    "id": null,
-    "size": 1,
-    "sources": 1,
-    "heat": 0.0,
-    "representative": true
-   }
-  },
-  {
-   "title": "Kymera的STAT6降解剂在特应性皮炎中期试验达标",
-   "url": "https://endpoints.news/kymeras-stat6-degrader-clears-mid-stage-test-in-atopic-dermatitis",
-   "source": "endpoints",
-   "layer": "primary",
-   "region": "overseas",
-   "published": "2026-11-23T12:00:56+00:00",
-   "summary": "Kymera Therapeutics计划明年开展口服湿疹药物的3期试验。该药在中期研究中的结果超过华尔街的成功预期。",
-   "score": 51.2,
-   "attention": {
-    "score": 46,
-    "threshold": 36,
-    "selected": true,
-    "itype": "clinical_data",
-    "axes": {
-     "sig": 6.0,
-     "nov": 3.0,
-     "cred": 3.5,
-     "reson": 6.5,
-     "act": 1.5
-    },
-    "reason": "STAT6 降解剂计划推进至 III 期是有分量的管线节点，但所给材料没有中期试验的疗效、安全性或样本量数据，无法判断读"
-   },
-   "structure": {
-    "category": "research_paper",
-    "tags": [],
-    "subjects": [
-     "Kymera Therapeutics"
-    ],
-    "scope": "single"
-   },
-   "event": {
-    "id": null,
-    "size": 1,
-    "sources": 1,
-    "heat": 0.0,
-    "representative": true
-   }
-  },
-  {
-   "title": "Pharmalittle：Capricor杜氏肌营养不良药物、Lilly 2026年第15笔收购等",
-   "url": "https://www.statnews.com/pharmalot/2026/11/23/fda-rejects-capricor-duchenne-drug-lilly-acquires-loqus23-therapeutics",
-   "source": "stat",
-   "layer": "primary",
-   "region": "overseas",
-   "published": "2026-11-23T14:38:08+00:00",
-   "summary": "FDA再次拒绝了Capricor Therapeutics一款备受争议的实验性杜氏肌营养不良药物。",
-   "score": 52.3,
-   "attention": {
-    "score": 45,
-    "threshold": 36,
-    "selected": true,
-    "itype": "industry_event",
-    "axes": {
-     "sig": 3.0,
-     "nov": 3.0,
-     "cred": 4.5,
-     "reson": 6.0,
-     "act": 1.5
-    },
-    "reason": "这是一篇多条药企新闻的资讯合集，包含 FDA 再次拒绝杜氏肌营养不良症药物、礼来最高 7.25 亿美元收购及 II 期积"
-   },
-   "structure": {
-    "category": "industry_event",
-    "tags": [
-     "医疗"
-    ],
-    "subjects": [
-     "Capricor Therapeutics",
-     "Eli Lilly",
-     "Kymera"
-    ],
-    "scope": "composite"
-   },
-   "event": {
-    "id": null,
-    "size": 1,
-    "sources": 1,
-    "heat": 0.0,
-    "representative": true
-   }
-  },
-  {
-   "title": "Building the first single-cell transcriptome atlas for an adult vertebrate",
-   "url": "https://www.biotechniques.com/cell-and-tissue-biology/building-the-first-single-cell-transcriptome-atlas-for-an-adult-vertebrate",
-   "source": "biotechniques",
-   "layer": "broad",
-   "region": "overseas",
-   "published": "2026-11-23T08:10:18+00:00",
-   "summary": "Original story from the Massachusetts Institute of Technology (MIT; MA, USA). Researchers mapped gene activity across the entire body of a tiny fish, creating a resource for studyi",
-   "score": 46.7,
-   "attention": {
-    "score": 43,
-    "threshold": 46,
-    "selected": false,
-    "itype": "research_paper",
-    "axes": {
-     "sig": 4.0,
-     "nov": 5.5,
-     "cred": 4.0,
-     "reson": 5.0,
-     "act": 3.0
-    },
-    "reason": "全身性成年脊椎动物单细胞转录组图谱是有潜在基础研究和靶点发现价值的数据资源，但现有摘要缺少样本、覆盖范围、验证和可下载信"
-   },
+   "published": "2026-12-02T05:00:00+00:00",
+   "summary": "arXiv:2612.01748v1 新提交 摘要：微生物丰度相关性同时反映资源竞争和共同环境作用，使推断相关机制变得复杂",
+   "score": 34.9,
+   "attention": null,
    "structure": {
     "category": "research_paper",
     "tags": [],
@@ -755,126 +1873,23 @@
    }
   },
   {
-   "title": "大规模分析AlphaFold结构揭示生物体特异性理化特征",
-   "url": "https://journals.plos.org/ploscompbiol/article/asset?id=10.1371%2Fjournal.pcbi.1014929.XML",
-   "source": "plos_compbiol",
+   "title": "NVIDIA的Rev Lebaredian：美国制造业复兴靠人机协作",
+   "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian",
+   "source": "nvidia_genai",
    "layer": "primary",
    "region": "overseas",
-   "published": "2026-11-23T14:00:00+00:00",
-   "summary": "Michael J. Stam等人分析了大量蛋白质结构预测结果，研究不同生物体的特异性理化特征。",
-   "score": 40.6,
+   "published": "2026-12-02T01:19:00+00:00",
+   "summary": "NVIDIA物理AI仿真副总裁Rev Lebaredian周二在华盛顿特区的GTC大会上表示，过去几轮技术浪潮发生在数字领域，下一轮将发生在物理世界。",
+   "score": 34.4,
    "attention": null,
-   "structure": null,
-   "event": {
-    "id": null,
-    "size": 1,
-    "sources": 1,
-    "heat": 0.0,
-    "representative": true
-   }
-  },
-  {
-   "title": "BFEE3：用于绝对结合自由能计算的AI辅助综合平台",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43070961",
-   "source": "pubmed_jcim",
-   "layer": "primary",
-   "region": "overseas",
-   "published": "2026-11-23",
-   "summary": "基于分子模拟的蛋白质-配体及蛋白质-蛋白质复合物绝对结合自由能（ABFE）计算，已成为药物设计和蛋白质工程的重要工具。BFEE3提供AI辅助的计算平台。",
-   "score": 44.9,
-   "attention": {
-    "score": 40,
-    "threshold": 36,
-    "selected": true,
-    "itype": "research_paper",
-    "axes": {
-     "sig": 3.5,
-     "nov": 4.0,
-     "cred": 4.0,
-     "reson": 5.0,
-     "act": 4.5
-    },
-    "reason": "论文介绍用于绝对结合自由能计算的 AI 辅助平台，可能简化模拟流程，但摘要内容不完整，未见基准或实验验证，也无法确认工具"
-   },
-   "structure": null,
-   "event": {
-    "id": null,
-    "size": 1,
-    "sources": 1,
-    "heat": 0.0,
-    "representative": true
-   }
-  },
-  {
-   "title": "Intra-Cellular以140亿美元成功后，Sharon Mates创办新公司Ritzey Therapeutics",
-   "url": "https://endpoints.news/after-14b-intra-cellular-success-sharon-mates-returns-with-new-biotech-ritzey-therapeutics",
-   "source": "endpoints",
-   "layer": "primary",
-   "region": "overseas",
-   "published": "2026-11-23T12:00:11+00:00",
-   "summary": "Sharon Mates成立了新的神经和代谢药物开发初创公司，并获得1.125亿美元资金，计划验证能否复制此前生物技术公司的成功。",
-   "score": 45.6,
-   "attention": {
-    "score": 39,
-    "threshold": 36,
-    "selected": true,
-    "itype": "industry_event",
-    "axes": {
-     "sig": 3.0,
-     "nov": 2.0,
-     "cred": 4.0,
-     "reson": 5.0,
-     "act": 1.0
-    },
-    "reason": "Ritzey 获得 1.125 亿美元启动资金且创始人有显著过往成功，值得关注，但目前没有具体管线、技术路线或临床数据，"
-   },
-   "structure": {
-    "category": "industry_event",
-    "tags": [],
-    "subjects": [
-     "Sharon Mates",
-     "Ritzey Therapeutics"
-    ],
-    "scope": "single"
-   },
-   "event": {
-    "id": null,
-    "size": 1,
-    "sources": 1,
-    "heat": 0.0,
-    "representative": true
-   }
-  },
-  {
-   "title": "观点：中国研究机构依据《信息自由法》索取我的科研成果，我不得不提供",
-   "url": "https://www.statnews.com/2026/11/23/foia-scientific-research-china-legal-loophole",
-   "source": "stat",
-   "layer": "primary",
-   "region": "overseas",
-   "published": "2026-11-23T09:30:00+00:00",
-   "summary": "只需支付25美元并在线提交简单的《信息自由法》申请，一名中国“顾问”便获得了作者的科学研究成果。",
-   "score": 45.5,
-   "attention": {
-    "score": 39,
-    "threshold": 36,
-    "selected": true,
-    "itype": "regulatory",
-    "axes": {
-     "sig": 3.0,
-     "nov": 3.5,
-     "cred": 4.5,
-     "reson": 5.5,
-     "act": 2.0
-    },
-    "reason": "文章以作者亲历和 NIH 请求数量提出政府资助研究可经 FOIA 被境外申请者获取的政策漏洞，但属于观点评论，未提供足以"
-   },
    "structure": {
     "category": "opinion_analysis",
     "tags": [
-     "隐私合规"
+     "机器人",
+     "具身智能"
     ],
     "subjects": [
-     "NIH"
+     "NVIDIA"
     ],
     "scope": "single"
    },
@@ -887,26 +1902,69 @@
    }
   },
   {
-   "title": "用于诊断不明原因淋巴结肿大的多模态超声基础模型",
-   "url": "https://www.nature.com/articles/s41467-026-79690-4",
+   "title": "58万条ChatGPT消息揭示科学家如何使用AI",
+   "url": "https://www.nature.com/articles/d41586-026-03898-z",
+   "source": "nature_ml",
+   "layer": "primary",
+   "region": "overseas",
+   "published": "2026-12-02T00:00:00+00:00",
+   "summary": null,
+   "score": 34.2,
+   "attention": null,
+   "structure": {
+    "category": "research_paper",
+    "tags": [],
+    "subjects": [],
+    "scope": "single"
+   },
+   "event": {
+    "id": null,
+    "size": 1,
+    "sources": 1,
+    "heat": 0.0,
+    "representative": true
+   }
+  },
+  {
+   "title": "预印本激增：科学如何应对信息洪流？",
+   "url": "https://www.nature.com/articles/d41586-026-03881-8",
+   "source": "nature_ml",
+   "layer": "primary",
+   "region": "overseas",
+   "published": "2026-12-02T00:00:00+00:00",
+   "summary": "预印本数量快速增长，科学界面临如何处理大量未正式发表研究的问题。",
+   "score": 34.2,
+   "attention": null,
+   "structure": {
+    "category": "opinion_analysis",
+    "tags": [],
+    "subjects": [],
+    "scope": "unknown"
+   },
+   "event": {
+    "id": null,
+    "size": 1,
+    "sources": 1,
+    "heat": 0.0,
+    "representative": true
+   }
+  },
+  {
+   "title": "从SHAP到因果推断：提升女性重症护理风险预测",
+   "url": "https://www.nature.com/articles/s41598-026-82981-x",
    "source": "nature_compbio",
    "layer": "primary",
    "region": "overseas",
-   "published": "2026-11-23T00:00:00+00:00",
+   "published": "2026-12-02T00:00:00+00:00",
    "summary": null,
-   "score": 38.6,
+   "score": 34.2,
    "attention": null,
    "structure": {
     "category": "research_paper",
     "tags": [
-     "多模态",
      "医疗"
     ],
-    "subjects": [
-     "复旦大学",
-     "兰州大学第二医院",
-     "四川大学华西医院"
-    ],
+    "subjects": [],
     "scope": "single"
    },
    "event": {
@@ -918,14 +1976,64 @@
    }
   },
   {
-   "title": "电子显微镜绘制痘病毒机制图，发现成对“引擎”",
-   "url": "https://www.genengnews.com/topics/infectious-diseases/poxvirus-machinery-mapped-with-electron-microscopy-shows-paired-engines",
-   "source": "gen",
+   "title": "CBCT图像上颌窦黏膜增厚表征研究",
+   "url": "https://www.nature.com/articles/s41598-026-82894-9",
+   "source": "nature_compbio",
    "layer": "primary",
    "region": "overseas",
-   "published": "2026-11-23T23:50:24+00:00",
-   "summary": "冷冻电子断层成像直接捕捉到痘病毒核心内的关键分子机制，发现成对的RNA聚合酶及一种可能用于物质输出的通道。",
-   "score": 37.6,
+   "published": "2026-12-02T00:00:00+00:00",
+   "summary": null,
+   "score": 34.2,
+   "attention": null,
+   "structure": {
+    "category": "research_paper",
+    "tags": [
+     "医疗"
+    ],
+    "subjects": [],
+    "scope": "single"
+   },
+   "event": {
+    "id": null,
+    "size": 1,
+    "sources": 1,
+    "heat": 0.0,
+    "representative": true
+   }
+  },
+  {
+   "title": "多注意力深度学习与仿生优化识别植物病害",
+   "url": "https://www.nature.com/articles/s41598-026-83158-2",
+   "source": "nature_compbio",
+   "layer": "primary",
+   "region": "overseas",
+   "published": "2026-12-02T00:00:00+00:00",
+   "summary": null,
+   "score": 34.2,
+   "attention": null,
+   "structure": {
+    "category": "research_paper",
+    "tags": [],
+    "subjects": [],
+    "scope": "unknown"
+   },
+   "event": {
+    "id": null,
+    "size": 1,
+    "sources": 1,
+    "heat": 0.0,
+    "representative": true
+   }
+  },
+  {
+   "title": "协同卷积块：无需注意力机制的隐式特征重校准",
+   "url": "https://www.nature.com/articles/s41598-026-77270-6",
+   "source": "nature_compbio",
+   "layer": "primary",
+   "region": "overseas",
+   "published": "2026-12-02T00:00:00+00:00",
+   "summary": null,
+   "score": 34.2,
    "attention": null,
    "structure": {
     "category": "research_paper",
@@ -942,24 +2050,73 @@
    }
   },
   {
-   "title": "Optum Rx首席执行官押注消费者愿为处方药比价",
-   "url": "https://endpoints.news/optum-rx-ceo-bets-people-are-ready-to-shop-for-their-prescriptions",
-   "source": "endpoints",
+   "title": "Multi-GAE：多重网络中的图自编码器链接预测",
+   "url": "https://www.nature.com/articles/s41598-026-82554-y",
+   "source": "nature_compbio",
    "layer": "primary",
    "region": "overseas",
-   "published": "2026-11-23T18:30:25+00:00",
-   "summary": "UnitedHealth Group旗下Optum Rx正为更多消费者货比三家购买医疗服务的未来做准备，其中可能包括使用个人AI代理寻找合适选择。",
-   "score": 36.9,
+   "published": "2026-12-02T00:00:00+00:00",
+   "summary": null,
+   "score": 34.2,
+   "attention": null,
+   "structure": {
+    "category": "research_paper",
+    "tags": [],
+    "subjects": [],
+    "scope": "unknown"
+   },
+   "event": {
+    "id": null,
+    "size": 1,
+    "sources": 1,
+    "heat": 0.0,
+    "representative": true
+   }
+  },
+  {
+   "title": "NVIDIA的Kari Briski：开放模型正推动软件开发与构建发生“根本性转变”",
+   "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models",
+   "source": "nvidia_genai",
+   "layer": "primary",
+   "region": "overseas",
+   "published": "2026-12-01T23:13:57+00:00",
+   "summary": "NVIDIA开放模型与软件副总裁Kari Briski在专题演讲开场时表示：“软件开发与构建正经历根本性转变。”",
+   "score": 34.1,
+   "attention": null,
+   "structure": {
+    "category": "opinion_analysis",
+    "tags": [],
+    "subjects": [
+     "NVIDIA"
+    ],
+    "scope": "single"
+   },
+   "event": {
+    "id": null,
+    "size": 1,
+    "sources": 1,
+    "heat": 0.0,
+    "representative": true
+   }
+  },
+  {
+   "title": "NVIDIA 的 Justin Boitano：构建安全智能体的技术基础",
+   "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security",
+   "source": "nvidia_genai",
+   "layer": "primary",
+   "region": "overseas",
+   "published": "2026-12-01T22:23:50+00:00",
+   "summary": "Justin Boitano 表示，部署智能体需要安全可信的基础设施，NVIDIA 正与合作伙伴协作，为各行业构建相关系统。",
+   "score": 34.0,
    "attention": null,
    "structure": {
     "category": "opinion_analysis",
     "tags": [
      "智能体",
-     "医疗"
+     "安全对齐"
     ],
     "subjects": [
-     "Optum Rx",
-     "UnitedHealth Group"
+     "NVIDIA"
     ],
     "scope": "single"
    },
@@ -972,41 +2129,23 @@
    }
   },
   {
-   "title": "报告称医疗保健领域AI支出超过其他行业",
-   "url": "https://endpoints.news/healthcare-spending-on-ai-surpasses-other-sectors-report-says",
-   "source": "endpoints",
+   "title": "NVIDIA 的 Ian Buck：美国的 SI 基础设施正在本土建设，并将进入轨道",
+   "url": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26",
+   "source": "nvidia_genai",
    "layer": "primary",
    "region": "overseas",
-   "published": "2026-11-23T18:05:58+00:00",
-   "summary": "医疗保健领域的AI支出在2026年达到37亿美元，高于2025年的15亿美元。Menlo Ventures报告称，该行业的AI支出超过其他行业。",
-   "score": 36.8,
-   "attention": null,
-   "structure": null,
-   "event": {
-    "id": null,
-    "size": 1,
-    "sources": 1,
-    "heat": 0.0,
-    "representative": true
-   }
-  },
-  {
-   "title": "增强 Transformer 残差连接",
-   "url": "https://research.google/blog/supercharging-transformer-residual-connections",
-   "source": "google_research",
-   "layer": "primary",
-   "region": "overseas",
-   "published": "2026-11-23T17:21:12+00:00",
-   "summary": "算法与理论",
-   "score": 36.7,
+   "published": "2026-12-01T22:12:59+00:00",
+   "summary": "Ian Buck 周二在华盛顿特区的 GTC 表示，NVIDIA 明年将把 Vera Rubin 超级计算机送入轨道，并发布了 NVIDIA Kyber Galaxy。",
+   "score": 34.0,
    "attention": null,
    "structure": {
-    "category": "research_paper",
+    "category": "product_launch",
     "tags": [
-     "训练"
+     "算力",
+     "芯片"
     ],
     "subjects": [
-     "Google Research"
+     "NVIDIA"
     ],
     "scope": "single"
    },
@@ -1019,99 +2158,17 @@
    }
   },
   {
-   "title": "德国2024至2025季呼吸道疾病活动的多模型预测",
-   "url": "https://journals.plos.org/ploscompbiol/article/asset?id=10.1371%2Fjournal.pcbi.1014985.XML",
-   "source": "plos_compbiol",
+   "title": "儿童、人工智能与聊天机器人",
+   "url": "https://news.mit.edu/2026/children-ai-and-chatbots-1201",
+   "source": "mit_news_ai",
    "layer": "primary",
    "region": "overseas",
-   "published": "2026-11-23T14:00:00+00:00",
-   "summary": "研究者利用多模型方法，预测德国2024至2025季的呼吸道疾病活动。",
-   "score": 36.2,
+   "published": "2026-12-01T22:00:00+00:00",
+   "summary": "在今年的 Arthur Miller 科学与伦理讲座上，专家讨论了人工智能对儿童、儿童设备及其行为的影响。",
+   "score": 34.0,
    "attention": null,
    "structure": {
-    "category": "research_paper",
-    "tags": [
-     "医疗"
-    ],
-    "subjects": [],
-    "scope": "single"
-   },
-   "event": {
-    "id": null,
-    "size": 1,
-    "sources": 1,
-    "heat": 0.0,
-    "representative": true
-   }
-  },
-  {
-   "title": "资源有限地区HIV女性宫颈癌筛查意识的对话式AI技术",
-   "url": "https://journals.plos.org/digitalhealth/article/asset?id=10.1371%2Fjournal.pdig.0001837.XML",
-   "source": "plos_digitalhealth",
-   "layer": "primary",
-   "region": "overseas",
-   "published": "2026-11-23T14:00:00+00:00",
-   "summary": "研究采用共同设计方法，开发面向资源有限地区HIV女性的对话式人工智能宫颈癌筛查宣传技术。",
-   "score": 36.2,
-   "attention": null,
-   "structure": {
-    "category": "research_paper",
-    "tags": [
-     "医疗",
-     "智能体"
-    ],
-    "subjects": [],
-    "scope": "single"
-   },
-   "event": {
-    "id": null,
-    "size": 1,
-    "sources": 1,
-    "heat": 0.0,
-    "representative": true
-   }
-  },
-  {
-   "title": "一年多来首次预防服务小组会议以秘密投票进行",
-   "url": "https://www.statnews.com/2026/11/23/health-news-preventive-services-panel-votes-cast-in-private",
-   "source": "stat",
-   "layer": "primary",
-   "region": "overseas",
-   "published": "2026-11-23T13:04:19+00:00",
-   "summary": "该医学专家小组自2025年以来首次召开会议，讨论RFK Jr.对科学和医学带来的变化，并以秘密方式投票。",
-   "score": 36.1,
-   "attention": null,
-   "structure": {
-    "category": "industry_event",
-    "tags": [
-     "医疗"
-    ],
-    "subjects": [
-     "U.S. Preventive Services Task Force",
-     "Robert F. Kennedy Jr."
-    ],
-    "scope": "single"
-   },
-   "event": {
-    "id": null,
-    "size": 1,
-    "sources": 1,
-    "heat": 0.0,
-    "representative": true
-   }
-  },
-  {
-   "title": "因果事件网络：纠缠张量图、连接组商拓扑与主观体验的几何对偶",
-   "url": "https://arxiv.org/abs/2611.26646",
-   "source": "arxiv_qbio",
-   "layer": "primary",
-   "region": "overseas",
-   "published": "2026-11-23T05:00:00+00:00",
-   "summary": "论文提出一种受色彩约束的张量积构造，可生成稀疏循环计算图，其颜色……",
-   "score": 35.1,
-   "attention": null,
-   "structure": {
-    "category": "research_paper",
+    "category": "opinion_analysis",
     "tags": [],
     "subjects": [],
     "scope": "single"
@@ -1125,116 +2182,20 @@
    }
   },
   {
-   "title": "有限空间异质易感-感染-易感及易感-感染-康复系统中的感染传播与随机灭绝",
-   "url": "https://arxiv.org/abs/2611.26792",
-   "source": "arxiv_qbio",
+   "title": "一种新型记忆机制助机器人学习复杂技能",
+   "url": "https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201",
+   "source": "mit_news_ai",
    "layer": "primary",
    "region": "overseas",
-   "published": "2026-11-23T05:00:00+00:00",
-   "summary": "人口波动可能使有限规模的疫情种群进入无病吸收态，即使对应的无限种群……",
-   "score": 35.1,
-   "attention": null,
-   "structure": {
-    "category": "research_paper",
-    "tags": [],
-    "subjects": [],
-    "scope": "single"
-   },
-   "event": {
-    "id": null,
-    "size": 1,
-    "sources": 1,
-    "heat": 0.0,
-    "representative": true
-   }
-  },
-  {
-   "title": "表面线索胜过结构：探测LLM在脑连接图上的表现",
-   "url": "https://arxiv.org/abs/2611.26913",
-   "source": "arxiv_qbio",
-   "layer": "primary",
-   "region": "overseas",
-   "published": "2026-11-23T05:00:00+00:00",
-   "summary": "静息态功能磁共振成像（rs-fMRI）可无创呈现大脑不同区域间的功能交互。",
-   "score": 35.1,
+   "published": "2026-12-01T21:35:00+00:00",
+   "summary": "该方法利用大型视觉语言模型，教小型模型记住机器人周围环境的关键信息，使机器人反应更灵敏、应变能力更强。",
+   "score": 34.0,
    "attention": null,
    "structure": {
     "category": "research_paper",
     "tags": [
-     "医疗"
-    ],
-    "subjects": [],
-    "scope": "single"
-   },
-   "event": {
-    "id": null,
-    "size": 1,
-    "sources": 1,
-    "heat": 0.0,
-    "representative": true
-   }
-  },
-  {
-   "title": "优化视觉抗噪性会产生序列依赖",
-   "url": "https://arxiv.org/abs/2611.26949",
-   "source": "arxiv_qbio",
-   "layer": "primary",
-   "region": "overseas",
-   "published": "2026-11-23T05:00:00+00:00",
-   "summary": "研究探讨视觉系统近期经历如何塑造当前感知，并提出视觉抗噪性优化可产生序列依赖。",
-   "score": 35.1,
-   "attention": null,
-   "structure": {
-    "category": "research_paper",
-    "tags": [],
-    "subjects": [],
-    "scope": "single"
-   },
-   "event": {
-    "id": null,
-    "size": 1,
-    "sources": 1,
-    "heat": 0.0,
-    "representative": true
-   }
-  },
-  {
-   "title": "半规则混合数组的渐近计数与信息可加性",
-   "url": "https://arxiv.org/abs/2611.26990",
-   "source": "arxiv_qbio",
-   "layer": "primary",
-   "region": "overseas",
-   "published": "2026-11-23T05:00:00+00:00",
-   "summary": "研究基因组数据中的混合数组，即记录各位置局部祖源和等位基因的矩阵对，并分析其渐近计数及信息何时可加。",
-   "score": 35.1,
-   "attention": null,
-   "structure": {
-    "category": "research_paper",
-    "tags": [],
-    "subjects": [],
-    "scope": "single"
-   },
-   "event": {
-    "id": null,
-    "size": 1,
-    "sources": 1,
-    "heat": 0.0,
-    "representative": true
-   }
-  },
-  {
-   "title": "指令阶梯下视觉语言模型的经典视觉错觉",
-   "url": "https://arxiv.org/abs/2611.27242",
-   "source": "arxiv_qbio",
-   "layer": "primary",
-   "region": "overseas",
-   "published": "2026-11-23T05:00:00+00:00",
-   "summary": "研究考察视觉语言模型面对经典视觉错觉时的回答，并通过逐步变化的指令探查模型判断错觉的能力。",
-   "score": 35.1,
-   "attention": null,
-   "structure": {
-    "category": "research_paper",
-    "tags": [
+     "机器人",
+     "具身智能",
      "多模态"
     ],
     "subjects": [],
@@ -1249,379 +2210,101 @@
    }
   },
   {
-   "title": "一步自组装脂质聚合物涂层实现原生样本连续生物传感",
-   "url": "https://arxiv.org/abs/2611.27422",
-   "source": "arxiv_qbio",
+   "title": "药品定价保护开始出现在制药授权交易中",
+   "url": "https://endpoints.news/drug-pricing-protections-are-starting-to-show-up-in-pharma-licensing-deals",
+   "source": "endpoints",
    "layer": "primary",
    "region": "overseas",
-   "published": "2026-11-23T05:00:00+00:00",
-   "summary": "研究提出一步自组装脂质聚合物涂层，用于复杂生物样本中的直接连续生物传感，以应对交叉反应问题。",
-   "score": 35.1,
-   "attention": null,
-   "structure": {
-    "category": "research_paper",
-    "tags": [
-     "医疗"
-    ],
-    "subjects": [],
-    "scope": "single"
-   },
-   "event": {
-    "id": null,
-    "size": 1,
-    "sources": 1,
-    "heat": 0.0,
-    "representative": true
-   }
-  },
-  {
-   "title": "营养限制驱动交叉喂养微生物群落中的图灵不稳定性",
-   "url": "https://arxiv.org/abs/2611.27534",
-   "source": "arxiv_qbio",
-   "layer": "primary",
-   "region": "overseas",
-   "published": "2026-11-23T05:00:00+00:00",
-   "summary": "研究分析营养限制如何在通过代谢物交换形成的微生物群落中引发图灵不稳定性。",
-   "score": 35.1,
-   "attention": null,
-   "structure": {
-    "category": "research_paper",
-    "tags": [],
-    "subjects": [],
-    "scope": "single"
-   },
-   "event": {
-    "id": null,
-    "size": 1,
-    "sources": 1,
-    "heat": 0.0,
-    "representative": true
-   }
-  },
-  {
-   "title": "蜂巢温度的临界减速无法预警蜂群崩溃",
-   "url": "https://arxiv.org/abs/2611.27766",
-   "source": "arxiv_qbio",
-   "layer": "primary",
-   "region": "overseas",
-   "published": "2026-11-23T05:00:00+00:00",
-   "summary": "研究发现，基于临界减速的早期预警信号无法为蜜蜂蜂群崩溃提供可操作的预警。",
-   "score": 35.1,
-   "attention": null,
-   "structure": {
-    "category": "research_paper",
-    "tags": [],
-    "subjects": [],
-    "scope": "single"
-   },
-   "event": {
-    "id": null,
-    "size": 1,
-    "sources": 1,
-    "heat": 0.0,
-    "representative": true
-   }
-  },
-  {
-   "title": "带反馈的四步行动循环：日常自我调节框架",
-   "url": "https://arxiv.org/abs/2611.27795",
-   "source": "arxiv_qbio",
-   "layer": "primary",
-   "region": "overseas",
-   "published": "2026-11-23T05:00:00+00:00",
-   "summary": "论文提出一种可教学的感知—行动框架，描述日常压力如何由熟悉线索、快速威胁判断、自动反应及身体持续反应形成。",
-   "score": 35.1,
-   "attention": null,
-   "structure": {
-    "category": "research_paper",
-    "tags": [],
-    "subjects": [],
-    "scope": "single"
-   },
-   "event": {
-    "id": null,
-    "size": 1,
-    "sources": 1,
-    "heat": 0.0,
-    "representative": true
-   }
-  },
-  {
-   "title": "空间神经元—胶质细胞微环路模型中的分数沉默",
-   "url": "https://arxiv.org/abs/2611.27847",
-   "source": "arxiv_qbio",
-   "layer": "primary",
-   "region": "overseas",
-   "published": "2026-11-23T05:00:00+00:00",
-   "summary": "研究空间神经元—胶质细胞微环路模型在整体去极化下，锥体神经元自组织分数沉默的现象，探讨其与神经组织病理性转变的关联。",
-   "score": 35.1,
-   "attention": null,
-   "structure": {
-    "category": "research_paper",
-    "tags": [
-     "医疗"
-    ],
-    "subjects": [],
-    "scope": "single"
-   },
-   "event": {
-    "id": null,
-    "size": 1,
-    "sources": 1,
-    "heat": 0.0,
-    "representative": true
-   }
-  },
-  {
-   "title": "神经—胶质—血管单元的空间模型",
-   "url": "https://arxiv.org/abs/2611.27888",
-   "source": "arxiv_qbio",
-   "layer": "primary",
-   "region": "overseas",
-   "published": "2026-11-23T05:00:00+00:00",
-   "summary": "花生四烯酸代谢物可引起血管收缩或舒张，进而影响神经元活动。论文研究花生四烯酸对神经—胶质—血管单元稳定性的调控作用。",
-   "score": 35.1,
-   "attention": null,
-   "structure": {
-    "category": "research_paper",
-    "tags": [
-     "医疗"
-    ],
-    "subjects": [],
-    "scope": "single"
-   },
-   "event": {
-    "id": null,
-    "size": 1,
-    "sources": 1,
-    "heat": 0.0,
-    "representative": true
-   }
-  },
-  {
-   "title": "哺乳动物性腺发育：卵巢与睾丸细胞谱系",
-   "url": "https://arxiv.org/abs/2611.27933",
-   "source": "arxiv_qbio",
-   "layer": "primary",
-   "region": "overseas",
-   "published": "2026-11-23T05:00:00+00:00",
-   "summary": "睾丸和卵巢的发育需要多种细胞类型协同形成并组装。论文综述相关细胞谱系的起源、命运指定与分化。",
-   "score": 35.1,
-   "attention": null,
-   "structure": {
-    "category": "research_paper",
-    "tags": [],
-    "subjects": [],
-    "scope": "single"
-   },
-   "event": {
-    "id": null,
-    "size": 1,
-    "sources": 1,
-    "heat": 0.0,
-    "representative": true
-   }
-  },
-  {
-   "title": "医疗AI烧钱十年，凭什么医渡科技(02158)先赚到了钱？-证券之星 - 证券之星",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0tOGxhbk1pWnE3WHMwYWdvejFEN3Z6NTRnaGlCempMbzAwMVh0UUx5ZU1KRjRNa25DcXF1Z2VCNENiZ19JUWtYeUdQWnRrVTQ5VGJIMi0tLUEwLUN0ZHc?oc=5",
-   "source": "gn_med_llm",
-   "layer": "search",
-   "region": "domestic",
-   "published": "2026-11-24T01:38:23+00:00",
-   "summary": "医疗AI烧钱十年，凭什么医渡科技(02158)先赚到了钱？-证券之星 证券之星",
-   "score": 35.1,
-   "attention": null,
-   "structure": {
-    "category": "opinion_analysis",
-    "tags": [
-     "医疗",
-     "金融"
-    ],
-    "subjects": [
-     "医渡科技"
-    ],
-    "scope": "single"
-   },
-   "event": {
-    "id": null,
-    "size": 1,
-    "sources": 1,
-    "heat": 0.0,
-    "representative": true
-   }
-  },
-  {
-   "title": "基于深度学习的番茄叶片病害检测",
-   "url": "https://www.nature.com/articles/s41598-026-63301-9",
-   "source": "nature_compbio",
-   "layer": "primary",
-   "region": "overseas",
-   "published": "2026-11-23T00:00:00+00:00",
-   "summary": "研究面向精准农业的番茄叶片病害检测，并比较 EfficientNetB0 与 MobileNetV2 的表现。",
-   "score": 34.5,
-   "attention": null,
-   "structure": {
-    "category": "research_paper",
-    "tags": [],
-    "subjects": [],
-    "scope": "single"
-   },
-   "event": {
-    "id": null,
-    "size": 1,
-    "sources": 1,
-    "heat": 0.0,
-    "representative": true
-   }
-  },
-  {
-   "title": "使用真实数据与模拟数据比较评估 GEE 和 QLS",
-   "url": "https://www.nature.com/articles/s41598-026-78508-z",
-   "source": "nature_compbio",
-   "layer": "primary",
-   "region": "overseas",
-   "published": "2026-11-23T00:00:00+00:00",
-   "summary": "论文使用真实数据和模拟数据，对纵向数据分析中的 GEE 与 QLS 进行比较评估。",
-   "score": 34.5,
-   "attention": null,
-   "structure": {
-    "category": "research_paper",
-    "tags": [],
-    "subjects": [],
-    "scope": "single"
-   },
-   "event": {
-    "id": null,
-    "size": 1,
-    "sources": 1,
-    "heat": 0.0,
-    "representative": true
-   }
-  },
-  {
-   "title": "图状态空间模型联合预测发酵过程中的光密度与酪氨酸浓度",
-   "url": "https://www.nature.com/articles/s41598-026-81441-w",
-   "source": "nature_compbio",
-   "layer": "primary",
-   "region": "overseas",
-   "published": "2026-11-23T00:00:00+00:00",
-   "summary": null,
-   "score": 34.5,
-   "attention": null,
-   "structure": {
-    "category": "research_paper",
-    "tags": [],
-    "subjects": [],
-    "scope": "unknown"
-   },
-   "event": {
-    "id": null,
-    "size": 1,
-    "sources": 1,
-    "heat": 0.0,
-    "representative": true
-   }
-  },
-  {
-   "title": "基于图的残差细化方法改进层次文本分类的局部预测",
-   "url": "https://www.nature.com/articles/s41598-026-81015-w",
-   "source": "nature_compbio",
-   "layer": "primary",
-   "region": "overseas",
-   "published": "2026-11-23T00:00:00+00:00",
-   "summary": null,
-   "score": 34.5,
-   "attention": null,
-   "structure": {
-    "category": "research_paper",
-    "tags": [],
-    "subjects": [],
-    "scope": "unknown"
-   },
-   "event": {
-    "id": null,
-    "size": 1,
-    "sources": 1,
-    "heat": 0.0,
-    "representative": true
-   }
-  },
-  {
-   "title": "图表显示，AI冲击正扰乱新一代数学家",
-   "url": "https://www.nature.com/articles/d41586-026-03795-5",
-   "source": "nature_ml",
-   "layer": "primary",
-   "region": "overseas",
-   "published": "2026-11-23T00:00:00+00:00",
-   "summary": null,
-   "score": 34.5,
-   "attention": null,
-   "structure": {
-    "category": "opinion_analysis",
-    "tags": [],
-    "subjects": [],
-    "scope": "unknown"
-   },
-   "event": {
-    "id": null,
-    "size": 1,
-    "sources": 1,
-    "heat": 0.0,
-    "representative": true
-   }
-  },
-  {
-   "title": "壳聚糖通过多靶点催化酶结合和静电膜破坏，对淡色库蚊产生双重杀虫作用",
-   "url": "https://www.nature.com/articles/s41598-026-76064-0",
-   "source": "nature_drugdisc_aidd",
-   "layer": "primary",
-   "region": "overseas",
-   "published": "2026-11-23T00:00:00+00:00",
-   "summary": null,
-   "score": 34.5,
-   "attention": null,
-   "structure": {
-    "category": "research_paper",
-    "tags": [],
-    "subjects": [],
-    "scope": "single"
-   },
-   "event": {
-    "id": null,
-    "size": 1,
-    "sources": 1,
-    "heat": 0.0,
-    "representative": true
-   }
-  },
-  {
-   "title": "Why today’s leading drug developers are fine-tuning open models on their own data",
-   "url": "https://www.biopharmadive.com/spons/why-todays-leading-drug-developers-are-fine-tuning-open-models-on-their-ow/875153",
-   "source": "biopharmadive",
-   "layer": "broad",
-   "region": "overseas",
-   "published": "2026-11-23T10:00:00+00:00",
-   "summary": "Open or proprietary AI models? What drug developers should weigh before they fine-tune.",
-   "score": 39.7,
+   "published": "2026-12-01T18:03:03+00:00",
+   "summary": "Donald Trump总统的“最惠国”定价政策旨在降低美国药价，将药价与其他国家的价格挂钩，包括欧洲国家的价格……",
+   "score": 40.6,
    "attention": {
     "score": 34,
-    "threshold": 46,
+    "threshold": 36,
     "selected": false,
-    "itype": "industry_event",
+    "itype": "platform_release",
     "axes": {
-     "sig": 2.0,
-     "nov": 2.0,
-     "cred": 2.0,
-     "reson": 5.5,
-     "act": 2.5
+     "sig": 3.5,
+     "nov": 3.0,
+     "cred": 3.0,
+     "reson": 4.5,
+     "act": 1.5
     },
-    "reason": "标题和摘要只提出开发者选择开放或专有模型及微调的考量，未给出具体数据、方法或可复现结果。"
+    "reason": "药价保护条款开始进入药品许可交易，提示最惠国定价政策可能影响商业化风险分配，但截断的摘要未提供具体交易、金额或条款，尚不"
    },
    "structure": {
-    "category": "tutorial_explainer",
+    "category": "industry_event",
     "tags": [
-     "微调",
+     "价格",
+     "法律"
+    ],
+    "subjects": [
+     "Donald Trump"
+    ],
+    "scope": "single"
+   },
+   "event": {
+    "id": null,
+    "size": 1,
+    "sources": 1,
+    "heat": 0.0,
+    "representative": true
+   }
+  },
+  {
+   "title": "前BeOne高管打造癌症生物科技公司，交易额最高达12亿美元",
+   "url": "https://endpoints.news/former-beone-exec-builds-new-cancer-biotech-in-up-to-1-2b-china-deal",
+   "source": "endpoints",
+   "layer": "primary",
+   "region": "overseas",
+   "published": "2026-12-01T16:03:30+00:00",
+   "summary": "又一家生物科技公司依托中国快速发展的药物研发产业实验性药物起步。总部位于加州圣卡洛斯的Bravera Bio成为最新案例。",
+   "score": 40.5,
+   "attention": {
+    "score": 34,
+    "threshold": 36,
+    "selected": false,
+    "itype": "platform_release",
+    "axes": {
+     "sig": 4.0,
+     "nov": 3.5,
+     "cred": 3.5,
+     "reson": 5.0,
+     "act": 1.0
+    },
+    "reason": "标题称新公司以最高12亿美元的中国研发药物交易起步，具有一定交易与管线信号，但摘要截断、缺少交易结构和技术细节，无法判断"
+   },
+   "structure": {
+    "category": "industry_event",
+    "tags": [
+     "医疗"
+    ],
+    "subjects": [
+     "Bravera Bio"
+    ],
+    "scope": "single"
+   },
+   "event": {
+    "id": null,
+    "size": 1,
+    "sources": 1,
+    "heat": 0.0,
+    "representative": true
+   }
+  },
+  {
+   "title": "工作相关肌肉骨骼疾病影响英国近50万名工人",
+   "url": "https://pharmafile.com/news/work-related-musculoskeletal-disorders-affect-half-a-million-gb-workers",
+   "source": "pharmafile",
+   "layer": "broad",
+   "region": "overseas",
+   "published": "2026-12-02T23:30:00+00:00",
+   "summary": "据报告，2025/26年英国约47.7万名工人患工作相关肌肉骨骼疾病，占相关健康问题的26%。",
+   "score": 34.0,
+   "attention": null,
+   "structure": {
+    "category": "research_paper",
+    "tags": [
      "医疗"
     ],
     "subjects": [],
@@ -1636,45 +2319,23 @@
    }
   },
   {
-   "title": "高能斯特-爱因斯坦电导率二氰胺阴离子离子液体的逆向设计",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43070976",
-   "source": "pubmed_jcim",
+   "title": "DEA永久放宽受管制药物的远程处方规定",
+   "url": "https://endpoints.news/dea-permanently-eases-virtual-prescribing-of-controlled-substances",
+   "source": "endpoints",
    "layer": "primary",
    "region": "overseas",
-   "published": "2026-11-23",
-   "summary": "离子液体具有宽电化学窗口、低挥发性和设计灵活等特点，是新一代储能器件的潜在电解质，但其庞大的设计空间使传统试错法难以应对。",
-   "score": 32.1,
+   "published": "2026-12-01T18:39:55+00:00",
+   "summary": "美国缉毒局周一发布新规，为部分医疗服务提供者开辟远程医疗开具受管制药物处方的途径，无需事先……",
+   "score": 33.6,
    "attention": null,
    "structure": {
-    "category": "research_paper",
-    "tags": [],
-    "subjects": [],
-    "scope": "single"
-   },
-   "event": {
-    "id": null,
-    "size": 1,
-    "sources": 1,
-    "heat": 0.0,
-    "representative": true
-   }
-  },
-  {
-   "title": "用于合成路线评估的专家增强深度学习方法",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43070963",
-   "source": "pubmed_jcim",
-   "layer": "primary",
-   "region": "overseas",
-   "published": "2026-11-23",
-   "summary": "多步合成路线选择是计算机辅助合成规划的主要瓶颈，原因包括高质量负样本稀缺，且单条已报道路线无法充分评估路线质量。研究提出一种专家增强方法。",
-   "score": 32.1,
-   "attention": null,
-   "structure": {
-    "category": "research_paper",
+    "category": "industry_event",
     "tags": [
-     "训练"
+     "医疗"
     ],
-    "subjects": [],
+    "subjects": [
+     "Drug Enforcement Administration"
+    ],
     "scope": "single"
    },
    "event": {
@@ -1686,19 +2347,26 @@
    }
   },
   {
-   "title": "分子堆积如何控制π堆积自由基二聚体的电子结构",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43070953",
-   "source": "pubmed_jcim",
+   "title": "NVIDIA与AWS在Amazon EC2推出Vera Rubin",
+   "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai",
+   "source": "nvidia_genai",
    "layer": "primary",
    "region": "overseas",
-   "published": "2026-11-23",
-   "summary": "《化学信息与建模杂志》刊载。π堆积自由基的电子性质对分子堆积的细微变化高度敏感。研究结合密度泛函理论计算与描述符机器学习，探究控制这些相互作用的结构特征。",
-   "score": 32.1,
+   "published": "2026-12-01T18:00:22+00:00",
+   "summary": "搭载NVIDIA Vera Rubin平台的Amazon EC2 P7 UltraServers和实例现已正式商用，包括Vera Rubin NVL72系统，扩大了AWS客户的使用渠道。",
+   "score": 33.5,
    "attention": null,
    "structure": {
-    "category": "research_paper",
-    "tags": [],
-    "subjects": [],
+    "category": "model_release",
+    "tags": [
+     "智能体",
+     "具身智能",
+     "算力"
+    ],
+    "subjects": [
+     "NVIDIA",
+     "AWS"
+    ],
     "scope": "single"
    },
    "event": {
@@ -1710,14 +2378,14 @@
    }
   },
   {
-   "title": "患者服务自动化遇到异常时谁来接手？",
-   "url": "https://pharmatimes.com/thought_leadership/bedside-manners",
-   "source": "pharmatimes",
-   "layer": "broad",
+   "title": "AI医疗是否会成为新一代远程医疗？",
+   "url": "https://endpoints.news/is-ai-care-the-new-telehealth",
+   "source": "endpoints",
+   "layer": "primary",
    "region": "overseas",
-   "published": "2026-11-23T14:49:50+00:00",
-   "summary": "当患者援助自动化流程遇到异常时，由谁接手处理？",
-   "score": 32.4,
+   "published": "2026-12-01T17:17:55+00:00",
+   "summary": "今年我们多次讨论AI医生，即能够代替或辅助人类临床医生治疗患者疾病的AI系统。作者不时会发现自己……",
+   "score": 33.5,
    "attention": null,
    "structure": {
     "category": "opinion_analysis",
@@ -1736,201 +2404,18 @@
    }
   },
   {
-   "title": "众议院委员会发布美中生物技术竞争最终报告",
-   "url": "https://endpoints.news/house-committee-issues-final-report-on-us-china-biotech-race",
-   "source": "endpoints",
+   "title": "借助Google Antigravity精准整理科学数据并核验引用",
+   "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity",
+   "source": "deepmind",
    "layer": "primary",
    "region": "overseas",
-   "published": "2026-11-23T16:00:13+00:00",
-   "summary": "一个专注于对华经济竞争的众议院小组警告称，中国生物技术实力不断增强，加上美国存在多项低效问题，正改变竞争格局。",
-   "score": 39.4,
-   "attention": {
-    "score": 31,
-    "threshold": 36,
-    "selected": false,
-    "itype": "regulatory",
-    "axes": {
-     "sig": 2.5,
-     "nov": 2.0,
-     "cred": 3.0,
-     "reson": 5.5,
-     "act": 1.5
-    },
-    "reason": "这是国会小组发布报告的行业与政策动态，但现有摘要未展示具体建议或证据，难以判断其对药物研发流程的实际影响。"
-   },
-   "structure": {
-    "category": "opinion_analysis",
-    "tags": [],
-    "subjects": [
-     "House panel"
-    ],
-    "scope": "single"
-   },
-   "event": {
-    "id": null,
-    "size": 1,
-    "sources": 1,
-    "heat": 0.0,
-    "representative": true
-   }
-  },
-  {
-   "title": "定量深度学习框架揭示转录因子染色质敏感性的连续谱",
-   "url": "https://www.nature.com/articles/s41467-026-79404-w",
-   "source": "nature_ml",
-   "layer": "primary",
-   "region": "overseas",
-   "published": "2026-11-22T00:00:00+00:00",
-   "summary": null,
-   "score": 31.9,
-   "attention": null,
-   "structure": {
-    "category": "research_paper",
-    "tags": [],
-    "subjects": [],
-    "scope": "single"
-   },
-   "event": {
-    "id": null,
-    "size": 1,
-    "sources": 1,
-    "heat": 0.0,
-    "representative": true
-   }
-  },
-  {
-   "title": "Vacuu-brand推出强劲高效的模块化本地真空网络",
-   "url": "https://www.manufacturingchemist.com/powerful-and-efficient-modular-local-vacuum-networks-from",
-   "source": "manufacturingchemist",
-   "layer": "broad",
-   "region": "overseas",
-   "published": "2026-11-23T12:23:00+00:00",
-   "summary": "优化设计的真空供应是许多实验室成功的关键因素。VACUU·LAN支持液体抽吸、过滤、蒸发和蒸馏等多种应用。",
-   "score": 31.8,
-   "attention": null,
-   "structure": {
-    "category": "tutorial_explainer",
-    "tags": [],
-    "subjects": [],
-    "scope": "single"
-   },
-   "event": {
-    "id": null,
-    "size": 1,
-    "sources": 1,
-    "heat": 0.0,
-    "representative": true
-   }
-  },
-  {
-   "title": "与Labtex共同解决难题！",
-   "url": "https://www.manufacturingchemist.com/a-problem-shared-with-labtex-is-a-problem",
-   "source": "manufacturingchemist",
-   "layer": "broad",
-   "region": "overseas",
-   "published": "2026-11-23T12:21:00+00:00",
-   "summary": "联系Labtex，获取重新构想的规模化生产和中试工厂解决方案。",
-   "score": 31.8,
+   "published": "2026-12-01T16:58:29+00:00",
+   "summary": "新增科学文献定制功能，可将论文转化为数据集和经核验的手稿。",
+   "score": 33.5,
    "attention": null,
    "structure": {
     "category": "product_launch",
     "tags": [],
-    "subjects": [
-     "Labtex"
-    ],
-    "scope": "single"
-   },
-   "event": {
-    "id": null,
-    "size": 1,
-    "sources": 1,
-    "heat": 0.0,
-    "representative": true
-   }
-  },
-  {
-   "title": "Sicco手套箱、干燥器和干燥柜，助您妥善收纳",
-   "url": "https://www.manufacturingchemist.com/box-clever-with-sicco-glove-boxes-desiccators-and",
-   "source": "manufacturingchemist",
-   "layer": "broad",
-   "region": "overseas",
-   "published": "2026-11-23T12:09:00+00:00",
-   "summary": "全新综合指南现已推出，涵盖SICCO干燥器、干燥柜和手套箱。",
-   "score": 31.7,
-   "attention": null,
-   "structure": {
-    "category": "tutorial_explainer",
-    "tags": [],
-    "subjects": [
-     "SICCO"
-    ],
-    "scope": "single"
-   },
-   "event": {
-    "id": null,
-    "size": 1,
-    "sources": 1,
-    "heat": 0.0,
-    "representative": true
-   }
-  },
-  {
-   "title": "SRD Search launches on VIDAL with first pharmaceutical company – Pfizer",
-   "url": "https://pharmatimes.com/uncategorized/srd-search-launches-on-vidal-with-first-pharmaceutical-company-pfizer",
-   "source": "pharmatimes",
-   "layer": "broad",
-   "region": "overseas",
-   "published": "2026-11-23T11:01:03+00:00",
-   "summary": "Pharma gains route to French HCPs as SRD Search launches on VIDAL, with Pfizer first to join",
-   "score": 31.4,
-   "attention": null,
-   "structure": {
-    "category": "product_launch",
-    "tags": [
-     "医疗"
-    ],
-    "subjects": [
-     "VIDAL",
-     "Pfizer"
-    ],
-    "scope": "single"
-   },
-   "event": {
-    "id": null,
-    "size": 1,
-    "sources": 1,
-    "heat": 0.0,
-    "representative": true
-   }
-  },
-  {
-   "title": "利用异构网络与基于核的深度学习，大规模系统预测ADMET性质",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43070964",
-   "source": "pubmed_jcim",
-   "layer": "primary",
-   "region": "overseas",
-   "published": "2026-11-23",
-   "summary": "《Journal of Chemical Information and Modeling》提出统一的多任务学习方法，以预测吸收、分布、代谢、排泄和毒性性质，尤其针对研究不足的天然产物。",
-   "score": 37.6,
-   "attention": {
-    "score": 29,
-    "threshold": 36,
-    "selected": false,
-    "itype": "research_paper",
-    "axes": {
-     "sig": 3.0,
-     "nov": 3.0,
-     "cred": 3.0,
-     "reson": 4.5,
-     "act": 2.0
-    },
-    "reason": "提出整合异构网络嵌入与核方法深度学习的多任务 ADMET 预测框架，方向与药物筛选相关，但摘要截断且未提供具体结果、实验"
-   },
-   "structure": {
-    "category": "research_paper",
-    "tags": [
-     "医疗"
-    ],
     "subjects": [],
     "scope": "single"
    },
@@ -1943,592 +2428,231 @@
    }
   },
   {
-   "title": "白线观察｜AI 制药获 50 亿美元融资，药企研发提速仍待临床验证 - 吴说",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOa0dSWU1uc2ZCRGpWbzBpallYYUlMSnczazBjUldQb1JsWDFiT0xweGxCRmV6Qkg2WkpLckQzUmtYbkwyWlNFQXJEZU50Ry16TTQzZktZT2lLeXZ0ZFlGaUI0UWtoNWxsenp1VzZZVnp5b29wOTluRnNxX1hkQnc1d2taUm41MGtKM242aGw0dTZpZEdHSUZGQW90aWtQX3Rxa2pWeHMzUk9LeE1GazB2YkJBUWg3b1BVQUVuMw?oc=5",
-   "source": "gn_aidd_discover",
-   "layer": "search",
-   "region": "domestic",
-   "published": "2026-11-22T11:48:00+00:00",
-   "summary": "白线观察｜AI 制药获 50 亿美元融资，药企研发提速仍待临床验证 吴说",
-   "score": 32.4,
-   "attention": {
-    "score": 29,
-    "threshold": 50,
-    "selected": false,
-    "itype": "industry_event",
-    "axes": {
-     "sig": 2.0,
-     "nov": 1.5,
-     "cred": 2.0,
-     "reson": 4.5,
-     "act": 1.0
-    },
-    "reason": "仅有行业观察标题与摘要，未提供 50 亿美元融资的具体构成或临床证据，属于资讯性综述，尚不足以证明研发提速或改变药物开发"
-   },
-   "structure": {
-    "category": "industry_event",
-    "tags": [
-     "医疗"
-    ],
-    "subjects": [],
-    "scope": "single"
-   },
-   "event": {
-    "id": null,
-    "size": 1,
-    "sources": 1,
-    "heat": 0.0,
-    "representative": true
-   }
-  },
-  {
-   "title": "Arcus终止CD73抑制剂三期试验，Leqvio降低心脏事件风险",
-   "url": "https://endpoints.news/arcus-stops-phase-3-study-of-cd73-inhibitor-novartis-leqvio-eases-heart-event-risk",
-   "source": "endpoints",
-   "layer": "primary",
-   "region": "overseas",
-   "published": "2026-11-23T15:51:54+00:00",
-   "summary": "另有IQVIA、Quotient Sciences、CARsgen、Arnatar Therapeutics和Invivyd相关消息。Arcus Biosciences终止了后期三期试验PRISM-1。",
-   "score": 37.0,
-   "attention": {
-    "score": 28,
-    "threshold": 36,
-    "selected": false,
-    "itype": "clinical_data",
-    "axes": {
-     "sig": 3.0,
-     "nov": 2.0,
-     "cred": 3.0,
-     "reson": 4.5,
-     "act": 1.0
-    },
-    "reason": "合集片段提到 Arcus 终止一项 CD73 抑制剂 III 期研究及 Leqvio 心血管获益，但缺少终止原因、试验数"
-   },
-   "structure": {
-    "category": "industry_event",
-    "tags": [
-     "医疗"
-    ],
-    "subjects": [
-     "Arcus Biosciences",
-     "IQVIA",
-     "Quotient Sciences"
-    ],
-    "scope": "composite"
-   },
-   "event": {
-    "id": null,
-    "size": 1,
-    "sources": 1,
-    "heat": 0.0,
-    "representative": true
-   }
-  },
-  {
-   "title": "AlphaFold宿主—病原体相互作用模型揭示分子模拟的普遍性与结构模式",
-   "url": "https://journals.plos.org/ploscompbiol/article/asset?id=10.1371%2Fjournal.pcbi.1014932.XML",
+   "title": "模型解释了多少方差？关于用分半信度计算噪声上限的说明",
+   "url": "https://journals.plos.org/ploscompbiol/article/asset?id=10.1371%2Fjournal.pcbi.1014999.XML",
    "source": "plos_compbiol",
    "layer": "primary",
    "region": "overseas",
-   "published": "2026-11-23T14:00:00+00:00",
-   "summary": "Delora Baptista等人指出，病原体通过蛋白质相互作用利用宿主细胞机制。",
-   "score": 38.6,
+   "published": "2026-12-01T14:00:00+00:00",
+   "summary": "作者：Sander van Bree、Malin Styrnal、Martin N. Hebart。根据数据集的分半信度估算噪声上限，可用于量化模型能够解释多少方差。",
+   "score": 33.1,
+   "attention": null,
+   "structure": {
+    "category": "research_paper",
+    "tags": [],
+    "subjects": [],
+    "scope": "single"
+   },
+   "event": {
+    "id": null,
+    "size": 1,
+    "sources": 1,
+    "heat": 0.0,
+    "representative": true
+   }
+  },
+  {
+   "title": "更正：通过分层 Wasserstein 核快速且可解释地量化生物形状异质性",
+   "url": "https://journals.plos.org/ploscompbiol/article/asset?id=10.1371%2Fjournal.pcbi.1014993.XML",
+   "source": "plos_compbiol",
+   "layer": "primary",
+   "region": "overseas",
+   "published": "2026-12-01T14:00:00+00:00",
+   "summary": "作者：Wenjun Zhao、Danica J. Sutherland、Khanh Dao Duc。",
+   "score": 33.1,
+   "attention": null,
+   "structure": {
+    "category": "research_paper",
+    "tags": [],
+    "subjects": [],
+    "scope": "unknown"
+   },
+   "event": {
+    "id": null,
+    "size": 1,
+    "sources": 1,
+    "heat": 0.0,
+    "representative": true
+   }
+  },
+  {
+   "title": "自上而下的反馈可解释早期视觉皮层中工作记忆痕迹的存在",
+   "url": "https://journals.plos.org/ploscompbiol/article/asset?id=10.1371%2Fjournal.pcbi.1014982.XML",
+   "source": "plos_compbiol",
+   "layer": "primary",
+   "region": "overseas",
+   "published": "2026-12-01T14:00:00+00:00",
+   "summary": "作者：Noa N. Krause、Albert Compte、Rosanne L. Rademaker。视觉记忆的暂时存储会涉及早期视觉皮层（EVC），人们认为记忆内容在此处得到表征。",
+   "score": 33.1,
+   "attention": null,
+   "structure": {
+    "category": "research_paper",
+    "tags": [],
+    "subjects": [],
+    "scope": "single"
+   },
+   "event": {
+    "id": null,
+    "size": 1,
+    "sources": 1,
+    "heat": 0.0,
+    "representative": true
+   }
+  },
+  {
+   "title": "集结多学科研究：方法类型学",
+   "url": "https://journals.plos.org/ploscompbiol/article/asset?id=10.1371%2Fjournal.pcbi.1014964.XML",
+   "source": "plos_compbiol",
+   "layer": "primary",
+   "region": "overseas",
+   "published": "2026-12-01T14:00:00+00:00",
+   "summary": "作者：Amanda Bleichrodt、Sadie J. Ryan、Lydia Bourouiba、Gerardo Chowell、Eric T. Lofgren、J. Michael Reed、Nina H. Fefferman。“集成”一词在多个学科中广泛使用。",
+   "score": 33.1,
+   "attention": null,
+   "structure": {
+    "category": "research_paper",
+    "tags": [],
+    "subjects": [],
+    "scope": "single"
+   },
+   "event": {
+    "id": null,
+    "size": 1,
+    "sources": 1,
+    "heat": 0.0,
+    "representative": true
+   }
+  },
+  {
+   "title": "支持高等教育出勤与参与的十条简单规则",
+   "url": "https://journals.plos.org/ploscompbiol/article/asset?id=10.1371%2Fjournal.pcbi.1014961.XML",
+   "source": "plos_compbiol",
+   "layer": "primary",
+   "region": "overseas",
+   "published": "2026-12-01T14:00:00+00:00",
+   "summary": "作者：Emily Nordmann。本文提出十条支持出勤与参与的实用规则，旨在适应真实教学条件，包括大班授课。",
+   "score": 33.1,
+   "attention": null,
+   "structure": {
+    "category": "research_paper",
+    "tags": [
+     "教育"
+    ],
+    "subjects": [],
+    "scope": "single"
+   },
+   "event": {
+    "id": null,
+    "size": 1,
+    "sources": 1,
+    "heat": 0.0,
+    "representative": true
+   }
+  },
+  {
+   "title": "通过覆盖空间路径提升解码网格细胞活动",
+   "url": "https://journals.plos.org/ploscompbiol/article/asset?id=10.1371%2Fjournal.pcbi.1014943.XML",
+   "source": "plos_compbiol",
+   "layer": "primary",
+   "region": "overseas",
+   "published": "2026-12-01T14:00:00+00:00",
+   "summary": "作者：Yuxing Jared Yao、Iris H. R. Yoon。高维神经活动通常存在于称为神经流形的低维子空间中。内嗅皮层内侧的网格细胞",
+   "score": 33.1,
+   "attention": null,
+   "structure": {
+    "category": "research_paper",
+    "tags": [],
+    "subjects": [],
+    "scope": "single"
+   },
+   "event": {
+    "id": null,
+    "size": 1,
+    "sources": 1,
+    "heat": 0.0,
+    "representative": true
+   }
+  },
+  {
+   "title": "一种可解释机器学习模型预测尿路感染危重患者院内死亡：多中心队列研究",
+   "url": "https://journals.plos.org/digitalhealth/article/asset?id=10.1371%2Fjournal.pdig.0001847.XML",
+   "source": "plos_digitalhealth",
+   "layer": "primary",
+   "region": "overseas",
+   "published": "2026-12-01T14:00:00+00:00",
+   "summary": "作者：Xiaoli Yang、Jingyi He、Han Chen、Kanru Sang、Congcong Zhou、Weidong Wang、Yougang Mai、Xikang Tang。尿路感染在重症监护病房中较为常见。",
+   "score": 33.1,
+   "attention": null,
+   "structure": {
+    "category": "research_paper",
+    "tags": [
+     "医疗"
+    ],
+    "subjects": [],
+    "scope": "single"
+   },
+   "event": {
+    "id": null,
+    "size": 1,
+    "sources": 1,
+    "heat": 0.0,
+    "representative": true
+   }
+  },
+  {
+   "title": "OpenRouter 新免费模型：Recursive: Flint Latest (free)",
+   "url": "https://openrouter.ai/~recursive/flint-latest:free",
+   "source": "openrouter_free",
+   "layer": "rank",
+   "region": "overseas",
+   "published": "2026-12-02T23:07:27+00:00",
+   "summary": "256K 上下文 · This model always redirects to the latest model in the Flint family.",
+   "score": 33.0,
+   "attention": null,
+   "structure": {
+    "category": "model_release",
+    "tags": [
+     "长上下文",
+     "价格"
+    ],
+    "subjects": [],
+    "scope": "single"
+   },
+   "event": {
+    "id": null,
+    "size": 1,
+    "sources": 1,
+    "heat": 0.0,
+    "representative": true
+   }
+  },
+  {
+   "title": "药物不良反应AI审查与WHO-UMC评估：药师对照验证及结构化偏倚分析",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43123255",
+   "source": "pubmed_aidd_llm",
+   "layer": "primary",
+   "region": "overseas",
+   "published": "2026-12-02",
+   "summary": "研究验证了执行型AI智能体自动审查药物不良反应报告并按WHO-UMC标准评估因果关系的能力，与临床药师直接比较，并分析偏倚。",
+   "score": 38.5,
    "attention": {
-    "score": 28,
+    "score": 32,
     "threshold": 36,
     "selected": false,
     "itype": "research_paper",
     "axes": {
-     "sig": 3.0,
+     "sig": 4.0,
      "nov": 3.5,
-     "cred": 2.5,
-     "reson": 4.0,
-     "act": 1.5
-    },
-    "reason": "研究用 AlphaFold 分析宿主—病原体分子模拟的结构模式，可能补充机制认知，但现有摘要信息不完整，未见具体结果或可"
-   },
-   "structure": {
-    "category": "research_paper",
-    "tags": [],
-    "subjects": [],
-    "scope": "single"
-   },
-   "event": {
-    "id": null,
-    "size": 1,
-    "sources": 1,
-    "heat": 0.0,
-    "representative": true
-   }
-  },
-  {
-   "title": "美国糖尿病协会持续动荡，对患者意味着什么？",
-   "url": "https://www.statnews.com/2026/11/23/ada-convention-fallout-will-turmoil-impact-patients-research",
-   "source": "stat",
-   "layer": "primary",
-   "region": "overseas",
-   "published": "2026-11-23T09:30:00+00:00",
-   "summary": "美国糖尿病协会过去曾切实改善患者护理。该协会目前的混乱局面令专家担忧其未来。",
-   "score": 36.7,
-   "attention": {
-    "score": 28,
-    "threshold": 36,
-    "selected": false,
-    "itype": "industry_event",
-    "axes": {
-     "sig": 2.0,
-     "nov": 2.0,
-     "cred": 5.0,
-     "reson": 2.5,
-     "act": 0.0
-    },
-    "reason": "报道的是 ADA 内部争议及专家对糖尿病照护未来的担忧，尚无患者结局或具体研究影响数据，对 AIDD 做药方式和可执行工"
-   },
-   "structure": {
-    "category": "opinion_analysis",
-    "tags": [
-     "医疗"
-    ],
-    "subjects": [
-     "American Diabetes Association"
-    ],
-    "scope": "single"
-   },
-   "event": {
-    "id": null,
-    "size": 1,
-    "sources": 1,
-    "heat": 0.0,
-    "representative": true
-   }
-  },
-  {
-   "title": "Updated data bolster pancreatic cancer programme",
-   "url": "https://pharmatimes.com/uncategorized/updated-data-bolster-pancreatic-cancer-programme",
-   "source": "pharmatimes",
-   "layer": "broad",
-   "region": "overseas",
-   "published": "2026-11-23T11:04:53+00:00",
-   "summary": "Phase 3 trial continues after promising results",
-   "score": 35.0,
-   "attention": {
-    "score": 28,
-    "threshold": 46,
-    "selected": false,
-    "itype": "clinical_data",
-    "axes": {
-     "sig": 3.5,
-     "nov": 1.5,
-     "cred": 2.5,
-     "reson": 3.5,
-     "act": 1.0
-    },
-    "reason": "胰腺癌项目的 III 期试验继续推进有一定管线意义，但摘要未提供疗效、安全性数据或与 AIDD 相关的具体信息，无法判断"
-   },
-   "structure": {
-    "category": "research_paper",
-    "tags": [
-     "医疗"
-    ],
-    "subjects": [],
-    "scope": "single"
-   },
-   "event": {
-    "id": null,
-    "size": 1,
-    "sources": 1,
-    "heat": 0.0,
-    "representative": true
-   }
-  },
-  {
-   "title": "Avenzo上市，力争挑战Bristol Myers的EGFRxHER3双特异性药物",
-   "url": "https://endpoints.news/avenzo-begins-public-life-seeks-to-rival-bristol-myers-egfrxher3-bispecific",
-   "source": "endpoints",
-   "layer": "primary",
-   "region": "overseas",
-   "published": "2026-11-23T15:43:01+00:00",
-   "summary": "四年前率先全面采用中国药物引进模式的美国生物科技公司之一Avenzo Therapeutics，在完成反向合并后于周一开始在纳斯达克交易。",
-   "score": 36.2,
-   "attention": {
-    "score": 27,
-    "threshold": 36,
-    "selected": false,
-    "itype": "platform_release",
-    "axes": {
-     "sig": 2.5,
-     "nov": 2.0,
-     "cred": 3.0,
-     "reson": 3.5,
-     "act": 1.0
-    },
-    "reason": "文章仅显示公司完成反向并购并开始纳斯达克交易、计划竞争 EGFR×HER3 双抗，缺少管线数据或技术细节，对 AIDD "
-   },
-   "structure": {
-    "category": "industry_event",
-    "tags": [],
-    "subjects": [
-     "Avenzo Therapeutics"
-    ],
-    "scope": "single"
-   },
-   "event": {
-    "id": null,
-    "size": 1,
-    "sources": 1,
-    "heat": 0.0,
-    "representative": true
-   }
-  },
-  {
-   "title": "深度学习生物分子结构预测：显式添加离子拓展现有限制与新前景",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43070966",
-   "source": "pubmed_jcim",
-   "layer": "primary",
-   "region": "overseas",
-   "published": "2026-11-23",
-   "summary": "《Journal of Chemical Information and Modeling》介绍，AlphaFold等深度学习工具提升了蛋白质、RNA及其复合物结构预测的准确性与可及性。",
-   "score": 36.0,
-   "attention": {
-    "score": 27,
-    "threshold": 36,
-    "selected": false,
-    "itype": "research_paper",
-    "axes": {
-     "sig": 2.5,
-     "nov": 3.0,
      "cred": 3.0,
      "reson": 5.0,
-     "act": 2.0
-    },
-    "reason": "文章关注深度学习结构预测中的离子建模限制，方向与结构生物学和药物发现相关，但摘要不完整且未提供具体方法、数据或验证结果，"
-   },
-   "structure": {
-    "category": "research_paper",
-    "tags": [],
-    "subjects": [],
-    "scope": "single"
-   },
-   "event": {
-    "id": null,
-    "size": 1,
-    "sources": 1,
-    "heat": 0.0,
-    "representative": true
-   }
-  },
-  {
-   "title": "BlindDDG：盲测评估蛋白质突变稳定性预测方法",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43070949",
-   "source": "pubmed_jcim",
-   "layer": "primary",
-   "region": "overseas",
-   "published": "2026-11-23",
-   "summary": "《化学信息与建模杂志》刊载。突变引起的蛋白质热力学稳定性变化会显著影响其结构和生物功能。研究提出BlindDDG，通过盲测评估预测蛋白质突变稳定性。",
-   "score": 34.5,
-   "attention": {
-    "score": 27,
-    "threshold": 36,
-    "selected": false,
-    "itype": "research_paper",
-    "axes": {
-     "sig": 3.0,
-     "nov": 2.5,
-     "cred": 3.0,
-     "reson": 4.5,
-     "act": 2.0
-    },
-    "reason": "文章提出基于盲评的蛋白突变稳定性预测方法，但摘要信息不完整且未提供数据、基准或实验结果，暂不足以判断其相对现有方法的增益"
-   },
-   "structure": {
-    "category": "research_paper",
-    "tags": [],
-    "subjects": [],
-    "scope": "single"
-   },
-   "event": {
-    "id": null,
-    "size": 1,
-    "sources": 1,
-    "heat": 0.0,
-    "representative": true
-   }
-  },
-  {
-   "title": "蚂蚁阿福同款大模型宣布开源，全球医生一台电脑就能解锁专业医疗AI能力 - 上观新闻",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1jc0RtbVA5eWhRclFJcldZX3hxNUtKb2FvYjFZSmNpRGgwYWszOUgyZ1RZVkk2UjFwZ3FONjBfUDVPYVZIclcwS1VDQW9sY04zeFI5bjNfczZFdw?oc=5",
-   "source": "gn_med_llm",
-   "layer": "search",
-   "region": "domestic",
-   "published": "2026-11-23T04:29:00+00:00",
-   "summary": "蚂蚁阿福同款大模型宣布开源，全球医生一台电脑就能解锁专业医疗AI能力 上观新闻",
-   "score": 27.4,
-   "attention": null,
-   "structure": {
-    "category": "deal",
-    "tags": [
-     "医疗",
-     "开源"
-    ],
-    "subjects": [
-     "蚂蚁"
-    ],
-    "scope": "single"
-   },
-   "event": {
-    "id": null,
-    "size": 1,
-    "sources": 1,
-    "heat": 0.0,
-    "representative": true
-   }
-  },
-  {
-   "title": "常见降压药可激活燃烧热量的棕色脂肪",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261119194558.htm",
-   "source": "sciencedaily_pharm",
-   "layer": "broad",
-   "region": "overseas",
-   "published": "2026-11-22T01:54:11+00:00",
-   "summary": "科学家发现，一种常见降压药能激活小鼠体内燃烧热量的棕色脂肪，或为改善代谢健康开辟新途径。一项……",
-   "score": 31.8,
-   "attention": {
-    "score": 27,
-    "threshold": 46,
-    "selected": false,
-    "itype": "clinical_data",
-    "axes": {
-     "sig": 2.5,
-     "nov": 3.0,
-     "cred": 3.0,
-     "reson": 4.0,
      "act": 1.5
     },
-    "reason": "这是常见降压药激活小鼠棕色脂肪的临床前发现，但摘要未给出药物名称、实验数据或 AI 方法，尚不足以改变 AIDD 研发实"
+    "reason": "AI 智能体与临床药师在药品不良反应报告审查和 WHO-UMC 因果性评估上的直接对比，与药物警戒流程相关，但截断的摘要"
    },
    "structure": {
     "category": "research_paper",
     "tags": [
-     "医疗"
-    ],
-    "subjects": [],
-    "scope": "single"
-   },
-   "event": {
-    "id": null,
-    "size": 1,
-    "sources": 1,
-    "heat": 0.0,
-    "representative": true
-   }
-  },
-  {
-   "title": "残基接触能统计分析揭示离子通道折叠决定因素",
-   "url": "https://journals.plos.org/ploscompbiol/article/asset?id=10.1371%2Fjournal.pcbi.1014990.XML",
-   "source": "plos_compbiol",
-   "layer": "primary",
-   "region": "overseas",
-   "published": "2026-11-23T14:00:00+00:00",
-   "summary": "研究分析四聚体和假四聚体阳离子通道的残基接触能，探讨其折叠决定因素。这些通道是多种药物和毒素的靶点。",
-   "score": 35.3,
-   "attention": {
-    "score": 26,
-    "threshold": 36,
-    "selected": false,
-    "itype": "research_paper",
-    "axes": {
-     "sig": 2.5,
-     "nov": 3.0,
-     "cred": 2.5,
-     "reson": 3.5,
-     "act": 2.0
-    },
-    "reason": "研究用残基接触能分析离子通道折叠决定因素，可能有助于理解药物相关靶点的结构，但摘要不完整且未见具体方法、数据或验证，暂不"
-   },
-   "structure": {
-    "category": "research_paper",
-    "tags": [],
-    "subjects": [],
-    "scope": "single"
-   },
-   "event": {
-    "id": null,
-    "size": 1,
-    "sources": 1,
-    "heat": 0.0,
-    "representative": true
-   }
-  },
-  {
-   "title": "ADME预测的代理机器学习模型：从合成标签到实验数据",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43070962",
-   "source": "pubmed_jcim",
-   "layer": "primary",
-   "region": "overseas",
-   "published": "2026-11-23",
-   "summary": "吸收、分布、代谢和排泄（ADME）性质优化是小分子药物发现的核心工作，但常受大型、一致实验数据集获取受限的影响。研究考察模型性能与泛化能力。",
-   "score": 33.7,
-   "attention": {
-    "score": 26,
-    "threshold": 36,
-    "selected": false,
-    "itype": "research_paper",
-    "axes": {
-     "sig": 2.5,
-     "nov": 2.5,
-     "cred": 3.0,
-     "reson": 4.5,
-     "act": 2.0
-    },
-    "reason": "主题与 ADME 建模相关，但摘要不完整且未提供具体方法、数据或验证结果，暂不足以判断其带来的新能力或实际可用性。"
-   },
-   "structure": {
-    "category": "research_paper",
-    "tags": [
-     "医疗",
-     "训练"
-    ],
-    "subjects": [],
-    "scope": "single"
-   },
-   "event": {
-    "id": null,
-    "size": 1,
-    "sources": 1,
-    "heat": 0.0,
-    "representative": true
-   }
-  },
-  {
-   "title": "基于反对称框架和跨模态信息解耦的错义突变蛋白质-配体结合亲和力变化预测",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43070959",
-   "source": "pubmed_jcim",
-   "layer": "primary",
-   "region": "overseas",
-   "published": "2026-11-23",
-   "summary": "准确预测错义突变导致的蛋白质-配体结合亲和力变化，有助于理解疾病机制、识别耐药突变并支持精准医疗。研究提出一种反对称框架，并解耦跨模态信息。",
-   "score": 33.7,
-   "attention": {
-    "score": 26,
-    "threshold": 36,
-    "selected": false,
-    "itype": "research_paper",
-    "axes": {
-     "sig": 2.5,
-     "nov": 3.0,
-     "cred": 2.5,
-     "reson": 5.0,
-     "act": 2.0
-    },
-    "reason": "提出面向突变诱导蛋白质—配体亲和力变化预测的计算框架，问题与药物抗性及精准医学相关，但摘要信息不完整且未提供性能数据或实"
-   },
-   "structure": {
-    "category": "research_paper",
-    "tags": [],
-    "subjects": [],
-    "scope": "single"
-   },
-   "event": {
-    "id": null,
-    "size": 1,
-    "sources": 1,
-    "heat": 0.0,
-    "representative": true
-   }
-  },
-  {
-   "title": "蚂蚁阿福上线“视频看健康”，医疗AI万亿蓝海争夺战打响 - Sohu",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWkVEYVlHcjJJM1dJY3o1bEFQcFJVT1NvRndlcjhyNDJ2bm9FZWwxaHpWancxVV9NVEJQc251R3RMWHB6ajdKd1ItTUNVbnh4VDAxTDJnVWZGdVE2QjhDNDFkMXFIa2NpS29hWVlFNTNmUzJ6UmdaOWFLWWxxT3pObmpIcWVlWXdp?oc=5",
-   "source": "gn_med_llm",
-   "layer": "search",
-   "region": "domestic",
-   "published": "2026-11-23T09:33:00+00:00",
-   "summary": "蚂蚁阿福上线“视频看健康”，医疗AI万亿蓝海争夺战打响 Sohu",
-   "score": 26.3,
-   "attention": null,
-   "structure": {
-    "category": "product_launch",
-    "tags": [
-     "医疗"
-    ],
-    "subjects": [
-     "蚂蚁阿福"
-    ],
-    "scope": "single"
-   },
-   "event": {
-    "id": null,
-    "size": 1,
-    "sources": 1,
-    "heat": 0.0,
-    "representative": true
-   }
-  },
-  {
-   "title": "观点：若AI泡沫破裂，可能给医疗保健带来严重问题",
-   "url": "https://www.statnews.com/2026/11/23/ai-bubble-medical-artificial-intelligence-health",
-   "source": "stat",
-   "layer": "primary",
-   "region": "overseas",
-   "published": "2026-11-23T09:30:00+00:00",
-   "summary": "David Adler写道：“一家健康AI公司的市值与其技术的医疗价值是两回事。”",
-   "score": 34.3,
-   "attention": {
-    "score": 25,
-    "threshold": 36,
-    "selected": false,
-    "itype": "platform_release",
-    "axes": {
-     "sig": 2.0,
-     "nov": 2.0,
-     "cred": 3.5,
-     "reson": 4.0,
-     "act": 1.0
-    },
-    "reason": "文章讨论医疗 AI 的融资风险与临床价值评估，提出的提醒对 AIDD 有一定参考意义，但不涉及药物研发进展，且核心论据缺"
-   },
-   "structure": {
-    "category": "opinion_analysis",
-    "tags": [
-     "医疗"
-    ],
-    "subjects": [],
-    "scope": "single"
-   },
-   "event": {
-    "id": null,
-    "size": 1,
-    "sources": 1,
-    "heat": 0.0,
-    "representative": true
-   }
-  },
-  {
-   "title": "病毒纳米抗体表位预测机器学习模型基准评测",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43070947",
-   "source": "pubmed_jcim",
-   "layer": "primary",
-   "region": "overseas",
-   "published": "2026-11-23",
-   "summary": "《化学信息与建模杂志》刊载。针对新兴病毒病原体开发疗法，越来越依赖机器学习生成候选结合分子并进行结构验证。研究对病毒纳米抗体表位预测模型进行基准评测。",
-   "score": 32.9,
-   "attention": {
-    "score": 25,
-    "threshold": 36,
-    "selected": false,
-    "itype": "research_paper",
-    "axes": {
-     "sig": 3.0,
-     "nov": 2.0,
-     "cred": 3.0,
-     "reson": 4.0,
-     "act": 1.5
-    },
-    "reason": "研究针对病毒纳米抗体表位预测开展模型基准比较，但摘要未提供具体结果、数据或可复现细节，当前难以判断其带来的方法增量与实际"
-   },
-   "structure": {
-    "category": "research_paper",
-    "tags": [
+     "智能体",
      "医疗",
      "评测榜单"
     ],
@@ -2544,132 +2668,219 @@
    }
   },
   {
-   "title": "苯并氧硼杂环靶向CPSF3并通过SUMO依赖途径使其降解",
-   "url": "https://www.nature.com/articles/s41467-026-79400-0",
-   "source": "nature_drugdisc_aidd",
+   "title": "NVIDIA推进无线网络成为物理AI平台",
+   "url": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai",
+   "source": "nvidia_genai",
    "layer": "primary",
    "region": "overseas",
-   "published": "2026-11-22T00:00:00+00:00",
-   "summary": null,
+   "published": "2026-12-01T10:00:52+00:00",
+   "summary": "无线网络旨在连接设备，但相同信号也能帮助设备理解物理世界。NVIDIA宣布推出新的开源组合Aerial Sense，旨在",
    "score": 32.7,
+   "attention": null,
+   "structure": {
+    "category": "product_launch",
+    "tags": [
+     "开源"
+    ],
+    "subjects": [
+     "NVIDIA"
+    ],
+    "scope": "single"
+   },
+   "event": {
+    "id": null,
+    "size": 1,
+    "sources": 1,
+    "heat": 0.0,
+    "representative": true
+   }
+  },
+  {
+   "title": "NVIDIA GeoNeMo 助力开发者构建地理空间智能代理",
+   "url": "https://blogs.nvidia.com/blog/geonemo-open-toolkit",
+   "source": "nvidia_genai",
+   "layer": "primary",
+   "region": "overseas",
+   "published": "2026-12-01T10:00:47+00:00",
+   "summary": "卫星数据可帮助社区发现野火、监测作物和应对灾害，但将观测结果转化为可执行洞见可能需要数小时或数天。",
+   "score": 32.7,
+   "attention": null,
+   "structure": {
+    "category": "product_launch",
+    "tags": [],
+    "subjects": [],
+    "scope": "unknown"
+   },
+   "event": {
+    "id": null,
+    "size": 1,
+    "sources": 1,
+    "heat": 0.0,
+    "representative": true
+   }
+  },
+  {
+   "title": "NVIDIA 与合作伙伴加速美国工业扩张",
+   "url": "https://blogs.nvidia.com/blog/america-industrial-expansion-chip-production-jobs-local-suppliers",
+   "source": "nvidia_genai",
+   "layer": "primary",
+   "region": "overseas",
+   "published": "2026-12-01T10:00:05+00:00",
+   "summary": "NVIDIA 及其合作伙伴正在美国扩大制造产能，以满足加速计算需求，同时与工业软件伙伴合作支持芯片生产、就业和本地供应商。",
+   "score": 32.7,
+   "attention": null,
+   "structure": {
+    "category": "industry_event",
+    "tags": [
+     "芯片",
+     "算力"
+    ],
+    "subjects": [
+     "NVIDIA"
+    ],
+    "scope": "single"
+   },
+   "event": {
+    "id": null,
+    "size": 1,
+    "sources": 1,
+    "heat": 0.0,
+    "representative": true
+   }
+  },
+  {
+   "title": "NVIDIA 推出 Model Risk Bench 识别并降低安全风险",
+   "url": "https://blogs.nvidia.com/blog/open-model-risk-management-framework",
+   "source": "nvidia_genai",
+   "layer": "primary",
+   "region": "overseas",
+   "published": "2026-12-01T10:00:04+00:00",
+   "summary": "NVIDIA 推出 Model Risk Bench，该套件基于与 Microsoft 的联合风险管理和评估工作，以及更广泛生态系统的贡献，帮助开发者识别风险。",
+   "score": 32.7,
+   "attention": null,
+   "structure": {
+    "category": "product_launch",
+    "tags": [
+     "安全对齐"
+    ],
+    "subjects": [
+     "NVIDIA"
+    ],
+    "scope": "single"
+   },
+   "event": {
+    "id": null,
+    "size": 1,
+    "sources": 1,
+    "heat": 0.0,
+    "representative": true
+   }
+  },
+  {
+   "title": "NVIDIA 本地 AI 系统让美国安全运行开源模型与代理",
+   "url": "https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc",
+   "source": "nvidia_genai",
+   "layer": "primary",
+   "region": "overseas",
+   "published": "2026-12-01T10:00:02+00:00",
+   "summary": "随着代理开始代表用户执行操作，开源技术让用户能够控制所运行的模型，以及模型运行的位置和方式，包括在本地设备上运行。",
+   "score": 32.7,
+   "attention": null,
+   "structure": {
+    "category": "product_launch",
+    "tags": [
+     "开源",
+     "智能体",
+     "隐私合规"
+    ],
+    "subjects": [
+     "NVIDIA"
+    ],
+    "scope": "single"
+   },
+   "event": {
+    "id": null,
+    "size": 1,
+    "sources": 1,
+    "heat": 0.0,
+    "representative": true
+   }
+  },
+  {
+   "title": "人民日报：中国正成为全球医药创新合作的重要策源地",
+   "url": "https://www.xtalpi.com/%e4%ba%ba%e6%b0%91%e6%97%a5%e6%8a%a5%ef%bc%9a%e4%b8%ad%e5%9b%bd%e6%ad%a3%e6%88%90%e4%b8%ba%e5%85%a8%e7%90%83%e5%8c%bb%e8%8d%af%e5%88%9b%e6%96%b0%e5%90%88%e4%bd%9c%e7%9a%84%e9%87%8d%e8%a6%81%e7%ad%96",
+   "source": "xtalpi",
+   "layer": "primary",
+   "region": "domestic",
+   "published": "2026-12-01T07:01:52+00:00",
+   "summary": "11月27-29日，《人民日报》头版分别刊发《“开放是深圳与生俱来的基因”》，《“创新是深圳的活力所在”》，《“合作是深圳的力量之源”》三篇专题报道。 《人民日报》报道称，深圳的故事是中国改革开放的缩影，深圳的故事也是亚太合作的成功范例。40多年来，深圳在中国改革开放春潮中勇立潮头、奋发进取，实现了从边陲小镇到国际化大都市的历史性跨越，创造了世界发展史上的一",
+   "score": 32.4,
+   "attention": null,
+   "structure": {
+    "category": "opinion_analysis",
+    "tags": [],
+    "subjects": [
+     "人民日报",
+     "深圳"
+    ],
+    "scope": "composite"
+   },
+   "event": {
+    "id": null,
+    "size": 1,
+    "sources": 1,
+    "heat": 0.0,
+    "representative": true
+   }
+  },
+  {
+   "title": "PALB2基因变异解读与临床意义的人工智能及计算方法范围综述",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43117627",
+   "source": "pubmed_aidd_dl",
+   "layer": "primary",
+   "region": "overseas",
+   "published": "2026-12-01",
+   "summary": "PALB2参与同源重组DNA修复，其变异与乳腺癌、卵巢癌、胰腺癌及其他癌症的风险升高相关。",
+   "score": 32.1,
+   "attention": null,
+   "structure": {
+    "category": "research_paper",
+    "tags": [
+     "医疗"
+    ],
+    "subjects": [],
+    "scope": "single"
+   },
+   "event": {
+    "id": null,
+    "size": 1,
+    "sources": 1,
+    "heat": 0.0,
+    "representative": true
+   }
+  },
+  {
+   "title": "大语言模型评估试验方案中的临床药理学：利福平概念验证",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43120221",
+   "source": "pubmed_aidd_llm",
+   "layer": "primary",
+   "region": "overseas",
+   "published": "2026-12-01",
+   "summary": "研究使用ChatGPT分析NCT02153528开放标签随机试验方案，考察大语言模型能否提取和评估其中的临床药理学内容。",
+   "score": 38.5,
    "attention": {
-    "score": 25,
+    "score": 32,
     "threshold": 36,
     "selected": false,
     "itype": "research_paper",
     "axes": {
      "sig": 3.0,
-     "nov": 3.0,
-     "cred": 2.0,
-     "reson": 3.0,
-     "act": 1.0
-    },
-    "reason": "标题提示苯并硼唑通过 SUMO 依赖通路促使锥虫 CPSF3 降解，可能补充抗寄生虫药物作用机制认知，但仅凭标题无法核实"
-   },
-   "structure": {
-    "category": "research_paper",
-    "tags": [],
-    "subjects": [],
-    "scope": "single"
-   },
-   "event": {
-    "id": null,
-    "size": 1,
-    "sources": 1,
-    "heat": 0.0,
-    "representative": true
-   }
-  },
-  {
-   "title": "AbbVie寻求突破免疫治疗的疗效上限",
-   "url": "https://www.pharmavoice.com/news/abbvie-immunology-cell-therapy-drug-combinations/875390",
-   "source": "pharmavoice",
-   "layer": "broad",
-   "region": "overseas",
-   "published": "2026-11-23T14:34:48+00:00",
-   "summary": "这家制药巨头正探索体内细胞疗法和药物组合等新方法，帮助现有疗法无效的患者。",
-   "score": 32.9,
-   "attention": {
-    "score": 25,
-    "threshold": 46,
-    "selected": false,
-    "itype": "platform_release",
-    "axes": {
-     "sig": 2.0,
-     "nov": 2.0,
+     "nov": 3.5,
      "cred": 3.0,
      "reson": 4.5,
-     "act": 1.0
+     "act": 3.5
     },
-    "reason": "摘要只概述 AbbVie 探索体内细胞疗法和药物联用的方向，未提供具体项目、数据或里程碑，能引发行业关注但暂不足以判断其"
-   },
-   "structure": {
-    "category": "opinion_analysis",
-    "tags": [
-     "医疗"
-    ],
-    "subjects": [],
-    "scope": "single"
-   },
-   "event": {
-    "id": null,
-    "size": 1,
-    "sources": 1,
-    "heat": 0.0,
-    "representative": true
-   }
-  },
-  {
-   "title": "科创创新药ETF汇添富（589120）标的指数强势拉升！创新药为何回调？原因与逻辑拆解-证券之星 - 证券之星",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE85MUpKYy1TQ0dfV0J1SmFHTnhLZDNGRlBEbXRnVGExSWVJMTFleUQteXM4SmtRZTdaYURISVJkRXNTQm1jUEdLZkRNaUcxSVBReng4WTRBbnh1cDMtWVE?oc=5",
-   "source": "gn_aidd_rd",
-   "layer": "search",
-   "region": "domestic",
-   "published": "2026-11-23T06:44:15+00:00",
-   "summary": "科创创新药ETF汇添富（589120）标的指数强势拉升！创新药为何回调？原因与逻辑拆解-证券之星 证券之星",
-   "score": 25.2,
-   "attention": null,
-   "structure": {
-    "category": "opinion_analysis",
-    "tags": [
-     "医疗",
-     "金融"
-    ],
-    "subjects": [
-     "证券之星"
-    ],
-    "scope": "single"
-   },
-   "event": {
-    "id": null,
-    "size": 1,
-    "sources": 1,
-    "heat": 0.0,
-    "representative": true
-   }
-  },
-  {
-   "title": "阿尔茨海默病研究揭示大脑清理系统的隐患",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261120075600.htm",
-   "source": "sciencedaily_pharm",
-   "layer": "broad",
-   "region": "overseas",
-   "published": "2026-11-22T03:00:27+00:00",
-   "summary": "科学家发现一种基因有助于大脑免疫细胞控制与阿尔茨海默病相关的有害斑块，或可为治疗该病带来新思路。当……",
-   "score": 30.2,
-   "attention": {
-    "score": 25,
-    "threshold": 46,
-    "selected": false,
-    "itype": "research_paper",
-    "axes": {
-     "sig": 3.0,
-     "nov": 2.5,
-     "cred": 2.0,
-     "reson": 6.0,
-     "act": 1.0
-    },
-    "reason": "摘要仅称发现一个帮助脑免疫细胞控制淀粉样斑块的基因，未提供基因名称、实验数据或药物验证，提示潜在生物学线索但尚不足以改变"
+    "reason": "这是将LLM用于临床试验方案临床药理学审查的概念验证，但仅涉及单个利福平方案且摘要未给出性能、人工对照或实际决策改进证据"
    },
    "structure": {
     "category": "research_paper",
@@ -2688,27 +2899,53 @@
    }
   },
   {
-   "title": "为何组合产品的缺口常在申报前显现",
-   "url": "https://www.manufacturingchemist.com/why-combination-product-gaps-appear-just-before-submission",
-   "source": "manufacturingchemist",
+   "title": "如何衔接进食障碍的照护",
+   "url": "https://pharmafile.com/features/connecting-the-dots-on-eating-disorder-care",
+   "source": "pharmafile",
    "layer": "broad",
    "region": "overseas",
-   "published": "2026-11-23T15:48:00+00:00",
-   "summary": "许多组合产品项目看似进展顺利，直到团队开始准备最终申报材料时才暴露问题。",
-   "score": 32.2,
+   "published": "2026-12-02T17:35:57+00:00",
+   "summary": "Laetitia Beaujard-Ramoo撰文指出，全球进食障碍确诊病例迅速增加。《JAMA Psychiatry》近期发表了一项相关全球研究。",
+   "score": 32.5,
+   "attention": null,
+   "structure": {
+    "category": "research_paper",
+    "tags": [
+     "医疗"
+    ],
+    "subjects": [],
+    "scope": "unknown"
+   },
+   "event": {
+    "id": null,
+    "size": 1,
+    "sources": 1,
+    "heat": 0.0,
+    "representative": true
+   }
+  },
+  {
+   "title": "生物制药业裁员趋缓，能否持续？",
+   "url": "https://www.biopharmadive.com/news/pharma-layoffs-biotech-drug-jobs-newmark/875940",
+   "source": "biopharmadive",
+   "layer": "broad",
+   "region": "overseas",
+   "published": "2026-12-01T11:48:00+00:00",
+   "summary": "融资困难、利率走向不明及来自中国的竞争加剧，可能影响未来数月的行业裁员情况。",
+   "score": 36.2,
    "attention": {
-    "score": 24,
+    "score": 32,
     "threshold": 46,
     "selected": false,
     "itype": "industry_event",
     "axes": {
      "sig": 2.0,
-     "nov": 2.0,
-     "cred": 2.0,
-     "reson": 3.0,
-     "act": 2.0
+     "nov": 1.5,
+     "cred": 2.5,
+     "reson": 5.0,
+     "act": 1.0
     },
-    "reason": "仅有标题和一句概述，未提供可核验的具体案例、数据或方法，且主题与 AIDD 的直接关联有限。"
+    "reason": "内容只是对生物制药裁员趋势及潜在影响因素的概述，没有具体数据或可操作信息，对 AIDD 做药方式的影响有限。"
    },
    "structure": {
     "category": "opinion_analysis",
@@ -2727,27 +2964,181 @@
    }
   },
   {
-   "title": "GSK旗下全球抗生素生产基地获抗菌素耐药性管理认证",
-   "url": "https://pharmafile.com/news/gsk-secures-amr-manufacturing-kitemark-across-global-antibiotic-sites",
-   "source": "pharmafile",
+   "title": "研究揭示Viagra可能如何抑制癌症转移",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261130004245.htm",
+   "source": "sciencedaily_pharm",
    "layer": "broad",
    "region": "overseas",
-   "published": "2026-11-23T11:30:00+00:00",
-   "summary": "GSK成为首家获得英国标准协会（BSI）Kitemark认证的制药公司，其所有基地均通过认证以降低抗菌素耐药性（AMR）风险。",
-   "score": 31.8,
+   "published": "2026-12-01T10:21:03+00:00",
+   "summary": "Viagra可能通过限制癌细胞获取胆固醇来抑制转移。癌细胞需要胆固醇才能在远处器官形成新肿瘤。",
+   "score": 36.1,
    "attention": {
-    "score": 24,
+    "score": 32,
     "threshold": 46,
     "selected": false,
-    "itype": "platform_release",
+    "itype": "pipeline_progress",
     "axes": {
-     "sig": 2.0,
-     "nov": 2.0,
+     "sig": 3.0,
+     "nov": 3.0,
      "cred": 3.0,
-     "reson": 3.5,
-     "act": 1.5
+     "reson": 5.5,
+     "act": 2.0
     },
-    "reason": "这是抗菌药物生产风险管理认证的企业里程碑，摘要仅说明获得认证，未提供具体标准或可验证的效果，对 AIDD 研发流程的直接"
+    "reason": "摘要仅称研究发现西地那非可能通过限制胆固醇抑制癌症转移，缺少具体数据、癌种、样本量及人体验证，因此目前更像有潜力的机制线"
+   },
+   "structure": {
+    "category": "research_paper",
+    "tags": [
+     "医疗"
+    ],
+    "subjects": [],
+    "scope": "single"
+   },
+   "event": {
+    "id": null,
+    "size": 1,
+    "sources": 1,
+    "heat": 0.0,
+    "representative": true
+   }
+  },
+  {
+   "title": "OpenNeuroPD：利用解耦表示与保形弃答，对帕金森病进行不确定性感知鉴别诊断",
+   "url": "https://arxiv.org/abs/2612.00401",
+   "source": "arxiv_qbio",
+   "layer": "primary",
+   "region": "overseas",
+   "published": "2026-12-02T05:00:00+00:00",
+   "summary": "血液转录组特征可区分特发性帕金森病与健康对照，但最大规模研究的诊断结果……",
+   "score": 38.7,
+   "attention": {
+    "score": 31,
+    "threshold": 36,
+    "selected": false,
+    "itype": "research_paper",
+    "axes": {
+     "sig": 3.0,
+     "nov": 4.0,
+     "cred": 3.0,
+     "reson": 4.5,
+     "act": 1.0
+    },
+    "reason": "将解耦表征与保形拒判用于帕金森病血液转录组鉴别诊断，对生物标志物研究有一定参考价值，但摘要截断，未提供样本量、鉴别性能、"
+   },
+   "structure": {
+    "category": "research_paper",
+    "tags": [
+     "医疗"
+    ],
+    "subjects": [],
+    "scope": "single"
+   },
+   "event": {
+    "id": null,
+    "size": 1,
+    "sources": 1,
+    "heat": 0.0,
+    "representative": true
+   }
+  },
+  {
+   "title": "AI或能扩大寻找诺奖级科研成果的范围",
+   "url": "https://www.nature.com/articles/d41586-026-03908-0",
+   "source": "nature_ml",
+   "layer": "primary",
+   "region": "overseas",
+   "published": "2026-12-01T00:00:00+00:00",
+   "summary": null,
+   "score": 31.6,
+   "attention": null,
+   "structure": null,
+   "event": {
+    "id": null,
+    "size": 1,
+    "sources": 1,
+    "heat": 0.0,
+    "representative": true
+   }
+  },
+  {
+   "title": "Anthropic发布量子破译算法",
+   "url": "https://www.nature.com/articles/d41586-026-03913-3",
+   "source": "nature_ml",
+   "layer": "primary",
+   "region": "overseas",
+   "published": "2026-12-01T00:00:00+00:00",
+   "summary": null,
+   "score": 31.6,
+   "attention": null,
+   "structure": null,
+   "event": {
+    "id": null,
+    "size": 1,
+    "sources": 1,
+    "heat": 0.0,
+    "representative": true
+   }
+  },
+  {
+   "title": "与患者共同开发心脏病学AI",
+   "url": "https://www.nature.com/articles/s41569-026-01369-6",
+   "source": "nature_ml",
+   "layer": "primary",
+   "region": "overseas",
+   "published": "2026-12-01T00:00:00+00:00",
+   "summary": null,
+   "score": 31.6,
+   "attention": null,
+   "structure": null,
+   "event": {
+    "id": null,
+    "size": 1,
+    "sources": 1,
+    "heat": 0.0,
+    "representative": true
+   }
+  },
+  {
+   "title": "机器学习模型发现模拟酒味感知的化合物",
+   "url": "https://www.nature.com/articles/s41467-026-79234-w",
+   "source": "nature_ml",
+   "layer": "primary",
+   "region": "overseas",
+   "published": "2026-12-01T00:00:00+00:00",
+   "summary": null,
+   "score": 31.6,
+   "attention": null,
+   "structure": null,
+   "event": {
+    "id": null,
+    "size": 1,
+    "sources": 1,
+    "heat": 0.0,
+    "representative": true
+   }
+  },
+  {
+   "title": "Neuraxpharm寻求简化BRIUMVI给药方案",
+   "url": "https://pharmatimes.com/news/neuraxpharm-seeks-simpler-briumvi-dosing-approach",
+   "source": "pharmatimes",
+   "layer": "broad",
+   "region": "overseas",
+   "published": "2026-12-02T10:30:00+00:00",
+   "summary": "EMA正在评估一种用于复发型多发性硬化症的单次输注治疗方案。",
+   "score": 37.8,
+   "attention": {
+    "score": 30,
+    "threshold": 46,
+    "selected": false,
+    "itype": "regulatory",
+    "axes": {
+     "sig": 3.5,
+     "nov": 2.0,
+     "cred": 2.5,
+     "reson": 3.5,
+     "act": 1.0
+    },
+    "reason": "EMA 正在审评 BRIUMVI 单次输注方案，可能影响给药方式，但现有信息没有审评细节或临床数据，无法判断证据与实际影"
    },
    "structure": {
     "category": "industry_event",
@@ -2755,7 +3146,7 @@
      "医疗"
     ],
     "subjects": [
-     "GSK"
+     "EMA"
     ],
     "scope": "single"
    },
@@ -2768,46 +3159,490 @@
    }
   },
   {
-   "title": "蚂蚁靠金融补贴、京东靠卖药兜底：大厂绕开医保的医疗AI试验-36氪 - 36kr.com",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1ZS1FMNTEyMzN6Vlg3M1pwaVNhTFhMS0F4WUhhN3BLUTFpRzBadW15WTR4WkNxay1pWjJuTDhzeHFoaXpmMExjZlNyQ1hER28?oc=5",
-   "source": "gn_med_llm",
-   "layer": "search",
-   "region": "domestic",
-   "published": "2026-11-23T04:04:43+00:00",
-   "summary": "蚂蚁靠金融补贴、京东靠卖药兜底：大厂绕开医保的医疗AI试验-36氪 36kr.com",
-   "score": 24.4,
+   "title": "Vileda Professional CE 推出 TraXero 自动化车轮清洁系统",
+   "url": "https://www.manufacturingchemist.com/vileda-professional-ce-unveils-cutting-edge-automated-traxero-1",
+   "source": "manufacturingchemist",
+   "layer": "broad",
+   "region": "overseas",
+   "published": "2026-12-02T10:16:00+00:00",
+   "summary": "TraXero 车轮清洁系统专为洁净室和受控环境设计，旨在提升关键行业的污染控制标准。",
+   "score": 30.8,
    "attention": null,
+   "structure": null,
+   "event": {
+    "id": null,
+    "size": 1,
+    "sources": 1,
+    "heat": 0.0,
+    "representative": true
+   }
+  },
+  {
+   "title": "BioTechniques 2026 年度精选：12 日特辑",
+   "url": "https://www.biotechniques.com/news/the-12-days-of-biotechniques-2026",
+   "source": "biotechniques",
+   "layer": "broad",
+   "region": "overseas",
+   "published": "2026-12-02T09:30:44+00:00",
+   "summary": "假日季到来，BioTechniques 将在为期 12 天的特辑中，逐日介绍过去一年的精选内容。",
+   "score": 30.6,
+   "attention": null,
+   "structure": null,
+   "event": {
+    "id": null,
+    "size": 1,
+    "sources": 1,
+    "heat": 0.0,
+    "representative": true
+   }
+  },
+  {
+   "title": "常见人工甜味剂含有可破坏人类 DNA 的化学物质",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261202040211.htm",
+   "source": "sciencedaily_pharm",
+   "layer": "broad",
+   "region": "overseas",
+   "published": "2026-12-02T09:02:11+00:00",
+   "summary": "实验显示，常见人工甜味剂三氯蔗糖中的一种化学物质会在消化过程中产生，并可能损伤人体细胞的 DNA。",
+   "score": 30.5,
+   "attention": null,
+   "structure": null,
+   "event": {
+    "id": null,
+    "size": 1,
+    "sources": 1,
+    "heat": 0.0,
+    "representative": true
+   }
+  },
+  {
+   "title": "在食物中添加这种植物或有助于防止食物中毒",
+   "url": "https://www.biotechniques.com/plant-climate-science/adding-this-plant-to-food-could-help-combat-food-poisoning",
+   "source": "biotechniques",
+   "layer": "broad",
+   "region": "overseas",
+   "published": "2026-12-02T09:00:01+00:00",
+   "summary": "研究人员将一种植物提取物加入过期烩饭后，发现相关指标降低了约 100 倍。",
+   "score": 30.5,
+   "attention": null,
+   "structure": null,
+   "event": {
+    "id": null,
+    "size": 1,
+    "sources": 1,
+    "heat": 0.0,
+    "representative": true
+   }
+  },
+  {
+   "title": "实验药物让小鼠在高脂高糖饮食下仍能燃脂",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261130230713.htm",
+   "source": "sciencedaily_pharm",
+   "layer": "broad",
+   "region": "overseas",
+   "published": "2026-12-01T12:56:20+00:00",
+   "summary": "研究人员开发的实验药物让终生摄入高糖高脂饮食的小鼠保持苗条和健康。该药通过限制镁的转运发挥作用。",
+   "score": 34.7,
+   "attention": {
+    "score": 30,
+    "threshold": 46,
+    "selected": false,
+    "itype": "clinical_data",
+    "axes": {
+     "sig": 3.0,
+     "nov": 3.0,
+     "cred": 3.0,
+     "reson": 6.0,
+     "act": 1.5
+    },
+    "reason": "摘要仅称一种实验性药物在小鼠高糖高脂饮食下维持体重并涉及镁转运，但缺乏具体数据、实验细节和人体证据，当前更像早期机制线索"
+   },
+   "structure": {
+    "category": "research_paper",
+    "tags": [
+     "医疗"
+    ],
+    "subjects": [],
+    "scope": "single"
+   },
+   "event": {
+    "id": null,
+    "size": 1,
+    "sources": 1,
+    "heat": 0.0,
+    "representative": true
+   }
+  },
+  {
+   "title": "AI利用全基因组测序预测肿瘤DNA修复缺陷",
+   "url": "https://www.genengnews.com/topics/cancer/ai-uses-whole-genome-sequencing-to-predict-dna-repair-defects-in-tumors",
+   "source": "gen",
+   "layer": "primary",
+   "region": "overseas",
+   "published": "2026-12-01T23:33:55+00:00",
+   "summary": "HRD-Fuse结合四类基因组变化，捕捉传统工具可能遗漏的关联，为研究人员更全面地了解肿瘤生物学及铂类治疗提供视角。",
+   "score": 36.9,
+   "attention": {
+    "score": 29,
+    "threshold": 36,
+    "selected": false,
+    "itype": "research_paper",
+    "axes": {
+     "sig": 3.0,
+     "nov": 3.0,
+     "cred": 3.0,
+     "reson": 5.0,
+     "act": 2.0
+    },
+    "reason": "摘要提出融合四类基因组变化预测肿瘤DNA修复缺陷，但缺少性能数据、样本规模、实验验证及工具可用性，暂不足以证明其能改变研"
+   },
+   "structure": {
+    "category": "research_paper",
+    "tags": [
+     "医疗"
+    ],
+    "subjects": [],
+    "scope": "single"
+   },
+   "event": {
+    "id": null,
+    "size": 1,
+    "sources": 1,
+    "heat": 0.0,
+    "representative": true
+   }
+  },
+  {
+   "title": "法国研究中心寻求提升AAV产能效率",
+   "url": "https://www.genengnews.com/topics/bioprocessing/french-research-center-seeks-greater-aav-production-efficiency",
+   "source": "gen",
+   "layer": "primary",
+   "region": "overseas",
+   "published": "2026-12-02T17:00:53+00:00",
+   "summary": "腺相关病毒载体生产正沿用较早技术的发展路径，亟需提升效率，尤其是上游生产环节。法国研究中心Gén",
+   "score": 36.9,
+   "attention": {
+    "score": 28,
+    "threshold": 36,
+    "selected": false,
+    "itype": "platform_release",
+    "axes": {
+     "sig": 2.0,
+     "nov": 2.0,
+     "cred": 3.5,
+     "reson": 4.5,
+     "act": 2.0
+    },
+    "reason": "这是 Généthon 关于提升 AAV 上游产能、探索在线分析与数字孪生的早期工作介绍，未提供量化结果、具体技术细节或"
+   },
    "structure": {
     "category": "opinion_analysis",
     "tags": [
      "医疗"
     ],
     "subjects": [
-     "蚂蚁",
-     "京东"
+     "Généthon"
     ],
-    "scope": "composite"
+    "scope": "single"
    },
    "event": {
-    "id": 6,
-    "size": 2,
+    "id": null,
+    "size": 1,
     "sources": 1,
-    "heat": 0.516,
+    "heat": 0.0,
     "representative": true
    }
   },
   {
-   "title": "医疗AI模型工厂：影像Token如何驱动标准化生产 - CSDN",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBFaTU1bXd5alR6R05PNHdHT1YyNWVlbkpxODZrYmQwXzlqTE1Vb042RGljYjF2VU1ybXNCQlh1U29JMEdHeGdySnVVLVFfRm5BeHppOHVhcWdMY1Z5bkhr?oc=5",
-   "source": "gn_med_llm",
+   "title": "KRAS 信息公布后 BBOT 股价下跌；新财团由勃林格殷格翰与盖茨创投领衔",
+   "url": "https://endpoints.news/bbots-stock-sinks-on-kras-info-boehringer-gates-ventures-lead-new-consortium",
+   "source": "endpoints",
+   "layer": "primary",
+   "region": "overseas",
+   "published": "2026-12-02T16:37:35+00:00",
+   "summary": "另有 Premji Invest、Gilead、Genesis Molecular AI 和 Novo 的消息。分析师和投资者对 BridgeBio Oncology Therapeutics 的早期 RAS 数据反应冷淡。",
+   "score": 36.9,
+   "attention": {
+    "score": 28,
+    "threshold": 36,
+    "selected": false,
+    "itype": "industry_event",
+    "axes": {
+     "sig": 2.0,
+     "nov": 2.0,
+     "cred": 2.0,
+     "reson": 4.0,
+     "act": 1.0
+    },
+    "reason": "这是多条行业新闻的打包摘要，虽提到 KRAS 数据引发股价下跌及新联盟，但缺少数据、实验和合作细节，无法判断其实际影响或"
+   },
+   "structure": {
+    "category": "industry_event",
+    "tags": [
+     "医疗",
+     "金融"
+    ],
+    "subjects": [
+     "BridgeBio Oncology Therapeutics"
+    ],
+    "scope": "composite"
+   },
+   "event": {
+    "id": null,
+    "size": 1,
+    "sources": 1,
+    "heat": 0.0,
+    "representative": true
+   }
+  },
+  {
+   "title": "Indacaterol通过信号调节促进葡萄糖氧化",
+   "url": "https://www.nature.com/articles/s43856-026-02014-6",
+   "source": "nature_drugdisc_aidd",
+   "layer": "primary",
+   "region": "overseas",
+   "published": "2026-12-02T00:00:00+00:00",
+   "summary": "Indacaterol通过调节丙二酰辅酶A信号，使肥胖状态下的底物利用转向葡萄糖氧化。",
+   "score": 36.1,
+   "attention": {
+    "score": 28,
+    "threshold": 36,
+    "selected": false,
+    "itype": "research_paper",
+    "axes": {
+     "sig": 3.0,
+     "nov": 4.0,
+     "cred": 2.0,
+     "reson": 4.0,
+     "act": 1.0
+    },
+    "reason": "标题提出了茚达特罗在肥胖背景下通过调节丙二酰辅酶 A 信号促进葡萄糖氧化的具体机制，为药物再定位提供了线索，但没有模型、"
+   },
+   "structure": {
+    "category": "research_paper",
+    "tags": [
+     "医疗"
+    ],
+    "subjects": [],
+    "scope": "single"
+   },
+   "event": {
+    "id": null,
+    "size": 1,
+    "sources": 1,
+    "heat": 0.0,
+    "representative": true
+   }
+  },
+  {
+   "title": "环磷酰胺化疗引发卵巢毒性早期p53调控的细胞毒性基因表达变化",
+   "url": "https://www.nature.com/articles/s41420-026-03406-2",
+   "source": "nature_drugdisc_aidd",
+   "layer": "primary",
+   "region": "overseas",
+   "published": "2026-12-02T00:00:00+00:00",
+   "summary": null,
+   "score": 36.1,
+   "attention": {
+    "score": 28,
+    "threshold": 36,
+    "selected": false,
+    "itype": "research_paper",
+    "axes": {
+     "sig": 3.0,
+     "nov": 4.0,
+     "cred": 2.0,
+     "reson": 4.0,
+     "act": 1.0
+    },
+    "reason": "标题提示环磷酰胺的卵巢毒性可能涉及早期由 p53 调控的细胞毒性基因表达变化，这为药物生殖毒性研究提供了机制线索，但缺少"
+   },
+   "structure": {
+    "category": "research_paper",
+    "tags": [
+     "医疗"
+    ],
+    "subjects": [],
+    "scope": "single"
+   },
+   "event": {
+    "id": null,
+    "size": 1,
+    "sources": 1,
+    "heat": 0.0,
+    "representative": true
+   }
+  },
+  {
+   "title": "Hovione 与 SpiroChem 合作整合早期路线设计和原料药生产",
+   "url": "https://www.manufacturingchemist.com/hovione-spirochem-early-route-design-drug-substance-manufacturing",
+   "source": "manufacturingchemist",
+   "layer": "broad",
+   "region": "overseas",
+   "published": "2026-12-02T09:57:00+00:00",
+   "summary": "双方将结合早期化学研究、合成路线筛选和高通量实验，以及工艺开发和 GMP 生产，帮助制药企业优化相关流程。",
+   "score": 34.7,
+   "attention": {
+    "score": 28,
+    "threshold": 46,
+    "selected": false,
+    "itype": "platform_release",
+    "axes": {
+     "sig": 2.5,
+     "nov": 2.0,
+     "cred": 3.0,
+     "reson": 4.5,
+     "act": 2.0
+    },
+    "reason": "合作方向聚焦早期路线设计与原料药制造衔接，但摘要未提供金额、具体技术细节或验证结果，实际影响与可用性有限。"
+   },
+   "structure": {
+    "category": "industry_event",
+    "tags": [
+     "医疗"
+    ],
+    "subjects": [
+     "Hovione",
+     "SpiroChem"
+    ],
+    "scope": "single"
+   },
+   "event": {
+    "id": null,
+    "size": 1,
+    "sources": 1,
+    "heat": 0.0,
+    "representative": true
+   }
+  },
+  {
+   "title": "生物制造“十五五”规划发布，AI制药迎来新的发展机遇 - 同花顺财经",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0wREtBQjJuS2UtQS1KVGR4bVdtWC1FZ0M5NXAtem9rVHR6Znc5MFlVVEpxSzY4cGFmM2ctNlBvclZyaTh1RnRaakp3LXd1M1lwLTBxYmd3UGE2d0VlaWlRTlBB?oc=5",
+   "source": "gn_aidd_rd",
    "layer": "search",
    "region": "domestic",
-   "published": "2026-11-23T03:14:35+00:00",
-   "summary": "医疗AI模型工厂：影像Token如何驱动标准化生产 CSDN",
-   "score": 24.1,
-   "attention": null,
+   "published": "2026-12-01T13:26:52+00:00",
+   "summary": "生物制造“十五五”规划发布，AI制药迎来新的发展机遇 同花顺财经",
+   "score": 31.5,
+   "attention": {
+    "score": 28,
+    "threshold": 50,
+    "selected": false,
+    "itype": "regulatory",
+    "axes": {
+     "sig": 2.5,
+     "nov": 1.5,
+     "cred": 2.0,
+     "reson": 5.5,
+     "act": 1.0
+    },
+    "reason": "仅有财经摘要，确认了生物制造“十五五”规划发布这一政策动向，但未提供规划原文、具体措施或对AI制药的明确影响，信息增量和"
+   },
+   "structure": null,
+   "event": {
+    "id": null,
+    "size": 1,
+    "sources": 1,
+    "heat": 0.0,
+    "representative": true
+   }
+  },
+  {
+   "title": "【中经社信号】从算法竞赛到药效验证AI制药迎临床大考- 中国金融信息网 - 中国金融信息网",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1uZE16UldiUklrNVRmZWpEeWFkOG1RcFFYVWxXaFdKbXQ4M1l4dDYtTnNYeFhGMHNHeWxBVXBsb255SXVUYjlrdjFtUWRjWXYxMkQ4TGhMTWhZV25xVm5fa0pSelk1QWZrZ3c?oc=5",
+   "source": "gn_aidd_rd",
+   "layer": "search",
+   "region": "domestic",
+   "published": "2026-12-01T08:59:00+00:00",
+   "summary": "【中经社信号】从算法竞赛到药效验证AI制药迎临床大考- 中国金融信息网 中国金融信息网",
+   "score": 31.2,
+   "attention": {
+    "score": 28,
+    "threshold": 50,
+    "selected": false,
+    "itype": "industry_event",
+    "axes": {
+     "sig": 2.0,
+     "nov": 1.0,
+     "cred": 1.5,
+     "reson": 4.5,
+     "act": 0.5
+    },
+    "reason": "仅有标题和重复摘要，缺乏临床数据、具体案例或可核验的新方法，无法支持其关于AI制药迎来临床大考的判断。"
+   },
+   "structure": null,
+   "event": {
+    "id": null,
+    "size": 1,
+    "sources": 1,
+    "heat": 0.0,
+    "representative": true
+   }
+  },
+  {
+   "title": "研究兴奋-收缩耦合的时空心室肌细胞模型",
+   "url": "https://journals.plos.org/ploscompbiol/article/asset?id=10.1371%2Fjournal.pcbi.1014972.XML",
+   "source": "plos_compbiol",
+   "layer": "primary",
+   "region": "overseas",
+   "published": "2026-12-02T14:00:00+00:00",
+   "summary": "细胞内钙离子动态在心脏兴奋-收缩耦合和心律失常中发挥核心作用。",
+   "score": 36.0,
+   "attention": {
+    "score": 27,
+    "threshold": 36,
+    "selected": false,
+    "itype": "tool_or_method",
+    "axes": {
+     "sig": 3.0,
+     "nov": 3.5,
+     "cred": 3.0,
+     "reson": 4.0,
+     "act": 1.0
+    },
+    "reason": "心室肌细胞时空电机械模型与临床前心脏安全性评估相关，但截断的摘要未说明相对现有模型的具体改进，也未提供验证结果、药物测试"
+   },
    "structure": {
-    "category": "tutorial_explainer",
+    "category": "research_paper",
+    "tags": [
+     "医疗"
+    ],
+    "subjects": [],
+    "scope": "single"
+   },
+   "event": {
+    "id": null,
+    "size": 1,
+    "sources": 1,
+    "heat": 0.0,
+    "representative": true
+   }
+  },
+  {
+   "title": "体外细胞疗法的消亡是否被夸大了？",
+   "url": "https://www.owlposting.com/p/has-the-death-of-ex-vivo-cell-therapy",
+   "source": "owlposting",
+   "layer": "broad",
+   "region": "overseas",
+   "published": "2026-12-02T17:59:23+00:00",
+   "summary": "全文约4100词，阅读约需18分钟。",
+   "score": 34.6,
+   "attention": {
+    "score": 27,
+    "threshold": 46,
+    "selected": false,
+    "itype": "industry_event",
+    "axes": {
+     "sig": 2.0,
+     "nov": 1.0,
+     "cred": 2.0,
+     "reson": 4.0,
+     "act": 0.0
+    },
+    "reason": "标题提出了体外细胞治疗是否被过早看衰的问题，对关注该赛道的研发和投资读者有一定相关性，但所谓摘要只有字数和阅读时长，未提"
+   },
+   "structure": {
+    "category": "opinion_analysis",
     "tags": [
      "医疗"
     ],
@@ -2823,27 +3658,187 @@
    }
   },
   {
-   "title": "常见药物可能长期改变肠道菌群",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261120071501.htm",
+   "title": "Lonza完成21.1亿美元Capsugel剥离，转型为纯CDMO企业",
+   "url": "https://www.manufacturingchemist.com/lonza-completes-2-11bn-capsugel-divestment-lone-star-cdmo",
+   "source": "manufacturingchemist",
+   "layer": "broad",
+   "region": "overseas",
+   "published": "2026-12-02T11:36:00+00:00",
+   "summary": "Capsugel将独立运营，持续为制药和营养保健品客户提供产品与质量保障；Lonza保留40%股权及优先部分权益。",
+   "score": 35.5,
+   "attention": {
+    "score": 27,
+    "threshold": 46,
+    "selected": false,
+    "itype": "industry_event",
+    "axes": {
+     "sig": 2.0,
+     "nov": 2.0,
+     "cred": 4.5,
+     "reson": 3.0,
+     "act": 1.0
+    },
+    "reason": "这是规模可观的业务剥离与战略转型，但未涉及 AIDD 技术、管线或研发方式的变化，对该领域读者的直接参考价值有限。"
+   },
+   "structure": {
+    "category": "industry_event",
+    "tags": [],
+    "subjects": [
+     "Lonza",
+     "Capsugel"
+    ],
+    "scope": "single"
+   },
+   "event": {
+    "id": null,
+    "size": 1,
+    "sources": 1,
+    "heat": 0.0,
+    "representative": true
+   }
+  },
+  {
+   "title": "临时高管在领导层交接中的作用",
+   "url": "https://www.pharmavoice.com/news/interim-executive-leader-pharma-biotech-life-sciences/875914",
+   "source": "pharmavoice",
+   "layer": "broad",
+   "region": "overseas",
+   "published": "2026-12-01T15:09:14+00:00",
+   "summary": "生命科学企业的需求变化迅速，平稳的领导层交接尤为重要。",
+   "score": 27.1,
+   "attention": null,
+   "structure": null,
+   "event": {
+    "id": null,
+    "size": 1,
+    "sources": 1,
+    "heat": 0.0,
+    "representative": true
+   }
+  },
+  {
+   "title": "Guardtech提供制药洁净室设计与建造服务",
+   "url": "https://www.manufacturingchemist.com/guardtech-a-prescription-for-pharmaceutical-cleanroom-design-1",
+   "source": "manufacturingchemist",
+   "layer": "broad",
+   "region": "overseas",
+   "published": "2026-12-01T15:05:00+00:00",
+   "summary": "Guardtech为药物研发和大规模GMP生产提供洁净室设计与建造服务。",
+   "score": 27.1,
+   "attention": null,
+   "structure": null,
+   "event": {
+    "id": null,
+    "size": 1,
+    "sources": 1,
+    "heat": 0.0,
+    "representative": true
+   }
+  },
+  {
+   "title": "Lilly再签AI生物科技合作；J&J的Icotyde治疗克罗恩病表现良好",
+   "url": "https://endpoints.news/lillys-latest-ai-biotech-deal-jjs-icotyde-performs-well-against-crohns",
+   "source": "endpoints",
+   "layer": "primary",
+   "region": "overseas",
+   "published": "2026-12-01T15:35:45+00:00",
+   "summary": "另有Vaxcyte相关消息。Eli Lilly与以色列生物科技公司Biolojic Design达成多靶点药物发现与开发合作。",
+   "score": 34.1,
+   "attention": {
+    "score": 26,
+    "threshold": 36,
+    "selected": false,
+    "itype": "platform_release",
+    "axes": {
+     "sig": 2.0,
+     "nov": 2.0,
+     "cred": 3.0,
+     "reson": 5.0,
+     "act": 1.0
+    },
+    "reason": "这是一则打包资讯，虽提到礼来与 Biolojic Design 的多靶点发现合作，但没有交易金额、技术细节或临床数据，实"
+   },
+   "structure": {
+    "category": "industry_event",
+    "tags": [
+     "医疗"
+    ],
+    "subjects": [
+     "Eli Lilly",
+     "Biolojic Design",
+     "Vaxcyte"
+    ],
+    "scope": "composite"
+   },
+   "event": {
+    "id": null,
+    "size": 1,
+    "sources": 1,
+    "heat": 0.0,
+    "representative": true
+   }
+  },
+  {
+   "title": "下届国会值得关注的五场制药政策之争",
+   "url": "https://www.pharmavoice.com/news/pharma-policy-democrats-regulation-ai-drug-pricing/876089",
+   "source": "pharmavoice",
+   "layer": "broad",
+   "region": "overseas",
+   "published": "2026-12-02T14:42:30+00:00",
+   "summary": "药品价格谈判范围可能扩大，对中国的审查可能收紧，人工智能监管也可能启动。以下是新多数派的立法工作重点。",
+   "score": 33.5,
+   "attention": {
+    "score": 26,
+    "threshold": 46,
+    "selected": false,
+    "itype": "regulatory",
+    "axes": {
+     "sig": 2.0,
+     "nov": 2.0,
+     "cred": 2.0,
+     "reson": 5.0,
+     "act": 1.0
+    },
+    "reason": "这是一篇对下届国会药价谈判、中国审查和 AI 监管议题的前瞻综述，尚无具体政策内容或已发生变化，信息增量与可操作性有限。"
+   },
+   "structure": {
+    "category": "opinion_analysis",
+    "tags": [
+     "医疗"
+    ],
+    "subjects": [],
+    "scope": "composite"
+   },
+   "event": {
+    "id": null,
+    "size": 1,
+    "sources": 1,
+    "heat": 0.0,
+    "representative": true
+   }
+  },
+  {
+   "title": "抗阻训练可减少减重用药期间的瘦组织流失",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261128193128.htm",
    "source": "sciencedaily_pharm",
    "layer": "broad",
    "region": "overseas",
-   "published": "2026-11-22T21:35:19+00:00",
-   "summary": "一项针对2500多人的研究发现，数年前甚至更早服用的药物可能会对肠道微生物组造成持久影响。研究人员发现，常见药物……",
-   "score": 29.8,
+   "published": "2026-12-02T00:31:53+00:00",
+   "summary": "研究显示，使用替尔泊肽减重期间进行抗阻训练，可显著减少瘦组织流失并增强肌力。",
+   "score": 32.3,
    "attention": {
-    "score": 23,
+    "score": 26,
     "threshold": 46,
     "selected": false,
-    "itype": "research_paper",
+    "itype": "clinical_data",
     "axes": {
-     "sig": 2.0,
-     "nov": 2.5,
-     "cred": 3.0,
-     "reson": 4.0,
-     "act": 1.5
+     "sig": 2.5,
+     "nov": 3.0,
+     "cred": 2.5,
+     "reson": 4.5,
+     "act": 3.5
     },
-    "reason": "研究提示常见药物可能对肠道菌群留下长期影响，但摘要信息有限且未呈现具体药物、效应量或验证细节，对 AIDD 管线的直接改"
+    "reason": "摘要提示替尔泊肽联合抗阻训练可能减轻瘦体组织流失并提升肌力，具有一定临床相关性，但未提供数据、样本量或训练方案，难以判断"
    },
    "structure": {
     "category": "research_paper",
@@ -2862,30 +3857,119 @@
    }
   },
   {
-   "title": "小鼠泛基因组图谱参考草案",
-   "url": "https://www.nature.com/articles/s41588-026-02842-1",
-   "source": "nature_compbio",
+   "title": "Symbiosis灌装与成品处理工厂续获日本生产资质",
+   "url": "https://www.manufacturingchemist.com/symbiosis-japanese-manufacturing-accreditation-fill-finish-facility",
+   "source": "manufacturingchemist",
+   "layer": "broad",
+   "region": "overseas",
+   "published": "2026-12-01T14:10:00+00:00",
+   "summary": "Symbiosis位于苏格兰的商业化生产工厂续获日本厚生劳动省的外国制造商认证，继续具备药品生产资质。",
+   "score": 31.6,
+   "attention": {
+    "score": 26,
+    "threshold": 46,
+    "selected": false,
+    "itype": "regulatory",
+    "axes": {
+     "sig": 2.0,
+     "nov": 1.0,
+     "cred": 5.5,
+     "reson": 2.5,
+     "act": 1.0
+    },
+    "reason": "这是商业化制剂工厂维持日本生产资质的例行续期，能证明监管资格延续，但不改变研发路径，也缺乏对AIDD流程的直接影响。"
+   },
+   "structure": null,
+   "event": {
+    "id": null,
+    "size": 1,
+    "sources": 1,
+    "heat": 0.0,
+    "representative": true
+   }
+  },
+  {
+   "title": "姜黄补充剂缓解膝骨关节炎疼痛的效果或有限",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261129014715.htm",
+   "source": "sciencedaily_pharm",
+   "layer": "broad",
+   "region": "overseas",
+   "published": "2026-12-01T12:01:33+00:00",
+   "summary": "Cochrane最新综述显示，姜黄补充剂缓解膝骨关节炎疼痛的效果可能远低于此前预期。",
+   "score": 26.6,
+   "attention": null,
+   "structure": null,
+   "event": {
+    "id": null,
+    "size": 1,
+    "sources": 1,
+    "heat": 0.0,
+    "representative": true
+   }
+  },
+  {
+   "title": "Gerresheimer于2026财年完成初级塑料包装业务出售",
+   "url": "https://www.manufacturingchemist.com/gerresheimer-successfully-completes-sale-of-primary-packaging-plastics",
+   "source": "manufacturingchemist",
+   "layer": "broad",
+   "region": "overseas",
+   "published": "2026-12-01T11:15:00+00:00",
+   "summary": "Gerresheimer已完成其全球初级塑料包装业务的出售。",
+   "score": 26.4,
+   "attention": null,
+   "structure": null,
+   "event": {
+    "id": null,
+    "size": 1,
+    "sources": 1,
+    "heat": 0.0,
+    "representative": true
+   }
+  },
+  {
+   "title": "被遗忘的器官为卵巢起源提供新线索",
+   "url": "https://www.biotechniques.com/cell-and-tissue-biology/forgotten-organ-sheds-new-light-on-the-origins-of-the-ovary",
+   "source": "biotechniques",
+   "layer": "broad",
+   "region": "overseas",
+   "published": "2026-12-01T09:00:47+00:00",
+   "summary": "据瑞士日内瓦大学报道，研究人员发现，包围并保护卵母细胞的细胞有两个来源。",
+   "score": 26.1,
+   "attention": null,
+   "structure": null,
+   "event": {
+    "id": null,
+    "size": 1,
+    "sources": 1,
+    "heat": 0.0,
+    "representative": true
+   }
+  },
+  {
+   "title": "AI设计的分子看似出色，实际效果如何",
+   "url": "https://www.nature.com/articles/d41586-026-03887-2",
+   "source": "nature_ml",
    "layer": "primary",
    "region": "overseas",
-   "published": "2026-11-23T00:00:00+00:00",
+   "published": "2026-12-01T00:00:00+00:00",
    "summary": null,
-   "score": 31.4,
+   "score": 32.7,
    "attention": {
-    "score": 22,
+    "score": 25,
     "threshold": 36,
     "selected": false,
-    "itype": "dataset_benchmark",
+    "itype": "industry_event",
     "axes": {
-     "sig": 3.0,
-     "nov": 2.0,
-     "cred": 2.0,
+     "sig": 2.0,
+     "nov": 1.0,
+     "cred": 1.0,
      "reson": 4.0,
      "act": 1.0
     },
-    "reason": "标题显示可能发布小鼠泛基因组图参考资源，但缺少正文与数据细节，无法判断其质量、可用性或对药物研发的实际影响。"
+    "reason": "标题提出 AI 设计分子成功率这一重要问题，但没有正文或数据，无法判断是否提供新证据或可用结论。"
    },
    "structure": {
-    "category": "research_paper",
+    "category": "opinion_analysis",
     "tags": [],
     "subjects": [],
     "scope": "unknown"
@@ -2899,105 +3983,27 @@
    }
   },
   {
-   "title": "药物暴露的人肝细胞中的整合应激反应与ABCB11抑制",
-   "url": "https://arxiv.org/abs/2611.26651",
-   "source": "arxiv_qbio",
-   "layer": "primary",
+   "title": "一种常见维生素或可从根源对抗脂肪肝",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261130220647.htm",
+   "source": "sciencedaily_pharm",
+   "layer": "broad",
    "region": "overseas",
-   "published": "2026-11-23T05:00:00+00:00",
-   "summary": "药物安全信息系统需要区分胆盐输出泵（BSEP）的直接抑制与肝细胞中转录变化。",
-   "score": 30.0,
+   "published": "2026-12-02T10:58:12+00:00",
+   "summary": "研究人员发现了脂肪肝的一种隐藏遗传驱动因素，并发现一种常见维生素可能有助于抵消其影响。一种名为miR-93的小RNA分子会干扰",
+   "score": 32.4,
    "attention": {
-    "score": 20,
-    "threshold": 36,
-    "selected": false,
-    "itype": "research_paper",
-    "axes": {
-     "sig": 2.0,
-     "nov": 2.0,
-     "cred": 2.5,
-     "reson": 3.0,
-     "act": 1.0
-    },
-    "reason": "摘要仅提出区分直接 BSEP 抑制与转录变化这一研究问题，未提供方法、数据或实验结果，暂不足以证明对药物安全评估流程有实"
-   },
-   "structure": {
-    "category": "research_paper",
-    "tags": [
-     "医疗"
-    ],
-    "subjects": [],
-    "scope": "single"
-   },
-   "event": {
-    "id": null,
-    "size": 1,
-    "sources": 1,
-    "heat": 0.0,
-    "representative": true
-   }
-  },
-  {
-   "title": "机器学习引导虚拟筛选海洋天然产物数据库，发现类固醇雄激素受体结合候选物",
-   "url": "https://www.nature.com/articles/s41598-026-81932-w",
-   "source": "nature_compbio",
-   "layer": "primary",
-   "region": "overseas",
-   "published": "2026-11-23T00:00:00+00:00",
-   "summary": null,
-   "score": 29.0,
-   "attention": {
-    "score": 19,
-    "threshold": 36,
-    "selected": false,
-    "itype": "research_paper",
-    "axes": {
-     "sig": 2.0,
-     "nov": 2.0,
-     "cred": 2.0,
-     "reson": 3.0,
-     "act": 1.0
-    },
-    "reason": "仅凭标题可知其进行海洋天然产物虚拟筛选并提出候选结合物，但没有正文、实验验证或数据，难以判断新颖性与实际价值。"
-   },
-   "structure": {
-    "category": "research_paper",
-    "tags": [
-     "医疗"
-    ],
-    "subjects": [],
-    "scope": "unknown"
-   },
-   "event": {
-    "id": null,
-    "size": 1,
-    "sources": 1,
-    "heat": 0.0,
-    "representative": true
-   }
-  },
-  {
-   "title": "利用植物细胞作为口服药物递送胶囊协同治疗溃疡性结肠炎",
-   "url": "https://www.nature.com/articles/s41467-026-79509-2",
-   "source": "nature_drugdisc_aidd",
-   "layer": "primary",
-   "region": "overseas",
-   "published": "2026-11-23T00:00:00+00:00",
-   "summary": null,
-   "score": 29.0,
-   "attention": {
-    "score": 19,
-    "threshold": 36,
+    "score": 25,
+    "threshold": 46,
     "selected": false,
     "itype": "research_paper",
     "axes": {
      "sig": 2.5,
-     "nov": 2.0,
-     "cred": 1.5,
-     "reson": 3.0,
-     "act": 1.0
+     "nov": 3.0,
+     "cred": 2.5,
+     "reson": 3.5,
+     "act": 1.5
     },
-    "reason": "标题提示一种面向溃疡性结肠炎的口服递药思路，但没有正文或数据支持其效果，且与 AI 制药的关联不明确。"
+    "reason": "摘要仅提示 miR-93 与脂肪肝及维生素干预的关联，缺少研究细节、数据和实验结果，暂不足以判断其转化价值。"
    },
    "structure": {
     "category": "research_paper",
@@ -3007,6 +4013,213 @@
     "subjects": [],
     "scope": "single"
    },
+   "event": {
+    "id": null,
+    "size": 1,
+    "sources": 1,
+    "heat": 0.0,
+    "representative": true
+   }
+  },
+  {
+   "title": "Sara Brenner再任FDA代理局长",
+   "url": "https://www.biopharmadive.com/news/sara-brenner-fda-acting-commissioner-heidi-overton/875969",
+   "source": "biopharmadive",
+   "layer": "broad",
+   "region": "overseas",
+   "published": "2026-12-01T17:03:00+00:00",
+   "summary": "白宫政策顾问回归后，一些分析人士认为，FDA在Donald Trump第二任期剩余时间内可能没有全职负责人。",
+   "score": 32.3,
+   "attention": {
+    "score": 25,
+    "threshold": 46,
+    "selected": false,
+    "itype": "regulatory",
+    "axes": {
+     "sig": 2.0,
+     "nov": 2.0,
+     "cred": 3.0,
+     "reson": 3.5,
+     "act": 1.0
+    },
+    "reason": "FDA代理负责人任命及可能长期缺位与药物监管相关，但摘要未提供具体政策变化或对药物研发的直接影响。"
+   },
+   "structure": {
+    "category": "industry_event",
+    "tags": [],
+    "subjects": [
+     "FDA"
+    ],
+    "scope": "single"
+   },
+   "event": {
+    "id": null,
+    "size": 1,
+    "sources": 1,
+    "heat": 0.0,
+    "representative": true
+   }
+  },
+  {
+   "title": "更早进入中国市场：全球肿瘤药物申办方须知（下）",
+   "url": "https://www.manufacturingchemist.com/entering-china-earlier-what-global-oncology-sponsors-need-1",
+   "source": "manufacturingchemist",
+   "layer": "broad",
+   "region": "overseas",
+   "published": "2026-12-01T08:00:00+00:00",
+   "summary": "在肿瘤药物开发早期纳入中国市场，需要严格评估可行性、统一全球数据策略并协调各方治理，以便申办方保留调整空间。",
+   "score": 30.4,
+   "attention": {
+    "score": 25,
+    "threshold": 46,
+    "selected": false,
+    "itype": "industry_event",
+    "axes": {
+     "sig": 2.0,
+     "nov": 1.5,
+     "cred": 2.0,
+     "reson": 3.5,
+     "act": 2.5
+    },
+    "reason": "这是一篇关于全球肿瘤研发如何更早纳入中国的概述性文章，摘要未提供具体数据、方法或可复用细节，影响有限。"
+   },
+   "structure": null,
+   "event": {
+    "id": null,
+    "size": 1,
+    "sources": 1,
+    "heat": 0.0,
+    "representative": true
+   }
+  },
+  {
+   "title": "日本药企ASKA与腾迈医药达成战略合作，引进新一代智能体驱动的AI药物发现平台TandemViz™ - 动脉网",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1xbXZ6UU9uQ3VmUmFSb2k0N2huQW5QMVZrYXBIcWdqeHltQ2V5Qlg2N3FsUVhfTHdzWXJsUEhzdVFYY0t2VXMw?oc=5",
+   "source": "gn_aidd_rd",
+   "layer": "search",
+   "region": "domestic",
+   "published": "2026-12-01T03:58:00+00:00",
+   "summary": "日本药企ASKA与腾迈医药达成战略合作，引进新一代智能体驱动的AI药物发现平台TandemViz™ 动脉网",
+   "score": 28.5,
+   "attention": {
+    "score": 25,
+    "threshold": 50,
+    "selected": false,
+    "itype": "platform_release",
+    "axes": {
+     "sig": 3.0,
+     "nov": 2.0,
+     "cred": 2.5,
+     "reson": 4.0,
+     "act": 1.0
+    },
+    "reason": "标题称ASKA引进腾迈医药的AI药物发现平台，但摘要仅重复标题，未披露合作金额、技术细节或实测效果，难以判断其研发价值。"
+   },
+   "structure": null,
+   "event": {
+    "id": null,
+    "size": 1,
+    "sources": 1,
+    "heat": 0.0,
+    "representative": true
+   }
+  },
+  {
+   "title": "多模态元流图引导生物设计推理",
+   "url": "https://arxiv.org/abs/2612.00791",
+   "source": "arxiv_qbio",
+   "layer": "primary",
+   "region": "overseas",
+   "published": "2026-12-02T05:00:00+00:00",
+   "summary": "研究在推理阶段引导生物设计，处理分子结构、DNA残基等连续与离散变量。",
+   "score": 33.1,
+   "attention": {
+    "score": 24,
+    "threshold": 36,
+    "selected": false,
+    "itype": "research_paper",
+    "axes": {
+     "sig": 2.0,
+     "nov": 3.0,
+     "cred": 2.5,
+     "reson": 3.5,
+     "act": 1.5
+    },
+    "reason": "仅有论文标题和截断摘要，虽提出生物设计中的推理时引导与多模态流映射方法，但缺乏方法细节、基准结果和湿实验验证，暂不足以证"
+   },
+   "structure": {
+    "category": "research_paper",
+    "tags": [
+     "多模态",
+     "推理"
+    ],
+    "subjects": [],
+    "scope": "single"
+   },
+   "event": {
+    "id": null,
+    "size": 1,
+    "sources": 1,
+    "heat": 0.0,
+    "representative": true
+   }
+  },
+  {
+   "title": "德国扩大 Pepaxti 适用范围，让更多患者获得治疗",
+   "url": "https://pharmatimes.com/news/germany-opens-pepaxti-access-for-more-patients",
+   "source": "pharmatimes",
+   "layer": "broad",
+   "region": "overseas",
+   "published": "2026-12-02T10:41:00+00:00",
+   "summary": "第三线适用范围扩大，提高了骨髓瘤治疗的可及性。",
+   "score": 31.6,
+   "attention": {
+    "score": 24,
+    "threshold": 46,
+    "selected": false,
+    "itype": "platform_release",
+    "axes": {
+     "sig": 3.0,
+     "nov": 2.0,
+     "cred": 3.0,
+     "reson": 3.0,
+     "act": 1.0
+    },
+    "reason": "德国扩大 Pepaxti 的三线治疗可及性可能影响患者用药与市场覆盖，但摘要没有具体政策、患者范围或数据，且与 AIDD"
+   },
+   "structure": null,
+   "event": {
+    "id": null,
+    "size": 1,
+    "sources": 1,
+    "heat": 0.0,
+    "representative": true
+   }
+  },
+  {
+   "title": "比利时六家生物技术公司在临床研发中取得进展",
+   "url": "https://www.labiotech.eu/best-biotech/biotech-companies-belgium",
+   "source": "labiotech",
+   "layer": "broad",
+   "region": "overseas",
+   "published": "2026-12-02T09:00:00+00:00",
+   "summary": "文章介绍了比利时六家处于临床研发阶段的生物技术公司。比利时对生物技术产业作出了重要贡献。",
+   "score": 31.4,
+   "attention": {
+    "score": 24,
+    "threshold": 46,
+    "selected": false,
+    "itype": "industry_event",
+    "axes": {
+     "sig": 2.0,
+     "nov": 1.0,
+     "cred": 2.5,
+     "reson": 3.0,
+     "act": 1.0
+    },
+    "reason": "这是一篇盘点比利时六家临床阶段生物科技公司的推广性合集，未提供具体临床数据、终点或可复用信息，对AIDD研发决策的直接影"
+   },
+   "structure": null,
    "event": {
     "id": null,
     "size": 1,
@@ -3021,29 +4234,61 @@
    "source": "pubmed_aidd_dl",
    "layer": "primary",
    "region": "overseas",
-   "published": "2026-11-24",
+   "published": "2026-12-03",
    "summary": "《分子生物学方法》刊载。准确发现并表征蛋白质-配体结合位点，是基于结构的药物设计、蛋白质功能分析及分子识别研究的基础。本文综述机器学习相关方法与进展。",
-   "score": 27.3,
+   "score": 31.3,
    "attention": {
-    "score": 18,
+    "score": 23,
     "threshold": 36,
     "selected": false,
-    "itype": "research_paper",
+    "itype": "platform_release",
     "axes": {
      "sig": 2.0,
      "nov": 1.0,
-     "cred": 2.0,
+     "cred": 3.5,
      "reson": 4.0,
-     "act": 1.5
+     "act": 1.0
     },
-    "reason": "这是对蛋白质-化合物结合位点预测方法的综述，摘要未提供新方法、数据或实验验证，对领域有背景参考价值但不构成新的技术进展。"
+    "reason": "这是关于蛋白质-化合物结合位点预测方法的综述，主题与结构药物设计相关，但摘要未提供具体新方法、数据或实验结果，难以带来可"
+   },
+   "structure": null,
+   "event": {
+    "id": null,
+    "size": 1,
+    "sources": 1,
+    "heat": 0.0,
+    "representative": true
+   }
+  },
+  {
+   "title": "Luke Miels如何推动GSK交易",
+   "url": "https://endpoints.news/how-luke-miels-is-driving-dealmaking-at-gsk",
+   "source": "endpoints",
+   "layer": "primary",
+   "region": "overseas",
+   "published": "2026-12-02T17:01:21+00:00",
+   "summary": "GSK业务开发负责人表示，公司明年的交易活动至少将与2026年持平，这在很大程度上由CEO Luke Miels推动。",
+   "score": 32.9,
+   "attention": {
+    "score": 23,
+    "threshold": 36,
+    "selected": false,
+    "itype": "industry_event",
+    "axes": {
+     "sig": 2.0,
+     "nov": 1.5,
+     "cred": 3.0,
+     "reson": 2.5,
+     "act": 0.5
+    },
+    "reason": "仅称 GSK 预计明年维持当前交易活跃度且由 CEO 推动，未披露具体交易、金额或技术路线，对 AIDD 研发决策没有可"
    },
    "structure": {
-    "category": "research_paper",
-    "tags": [
-     "医疗"
+    "category": "opinion_analysis",
+    "tags": [],
+    "subjects": [
+     "GSK"
     ],
-    "subjects": [],
     "scope": "single"
    },
    "event": {
@@ -3055,33 +4300,71 @@
    }
   },
   {
-   "title": "更丰富的数据可提升对 T 细胞受体与特定抗原结合的预测",
-   "url": "https://www.nature.com/articles/s43588-026-01109-3",
-   "source": "nature_ml",
+   "title": "从“试错研发”到“数据预判”，看AI如何重构台州医药研发 - 台州新闻",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0wYmNXMnNKRXJpRUIzbEY1NE04aEdKMjVSOE1kcmFoWGFpQWUtNVBOX2FvbUsydFZscklScDhIQVdwZndrbnRET1VNTlFEeXFrR2xBc24xczBseTRKUWJyTkdodmtMajQwMTNZ?oc=5",
+   "source": "gn_aidd_rd",
+   "layer": "search",
+   "region": "domestic",
+   "published": "2026-12-01T06:55:22+00:00",
+   "summary": "从“试错研发”到“数据预判”，看AI如何重构台州医药研发 台州新闻",
+   "score": 26.2,
+   "attention": {
+    "score": 23,
+    "threshold": 50,
+    "selected": false,
+    "itype": "industry_event",
+    "axes": {
+     "sig": 2.0,
+     "nov": 1.0,
+     "cred": 2.0,
+     "reson": 3.0,
+     "act": 1.0
+    },
+    "reason": "仅有标题和摘要，属于地方媒体对AI赋能医药研发的概括性报道，缺乏具体技术、数据、案例或可复现内容，信息增量和可用性有限。"
+   },
+   "structure": null,
+   "event": {
+    "id": null,
+    "size": 1,
+    "sources": 1,
+    "heat": 0.0,
+    "representative": true
+   }
+  },
+  {
+   "title": "Pharmalittle：AbbVie药物结果不一，Capricor挑战FDA等",
+   "url": "https://www.statnews.com/pharmalot/2026/12/02/abbvie-psychedelic-mixed-results-capricor-challenges-fda",
+   "source": "stat",
    "layer": "primary",
    "region": "overseas",
-   "published": "2026-11-23T00:00:00+00:00",
-   "summary": null,
-   "score": 27.4,
+   "published": "2026-12-02T14:14:49+00:00",
+   "summary": "AbbVie公布其中期试验结果，实验性迷幻药物布雷替西洛辛治疗抑郁症的疗效信号不一。",
+   "score": 33.7,
    "attention": {
-    "score": 17,
+    "score": 22,
     "threshold": 36,
     "selected": false,
-    "itype": "pipeline_progress",
+    "itype": "platform_release",
     "axes": {
      "sig": 2.0,
      "nov": 2.0,
-     "cred": 1.0,
-     "reson": 3.5,
-     "act": 1.0
+     "cred": 4.0,
+     "reson": 3.0,
+     "act": 0.0
     },
-    "reason": "标题称更丰富的数据可改善 T 细胞受体与特定抗原结合的预测，但没有摘要、方法或结果数据，无法判断增益大小与可复用性。"
+    "reason": "这是一篇多条制药新闻合集，AbbVie 的中期临床结果仅称疗效信号不一致，未提供样本量、终点或数据，也没有明确的 AID"
    },
    "structure": {
-    "category": "research_paper",
-    "tags": [],
-    "subjects": [],
-    "scope": "unknown"
+    "category": "industry_event",
+    "tags": [
+     "医疗"
+    ],
+    "subjects": [
+     "AbbVie",
+     "Capricor Therapeutics",
+     "Novo Nordisk"
+    ],
+    "scope": "composite"
    },
    "event": {
     "id": null,
@@ -3092,14 +4375,449 @@
    }
   },
   {
-   "title": "胡椒碱诱导活性氧相关的线粒体功能障碍，对口腔癌细胞与非恶性细胞产生不同细胞毒性",
-   "url": "https://www.nature.com/articles/s41598-026-72741-2",
+   "title": "蛋白质组“无线电波”能调控基因表达吗？",
+   "url": "https://www.biotechniques.com/biochemistry/could-proteomic-radio-waves-tune-gene-expression",
+   "source": "biotechniques",
+   "layer": "broad",
+   "region": "overseas",
+   "published": "2026-12-02T11:27:33+00:00",
+   "summary": "研究人员发现了基因表达调控的新层面，该机制依赖“生物共振”，利用p38激活的不同谐波频率，调节至sel的共振频率",
+   "score": 30.0,
+   "attention": {
+    "score": 22,
+    "threshold": 46,
+    "selected": false,
+    "itype": "research_paper",
+    "axes": {
+     "sig": 2.0,
+     "nov": 3.0,
+     "cred": 2.0,
+     "reson": 3.0,
+     "act": 1.0
+    },
+    "reason": "摘要提出一种可能的基因表达调控机制，但缺少实验细节和量化证据，也未说明对药物发现的直接用途。"
+   },
+   "structure": null,
+   "event": {
+    "id": null,
+    "size": 1,
+    "sources": 1,
+    "heat": 0.0,
+    "representative": true
+   }
+  },
+  {
+   "title": "MRes-PIFM：多分辨率分子回映射的物理信息流匹配",
+   "url": "https://arxiv.org/abs/2612.00998",
+   "source": "arxiv_qbio",
+   "layer": "primary",
+   "region": "overseas",
+   "published": "2026-12-02T05:00:00+00:00",
+   "summary": "研究利用物理信息流匹配，将粗粒化分子动力学模型映射回更高分辨率。",
+   "score": 30.7,
+   "attention": {
+    "score": 21,
+    "threshold": 36,
+    "selected": false,
+    "itype": "research_paper",
+    "axes": {
+     "sig": 2.0,
+     "nov": 2.5,
+     "cred": 2.0,
+     "reson": 4.0,
+     "act": 1.5
+    },
+    "reason": "这是一个面向分子动力学多分辨率回映射的方法论文预告，但仅有标题和截断摘要，缺乏模型细节、基准或湿实验验证，暂不足以证明实"
+   },
+   "structure": null,
+   "event": {
+    "id": null,
+    "size": 1,
+    "sources": 1,
+    "heat": 0.0,
+    "representative": true
+   }
+  },
+  {
+   "title": "交互式交叉注意力融合图与理化表征预测血脑屏障通透性",
+   "url": "https://www.nature.com/articles/s41598-026-82144-y",
+   "source": "nature_compbio",
+   "layer": "primary",
+   "region": "overseas",
+   "published": "2026-12-02T00:00:00+00:00",
+   "summary": null,
+   "score": 30.5,
+   "attention": {
+    "score": 21,
+    "threshold": 36,
+    "selected": false,
+    "itype": "research_paper",
+    "axes": {
+     "sig": 2.0,
+     "nov": 2.5,
+     "cred": 2.0,
+     "reson": 4.5,
+     "act": 2.0
+    },
+    "reason": "标题显示这是将图表示与理化性质表示进行交叉注意力融合并做受控评估的方法研究，但缺少摘要、数据和实验结果，无法判断其性能增"
+   },
+   "structure": null,
+   "event": {
+    "id": null,
+    "size": 1,
+    "sources": 1,
+    "heat": 0.0,
+    "representative": true
+   }
+  },
+  {
+   "title": "OpenRouter 新免费模型：ScaleDown: Toolcall (free)",
+   "url": "https://openrouter.ai/scaledown/toolcall:free",
+   "source": "openrouter_free",
+   "layer": "rank",
+   "region": "overseas",
+   "published": "2026-12-01T14:04:25+00:00",
+   "summary": "977K 上下文 · Toolcall is a Constrained Decoding Model (CDM) from ScaleDown. ScaleDown Toolcall is constrained to the tools you supply, so it never generates text or content: it only returns the tool...",
+   "score": 21.5,
+   "attention": null,
+   "structure": null,
+   "event": {
+    "id": null,
+    "size": 1,
+    "sources": 1,
+    "heat": 0.0,
+    "representative": true
+   }
+  },
+  {
+   "title": "Boehringer Ingelheim延续去年的研发管线策略",
+   "url": "https://www.labiotech.eu/top-pharma-strategy/boehringer-ingelheim-pipeline-2026",
+   "source": "labiotech",
+   "layer": "broad",
+   "region": "overseas",
+   "published": "2026-12-01T14:00:00+00:00",
+   "summary": "Boehringer Ingelheim在2026年延续上一年的研发管线布局。文章介绍了其不断扩展的管线及当前研发重点。",
+   "score": 27.6,
+   "attention": {
+    "score": 21,
+    "threshold": 46,
+    "selected": false,
+    "itype": "industry_event",
+    "axes": {
+     "sig": 2.0,
+     "nov": 1.0,
+     "cred": 2.0,
+     "reson": 2.5,
+     "act": 0.5
+    },
+    "reason": "摘要仅概述勃林格殷格翰的管线战略，缺少具体项目、数据及与 AIDD 的明确关联，难以验证或直接使用。"
+   },
+   "structure": null,
+   "event": {
+    "id": null,
+    "size": 1,
+    "sources": 1,
+    "heat": 0.0,
+    "representative": true
+   }
+  },
+  {
+   "title": "深度学习结合空间单细胞组学解析遗传性肺癌风险并锁定RACGAP1",
+   "url": "https://www.nature.com/articles/s41598-026-82130-4",
+   "source": "nature_compbio",
+   "layer": "primary",
+   "region": "overseas",
+   "published": "2026-12-02T00:00:00+00:00",
+   "summary": null,
+   "score": 29.7,
+   "attention": {
+    "score": 20,
+    "threshold": 36,
+    "selected": false,
+    "itype": "research_paper",
+    "axes": {
+     "sig": 2.5,
+     "nov": 2.5,
+     "cred": 1.5,
+     "reson": 4.0,
+     "act": 1.0
+    },
+    "reason": "仅凭标题无法验证深度学习、空间单细胞组学及RACGAP1优先级结论，缺少数据、方法和实验支持，当前只能视为待核实的研究线"
+   },
+   "structure": null,
+   "event": {
+    "id": null,
+    "size": 1,
+    "sources": 1,
+    "heat": 0.0,
+    "representative": true
+   }
+  },
+  {
+   "title": "轴突翻译减少或揭示对抗小鼠衰老影响的方法",
+   "url": "https://www.genengnews.com/topics/translational-medicine/reduced-axonal-translation-may-reveal-ways-to-counter-aging-effects-in-mice",
+   "source": "gen",
+   "layer": "primary",
+   "region": "overseas",
+   "published": "2026-12-01T20:42:33+00:00",
+   "summary": "研究人员分析了青春期和老年小鼠的神经元培养物，发现轴突翻译随年龄增长而减少，为了解其与线粒体的关系提供了线索。",
+   "score": 29.5,
+   "attention": {
+    "score": 20,
+    "threshold": 36,
+    "selected": false,
+    "itype": "research_paper",
+    "axes": {
+     "sig": 1.5,
+     "nov": 2.5,
+     "cred": 2.5,
+     "reson": 2.5,
+     "act": 1.0
+    },
+    "reason": "该研究提示小鼠衰老伴随轴突翻译下降，但摘要缺少具体数据、机制和干预验证，尚未形成可直接用于药物发现的新靶点或方法。"
+   },
+   "structure": null,
+   "event": {
+    "id": null,
+    "size": 1,
+    "sources": 1,
+    "heat": 0.0,
+    "representative": true
+   }
+  },
+  {
+   "title": "CellGemma：预测细胞反应以加速癌症研究",
+   "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research",
+   "source": "deepmind",
+   "layer": "primary",
+   "region": "overseas",
+   "published": "2026-12-01T17:01:46+00:00",
+   "summary": null,
+   "score": 29.4,
+   "attention": {
+    "score": 20,
+    "threshold": 36,
+    "selected": false,
+    "itype": "tool_or_method",
+    "axes": {
+     "sig": 2.0,
+     "nov": 2.0,
+     "cred": 1.0,
+     "reson": 4.5,
+     "act": 1.0
+    },
+    "reason": "标题暗示一种预测细胞响应的工具，但没有正文或数据支撑其能力、验证和可用性，现阶段只能视为信息有限的线索。"
+   },
+   "structure": null,
+   "event": {
+    "id": null,
+    "size": 1,
+    "sources": 1,
+    "heat": 0.0,
+    "representative": true
+   }
+  },
+  {
+   "title": "解析肺癌免疫原性细胞死亡的表观遗传失调",
+   "url": "https://www.nature.com/articles/s41419-026-09449-8",
    "source": "nature_drugdisc_aidd",
    "layer": "primary",
    "region": "overseas",
-   "published": "2026-11-23T00:00:00+00:00",
-   "summary": null,
+   "published": "2026-12-02T00:00:00+00:00",
+   "summary": "研究肺癌免疫原性细胞死亡的表观遗传失调、肿瘤微环境、免疫互作及潜在治疗策略。",
+   "score": 28.9,
+   "attention": {
+    "score": 19,
+    "threshold": 36,
+    "selected": false,
+    "itype": "platform_release",
+    "axes": {
+     "sig": 2.0,
+     "nov": 2.0,
+     "cred": 1.5,
+     "reson": 4.5,
+     "act": 1.0
+    },
+    "reason": "仅凭标题无法确认具体数据或方法，且内容看似综述性总结，不能证明新的机制发现、疗效或可复现的治疗策略。"
+   },
+   "structure": null,
+   "event": {
+    "id": null,
+    "size": 1,
+    "sources": 1,
+    "heat": 0.0,
+    "representative": true
+   }
+  },
+  {
+   "title": "四价HPV E1/E2的结构设计与抗体识别",
+   "url": "https://www.nature.com/articles/s41598-026-83304-w",
+   "source": "nature_drugdisc_aidd",
+   "layer": "primary",
+   "region": "overseas",
+   "published": "2026-12-02T00:00:00+00:00",
+   "summary": "开展四价HPV E1/E2的结构导向设计、Escherichia coli可溶性表达及抗体识别研究。",
+   "score": 28.9,
+   "attention": {
+    "score": 19,
+    "threshold": 36,
+    "selected": false,
+    "itype": "research_paper",
+    "axes": {
+     "sig": 2.0,
+     "nov": 2.0,
+     "cred": 2.0,
+     "reson": 3.0,
+     "act": 1.0
+    },
+    "reason": "标题显示这是围绕 HPV E1/E2 抗原结构设计、可溶表达和抗体识别的研究，但仅凭标题无法判断实验结果、方法创新或实际"
+   },
+   "structure": null,
+   "event": {
+    "id": null,
+    "size": 1,
+    "sources": 1,
+    "heat": 0.0,
+    "representative": true
+   }
+  },
+  {
+   "title": "利用 AI 模型探索骨关节炎中的泛素化修饰调控网络",
+   "url": "https://journals.plos.org/ploscompbiol/article/asset?id=10.1371%2Fjournal.pcbi.1014967.XML",
+   "source": "plos_compbiol",
+   "layer": "primary",
+   "region": "overseas",
+   "published": "2026-12-01T14:00:00+00:00",
+   "summary": "作者：Aixian Tian、Baoxin Zhang、Zhiwei Pei、Leipeng Wang、Xinlong Ma。本研究旨在表征骨关节炎（OA）中与泛素化相关的转录组模式，并确定优先研究对象。",
+   "score": 28.4,
+   "attention": {
+    "score": 19,
+    "threshold": 36,
+    "selected": false,
+    "itype": "research_paper",
+    "axes": {
+     "sig": 2.0,
+     "nov": 2.0,
+     "cred": 2.0,
+     "reson": 3.0,
+     "act": 1.0
+    },
+    "reason": "摘要仅显示其用 AI 分析骨关节炎相关泛素化转录组，未提供具体结果、验证或可复用工具，尚不足以体现对药物发现流程的实质影"
+   },
+   "structure": null,
+   "event": {
+    "id": null,
+    "size": 1,
+    "sources": 1,
+    "heat": 0.0,
+    "representative": true
+   }
+  },
+  {
+   "title": "NVIDIA 与医疗领袖加速研究，推动患者获得更好治疗",
+   "url": "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research",
+   "source": "nvidia_genai",
+   "layer": "primary",
+   "region": "overseas",
+   "published": "2026-12-01T10:00:26+00:00",
+   "summary": "NVIDIA 与美国生命科学领域领袖正利用 AI 推进生物医学研究、开发潜在疗法，并让患者更接近专业医疗服务。",
+   "score": 28.3,
+   "attention": {
+    "score": 19,
+    "threshold": 36,
+    "selected": false,
+    "itype": "platform_release",
+    "axes": {
+     "sig": 2.0,
+     "nov": 1.0,
+     "cred": 2.0,
+     "reson": 3.5,
+     "act": 1.0
+    },
+    "reason": "摘要仅笼统称 NVIDIA 与生命科学领域机构借助 AI 推进研究并展示相关工作，未给出合作细节、具体成果或数据，属于影"
+   },
+   "structure": null,
+   "event": {
+    "id": null,
+    "size": 1,
+    "sources": 1,
+    "heat": 0.0,
+    "representative": true
+   }
+  },
+  {
+   "title": "Rosemont Pharmaceuticals 同意收购美国中枢神经系统药企 Aytu BioPharma",
+   "url": "https://pharmafile.com/news/rosemont-pharmaceuticals-agrees-to-acquire-us-cns-specialist-aytu-biopharma",
+   "source": "pharmafile",
+   "layer": "broad",
+   "region": "overseas",
+   "published": "2026-12-02T08:55:00+00:00",
+   "summary": "英国 Rosemont Pharmaceuticals 同意收购美国专科制药公司 Aytu BioPharma，以扩大其针对中枢神经系统疾病的药物组合。",
    "score": 27.4,
+   "attention": {
+    "score": 19,
+    "threshold": 46,
+    "selected": false,
+    "itype": "industry_event",
+    "axes": {
+     "sig": 1.5,
+     "nov": 1.0,
+     "cred": 3.0,
+     "reson": 2.0,
+     "act": 0.0
+    },
+    "reason": "这是 CNS 专科药企的并购消息，但未提供交易金额或技术细节，且与 AIDD 的直接关联不明，对药物发现方式没有可见影响"
+   },
+   "structure": null,
+   "event": {
+    "id": null,
+    "size": 1,
+    "sources": 1,
+    "heat": 0.0,
+    "representative": true
+   }
+  },
+  {
+   "title": "含二甲双胍碲纳米颗粒抗三阴性乳腺癌研究",
+   "url": "https://www.nature.com/articles/s41598-026-80822-5",
+   "source": "nature_drugdisc_aidd",
+   "layer": "primary",
+   "region": "overseas",
+   "published": "2026-12-02T00:00:00+00:00",
+   "summary": "合成并表征含二甲双胍的碲纳米颗粒，评估其抗三阴性乳腺癌细胞毒性及作用网络。",
+   "score": 28.1,
+   "attention": {
+    "score": 18,
+    "threshold": 36,
+    "selected": false,
+    "itype": "research_paper",
+    "axes": {
+     "sig": 1.5,
+     "nov": 2.0,
+     "cred": 2.0,
+     "reson": 2.5,
+     "act": 0.5
+    },
+    "reason": "标题仅显示二甲双胍碲纳米颗粒用于三阴性乳腺癌的研究方向，缺少摘要、数据和实验细节，且未体现明确的 AIDD 方法或可复用"
+   },
+   "structure": null,
+   "event": {
+    "id": null,
+    "size": 1,
+    "sources": 1,
+    "heat": 0.0,
+    "representative": true
+   }
+  },
+  {
+   "title": "双循环主动学习的低数据从头分子生成",
+   "url": "https://arxiv.org/abs/2612.01907",
+   "source": "arxiv_qbio",
+   "layer": "primary",
+   "region": "overseas",
+   "published": "2026-12-02T05:00:00+00:00",
+   "summary": "arXiv:2612.01907v1 新提交 摘要：在药物发现中，当靶点特异性数据稀缺且理想性质难以兼顾时，为中枢神经系统靶点设计新分子具有挑战性",
+   "score": 27.5,
    "attention": {
     "score": 17,
     "threshold": 36,
@@ -3109,19 +4827,12 @@
      "sig": 2.0,
      "nov": 2.0,
      "cred": 1.5,
-     "reson": 2.5,
+     "reson": 3.5,
      "act": 1.0
     },
-    "reason": "标题仅提示胡椒碱对口腔癌与非恶性细胞的差异性细胞毒作用，缺少实验数据与正文支撑，且与 AIDD 工作流的直接关联有限。"
+    "reason": "主题是低数据 CNS 分子生成方法，但摘要内容不完整且未提供具体结果或实验验证，暂不足以证明新增能力或可复用性。"
    },
-   "structure": {
-    "category": "research_paper",
-    "tags": [
-     "医疗"
-    ],
-    "subjects": [],
-    "scope": "unknown"
-   },
+   "structure": null,
    "event": {
     "id": null,
     "size": 1,
@@ -3131,39 +4842,29 @@
    }
   },
   {
-   "title": "报道称赛诺菲有意收购，Insmed股价大涨",
-   "url": "https://www.genengnews.com/topics/translational-medicine/stockwatch-insmed-jumps-on-report-of-takeover-interest-by-sanofi-as-analysts-conclude-a-deal-would-make-sense",
-   "source": "gen",
+   "title": "Psilocybin的临床前药理学研究综述",
+   "url": "https://www.nature.com/articles/s41398-026-04563-9",
+   "source": "nature_drugdisc_aidd",
    "layer": "primary",
    "region": "overseas",
-   "published": "2026-11-22T18:52:58+00:00",
-   "summary": "彭博新闻援引匿名消息人士称，赛诺菲（巴黎泛欧交易所代码：SAN，纳斯达克代码：SNY）正评估是否收购Insmed。",
-   "score": 27.2,
+   "published": "2026-12-02T00:00:00+00:00",
+   "summary": "综述健康啮齿动物中Psilocybin的药代动力学、行为效应及转录组学研究结果。",
+   "score": 27.3,
    "attention": {
     "score": 17,
     "threshold": 36,
     "selected": false,
-    "itype": "industry_event",
+    "itype": "platform_release",
     "axes": {
      "sig": 2.0,
-     "nov": 1.5,
+     "nov": 1.0,
      "cred": 2.0,
-     "reson": 2.0,
-     "act": 0.0
+     "reson": 3.0,
+     "act": 0.5
     },
-    "reason": "这是一则援引匿名消息源的潜在收购传闻，未获确认且与 AIDD 的具体技术或研发进展无关。"
+    "reason": "标题显示这是一篇关于裸盖菇素在健康啮齿动物中的药代动力学、行为效应与转录组研究的综述，对相关临床前研发有参考价值，但仅凭"
    },
-   "structure": {
-    "category": "industry_event",
-    "tags": [
-     "医疗"
-    ],
-    "subjects": [
-     "Sanofi",
-     "Insmed"
-    ],
-    "scope": "single"
-   },
+   "structure": null,
    "event": {
     "id": null,
     "size": 1,
@@ -3173,14 +4874,14 @@
    }
   },
   {
-   "title": "在位点留出评估下，局部序列上下文对 TP53 突变亚型预测的局限",
-   "url": "https://www.nature.com/articles/s41598-026-78765-y",
-   "source": "nature_compbio",
+   "title": "现实蛋白质随时间演化的通用建模框架",
+   "url": "https://www.nature.com/articles/s41586-026-11370-1",
+   "source": "nature_ml",
    "layer": "primary",
    "region": "overseas",
-   "published": "2026-11-23T00:00:00+00:00",
+   "published": "2026-12-02T00:00:00+00:00",
    "summary": null,
-   "score": 26.6,
+   "score": 26.5,
    "attention": {
     "score": 16,
     "threshold": 36,
@@ -3193,16 +4894,9 @@
      "reson": 3.0,
      "act": 1.0
     },
-    "reason": "标题显示研究考察 TP53 突变亚型预测在位点留出评估下的局限，但没有摘要、数据或正文，无法判断结果的新颖性与证据强度。"
+    "reason": "标题显示其可能涉及蛋白质进化建模，但没有摘要、方法或结果，无法判断实际创新与对药物发现的影响。"
    },
-   "structure": {
-    "category": "research_paper",
-    "tags": [
-     "医疗"
-    ],
-    "subjects": [],
-    "scope": "single"
-   },
+   "structure": null,
    "event": {
     "id": null,
     "size": 1,
@@ -3212,34 +4906,29 @@
    }
   },
   {
-   "title": "昆虫病原真菌 Akanthomyces pseudonoctuidarum BCC 69011 的代谢物分析与生物活性：体内外联合研究",
-   "url": "https://www.nature.com/articles/s41598-026-80190-0",
+   "title": "发现可抑制铜绿假单胞菌NADH:泛醌氧化还原酶并阻碍毒力因子的抑制剂",
+   "url": "https://www.nature.com/articles/s41467-026-79820-y",
    "source": "nature_drugdisc_aidd",
    "layer": "primary",
    "region": "overseas",
-   "published": "2026-11-23T00:00:00+00:00",
+   "published": "2026-12-02T00:00:00+00:00",
    "summary": null,
-   "score": 26.6,
+   "score": 26.5,
    "attention": {
     "score": 16,
     "threshold": 36,
     "selected": false,
     "itype": "research_paper",
     "axes": {
-     "sig": 1.0,
+     "sig": 2.0,
      "nov": 2.0,
-     "cred": 2.0,
-     "reson": 1.5,
+     "cred": 1.0,
+     "reson": 3.5,
      "act": 1.0
     },
-    "reason": "仅凭标题可知这是针对昆虫病原真菌的代谢物谱与体内外活性研究，可能提供天然产物线索，但缺少摘要、数据和实验细节，无法判断其"
+    "reason": "标题显示研究可能涉及铜绿假单胞菌毒力相关抑制剂，但没有摘要、实验数据或正文，无法判断结果的新颖性、证据强度或可复用性。"
    },
-   "structure": {
-    "category": "research_paper",
-    "tags": [],
-    "subjects": [],
-    "scope": "single"
-   },
+   "structure": null,
    "event": {
     "id": null,
     "size": 1,
@@ -3249,36 +4938,29 @@
    }
   },
   {
-   "title": "运用网络药理学、分子对接和体外实验解析当归与香附的抗炎活性",
-   "url": "https://www.nature.com/articles/s41598-026-58960-7",
+   "title": "通过多环境遗传筛选识别抗生素增效代谢调节剂",
+   "url": "https://www.nature.com/articles/s44259-026-00304-6",
    "source": "nature_drugdisc_aidd",
    "layer": "primary",
    "region": "overseas",
-   "published": "2026-11-23T00:00:00+00:00",
+   "published": "2026-12-01T00:00:00+00:00",
    "summary": null,
-   "score": 26.6,
+   "score": 25.5,
    "attention": {
     "score": 16,
     "threshold": 36,
     "selected": false,
     "itype": "research_paper",
     "axes": {
-     "sig": 1.5,
+     "sig": 2.0,
      "nov": 2.0,
-     "cred": 1.5,
-     "reson": 2.5,
+     "cred": 1.0,
+     "reson": 3.5,
      "act": 1.0
     },
-    "reason": "标题显示这是中药抗炎机制研究，涉及网络药理学、分子对接和体外实验，但缺少摘要与正文，无法判断数据或方法是否对 AIDD "
+    "reason": "标题提示一项可能与抗生素疗效相关的遗传筛选研究，但缺少摘要、数据与正文，无法判断其方法或结果对 AIDD 的实际影响。"
    },
-   "structure": {
-    "category": "research_paper",
-    "tags": [
-     "医疗"
-    ],
-    "subjects": [],
-    "scope": "single"
-   },
+   "structure": null,
    "event": {
     "id": null,
     "size": 1,
@@ -3288,36 +4970,157 @@
    }
   },
   {
-   "title": "牙龈疾病新疗法杀灭有害细菌并保护有益菌",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261123005356.htm",
-   "source": "sciencedaily_pharm",
+   "title": "Shilpa借助顾问委员会拓展跨大西洋业务",
+   "url": "https://pharmatimes.com/news/shilpa-eyes-transatlantic-growth-with-advisory-board",
+   "source": "pharmatimes",
    "layer": "broad",
    "region": "overseas",
-   "published": "2026-11-23T11:55:17+00:00",
-   "summary": "日本研究人员开发出一种创新疗法，利用蛋黄抗体和近红外光消灭有害细菌，同时不伤害有益细菌。",
-   "score": 24.7,
+   "published": "2026-12-01T10:07:00+00:00",
+   "summary": "新任命旨在推动Shilpa建立生物技术合作伙伴关系。",
+   "score": 23.3,
    "attention": {
-    "score": 15,
+    "score": 16,
     "threshold": 46,
     "selected": false,
     "itype": "platform_release",
     "axes": {
-     "sig": 1.0,
-     "nov": 2.0,
-     "cred": 2.0,
+     "sig": 2.0,
+     "nov": 1.0,
+     "cred": 2.5,
      "reson": 2.0,
      "act": 0.5
     },
-    "reason": "这是与 AIDD 关联不明的牙周病治疗研究摘要，虽提出蛋黄抗体结合近红外光的方案，但没有实验数据或临床证据支撑其效果。"
+    "reason": "新增顾问任命仅支持其跨大西洋合作意向，未披露具体合作、技术或研发结果，实际影响有限。"
    },
-   "structure": {
-    "category": "research_paper",
-    "tags": [
-     "医疗"
-    ],
-    "subjects": [],
-    "scope": "single"
+   "structure": null,
+   "event": {
+    "id": null,
+    "size": 1,
+    "sources": 1,
+    "heat": 0.0,
+    "representative": true
+   }
+  },
+  {
+   "title": "问答：Chronicle Bio首席执行官Fidji Simo谈应对POTS、ME/CFS和长期新冠",
+   "url": "https://endpoints.news/qa-chronicle-bio-ceo-fidji-simo-on-tackling-pots-me-cfs-long-covid",
+   "source": "endpoints",
+   "layer": "primary",
+   "region": "overseas",
+   "published": "2026-12-02T14:00:31+00:00",
+   "summary": "今年夏天，Fidji Simo因病暂缓科技事业。她于2019年确诊体位性心动过速综合征（POTS），并设法兼顾病情与工作。",
+   "score": 26.4,
+   "attention": {
+    "score": 15,
+    "threshold": 36,
+    "selected": false,
+    "itype": "platform_release",
+    "axes": {
+     "sig": 1.5,
+     "nov": 1.0,
+     "cred": 2.0,
+     "reson": 3.0,
+     "act": 0.0
+    },
+    "reason": "目前可见内容仅说明 Chronicle Bio CEO 因自身患病而关注 POTS、ME/CFS 和 long Covi"
    },
+   "structure": null,
+   "event": {
+    "id": null,
+    "size": 1,
+    "sources": 1,
+    "heat": 0.0,
+    "representative": true
+   }
+  },
+  {
+   "title": "探讨AI4S生命科学：从科学发现到药物研发！技术创新/产业应用/未来趋势｜嘉程创业流水席第322期 - 摩熵医药",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBPZ28yZUhUR05wVmZsZGdOMEhxUnpxNFR1WWlXMmUtUmFEenZCZHBQTzFGQU9HWk5MX25Edl9kV1Fxa21TaV9oZHVPREdiWjgtaTJLdkJkbw?oc=5",
+   "source": "gn_aidd_rd",
+   "layer": "search",
+   "region": "domestic",
+   "published": "2026-12-02T06:55:53+00:00",
+   "summary": "探讨AI4S生命科学：从科学发现到药物研发！技术创新/产业应用/未来趋势｜嘉程创业流水席第322期 摩熵医药",
+   "score": 21.8,
+   "attention": {
+    "score": 15,
+    "threshold": 50,
+    "selected": false,
+    "itype": "platform_release",
+    "axes": {
+     "sig": 1.0,
+     "nov": 1.0,
+     "cred": 1.5,
+     "reson": 3.0,
+     "act": 1.0
+    },
+    "reason": "这是围绕AI4S生命科学的活动主题介绍，未提供具体研究结果、数据或可复用方法，属于会议预告类信息。"
+   },
+   "structure": null,
+   "event": {
+    "id": null,
+    "size": 1,
+    "sources": 1,
+    "heat": 0.0,
+    "representative": true
+   }
+  },
+  {
+   "title": "跟腱疼痛的常用注射疗法未优于安慰剂",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261128193131.htm",
+   "source": "sciencedaily_pharm",
+   "layer": "broad",
+   "region": "overseas",
+   "published": "2026-12-02T03:55:12+00:00",
+   "summary": "一项新临床试验发现，常用注射疗法对持续性跟腱疼痛未带来有实际意义的改善。",
+   "score": 23.8,
+   "attention": {
+    "score": 15,
+    "threshold": 46,
+    "selected": false,
+    "itype": "clinical_data",
+    "axes": {
+     "sig": 1.0,
+     "nov": 1.5,
+     "cred": 2.5,
+     "reson": 1.5,
+     "act": 0.5
+    },
+    "reason": "这是跟腱疼痛治疗的临床试验摘要，未提供样本量、终点或具体数据，且与 AIDD 研发流程关联极弱。"
+   },
+   "structure": null,
+   "event": {
+    "id": null,
+    "size": 1,
+    "sources": 1,
+    "heat": 0.0,
+    "representative": true
+   }
+  },
+  {
+   "title": "左乙拉西坦暴露期间维生素B6与胞磷胆碱对雌性大鼠行为的影响",
+   "url": "https://www.nature.com/articles/s41598-026-82327-7",
+   "source": "nature_drugdisc_aidd",
+   "layer": "primary",
+   "region": "overseas",
+   "published": "2026-12-02T00:00:00+00:00",
+   "summary": null,
+   "score": 24.1,
+   "attention": {
+    "score": 13,
+    "threshold": 36,
+    "selected": false,
+    "itype": "clinical_data",
+    "axes": {
+     "sig": 1.0,
+     "nov": 1.0,
+     "cred": 2.0,
+     "reson": 2.0,
+     "act": 0.0
+    },
+    "reason": "标题仅表明这是一项比较维生素B6与胞磷胆碱在左乙拉西坦暴露期间对雌性大鼠行为影响的探索性研究，未提供样本量、行为终点或结"
+   },
+   "structure": null,
    "event": {
     "id": null,
     "size": 1,

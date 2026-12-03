@@ -5,25 +5,43 @@
 <link>http://10.4.2.231:8124/</link>
 <description>按结构化分类过滤：product_launch</description>
 <language>zh-CN</language>
-<lastBuildDate>Mon, 23 Nov 2026 07:16:37 +0000</lastBuildDate>
+<lastBuildDate>Thu, 03 Dec 2026 04:52:46 +0000</lastBuildDate>
 <atom:link href="http://10.4.2.231:8124/feed/category/product_launch.xml" rel="self" type="application/rss+xml"/>
 <item>
-<title>Google 为 Gemini 任务模式升级模型并新增电商功能</title>
-<link>https://siliconangle.com/2026/11/18/google-upgrades-geminis-agentic-task-mode-with-new-model-e-commerce-features</link>
-<guid isPermaLink="true">https://siliconangle.com/2026/11/18/google-upgrades-geminis-agentic-task-mode-with-new-model-e-commerce-features</guid>
-<pubDate>Wed, 18 Nov 2026 23:56:55 +0000</pubDate>
-<description>Google LLC 发布新版 Gemini 人工智能助手，提升其执行多步骤任务的能力。负责该项目的副总裁 Josh Woodward 表示，</description>
-<category>product_launch</category>
-<source>siliconangle</source>
-</item>
-<item>
-<title>美国最大的一些学区考虑弃用 Google 搜索</title>
-<link>https://www.theverge.com/ai-artificial-intelligence/1037151/school-districts-ditching-google</link>
-<guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1037151/school-districts-ditching-google</guid>
-<pubDate>Wed, 18 Nov 2026 23:18:35 +0000</pubDate>
-<description>据报道，纽约、洛杉矶和芝加哥的学校正在考虑改用 Google 的替代服务。此前 Google 表示，将为选择停用 AI 功能的学校关闭搜索服务。</description>
+<title>Instagram禁止未标注的逼真AI内容进入推荐（3 篇报道）</title>
+<link>https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked</link>
+<guid isPermaLink="true">https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked</guid>
+<pubDate>Wed, 02 Dec 2026 16:00:00 +0000</pubDate>
+<description>Meta宣布新规，帮助Instagram和Facebook用户避免在动态中看到未明确标注的AI伪造内容。Meta表示，</description>
 <category>product_launch</category>
 <source>verge_ai</source>
+</item>
+<item>
+<title>豆包工作向企业开放“AI 同事”，支持团队共用智能体、协同开展工作</title>
+<link>https://www.ithome.com/1/036/224.htm</link>
+<guid isPermaLink="true">https://www.ithome.com/1/036/224.htm</guid>
+<pubDate>Thu, 03 Dec 2026 04:06:27 +0000</pubDate>
+<description>IT之家 12 月 3 日消息，今天（3 日）上午，豆包工作宣布向企业客户正式开放“AI 同事”功能。企业可在飞书中创建团队共用的 AI 智能体，让它以 独立身份参与协作、执行任务 。企业客户开通后，可获赠 14 天免费试用额度。 根据介绍，豆包工作 AI 同事由今年 9 月发布的“豆包工作伙伴”升级更名而来，是国内首个拥有独立身份和权限的团队智能体。它在飞</description>
+<category>product_launch</category>
+<source>ithome</source>
+</item>
+<item>
+<title>wrong-nebula/forma 用 Rust 重写无界面版 Blender</title>
+<link>https://github.com/wrong-nebula/forma</link>
+<guid isPermaLink="true">https://github.com/wrong-nebula/forma</guid>
+<pubDate>Wed, 02 Dec 2026 18:09:07 +0000</pubDate>
+<description>面向 AI 智能体的 1.2 MB 纯 Rust 项目，提供三维 B-rep 建模引擎、CLI 和 MCP 服务器，获 1,466 颗星。</description>
+<category>product_launch</category>
+<source>github</source>
+</item>
+<item>
+<title>OpenAI向ChatGPT Plus推出Dots智能体（3 篇报道）</title>
+<link>https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus</link>
+<guid isPermaLink="true">https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus</guid>
+<pubDate>Wed, 02 Dec 2026 14:35:00 +0000</pubDate>
+<description>OpenAI还将更新ChatGPT移动应用的设计，新增一个Dots标签页。</description>
+<category>product_launch</category>
+<source>techcrunch_ai</source>
 </item>
 </channel>
 </rss>
