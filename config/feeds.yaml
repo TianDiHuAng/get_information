@@ -58,3 +58,10 @@ feeds:
   - {id: leiphone, name: "雷锋网 · AI 与科技", url: "https://www.leiphone.com/feed", region: domestic, layer: broad, limit: 10, proxy: false}
   - {id: appinn, name: "小众软件", url: "https://www.appinn.com/feed/", region: domestic, layer: broad, limit: 10, proxy: false}
   - {id: gnews_tech, name: "Google 新闻 · 科技头条", url: "https://news.google.com/rss/headlines/section/topic/TECHNOLOGY?hl=zh-CN&gl=CN&ceid=CN:zh-Hans", region: overseas, layer: search, limit: 12, proxy: true}
+
+  # —— 社区 / 羊毛源（2026-12-06 逐个探针测通；只写实测有 <item> 的） ——
+  - {id: v2ex, name: "V2EX", url: "https://www.v2ex.com/index.xml", region: domestic, layer: rank, limit: 20, proxy: false}
+  - {id: nodeseek, name: "NodeSeek · 主机与网络", url: "https://rss.nodeseek.com/", region: domestic, layer: rank, limit: 20, proxy: false}
+  - {id: saibodan, name: "赛博鸡蛋 · AI 福利榜", url: "https://saibodan.com/feed.xml", region: domestic, layer: primary, limit: 5, proxy: false}
+  - {id: zichuanlan, name: "资源雷达 · 福利聚合", url: "https://radar.zichuanlan.top/rss.xml", region: domestic, layer: broad, limit: 15, proxy: false}
+  - {id: lowendtalk, name: "LowEndTalk · VPS 优惠", url: "https://lowendtalk.com/categories/offers/feed.rss", region: overseas, layer: broad, limit: 15, proxy: true}

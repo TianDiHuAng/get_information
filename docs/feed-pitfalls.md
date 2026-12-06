@@ -193,3 +193,35 @@ python run.py --no-mail --dry-push
 
 **探针的判据**：`OK` 且条数 ≥3 才算可用；`×` 的直接放弃，不要试图「换个 UA 再试」——
 403/404 大多是结构性问题，不是 UA 问题。
+
+---
+
+## 五、2026-12-06 社区 / 羊毛源探测结果
+
+需求：把一批技术社区、主机/VPS、羊毛福利站点接入。逐个探针后分三类。
+
+### 已接入（实测 ≥3 条，项目 fetcher 通过）
+
+| id | 名称 | URL | 条数 |
+|---|---|---|---|
+| `v2ex` | V2EX | `https://www.v2ex.com/index.xml` | 20 |
+| `nodeseek` | NodeSeek | `https://rss.nodeseek.com/` | 20 |
+| `lowendtalk` | LowEndTalk | `https://lowendtalk.com/categories/offers/feed.rss` | 15 |
+| `saibodan` | 赛博鸡蛋 · AI 福利 | `https://saibodan.com/feed.xml` | 1（每日摘要，正文含多条） |
+| `zichuanlan` | 资源雷达 · 福利聚合 | `https://radar.zichuanlan.top/rss.xml` | 15 |
+
+`saibodan` 的 `/rss/` 是订阅说明页（HTML），真 feed 是 `/feed.xml`，只有 1 条/天，
+但那条摘要里含当日多条福利，够用。
+
+### 探测后放弃（不要重试，结构性问题）
+
+| 目标 | 现象 | 结论 |
+|---|---|---|
+| 一亩三分地 `1point3acres.com/bbs/forum.php?mod=rss` | 403（直连+代理都 403） | 需登录态，放弃 |
+| HostLoc `hostloc.com/forum.php?mod=rss` | 200 但返回 Discuz「提示信息」HTML 页 | 无有效 RSS，放弃 |
+| LinuxDo `linux.do/latest.rss`、`c/36/l/latest.rss` | 403 Cloudflare（直连+代理都 403） | 需 FlareSolverr（Docker 常驻），暂不接 |
+| 恩山无线 `right.com.cn/forum/forum.php?mod=rss` | 超时 / 返回 HTML | 放弃 |
+| 美卡论坛 `uscardforum.com/latest.rss` | **urllib 200 有 30 条；项目 requests 一律 403** | Cloudflare TLS 指纹拦截；除非引入 curl_cffi/FlareSolverr，放弃 |
+| Reddit `r/churning/.rss`（及 /new /top、r/freebies） | 404（直连超时、代理 404） | 端点已不可用，放弃 |
+
+**结论**：Hacker News 项目里已有（`hackernews` 直连 API），无需重复接入。
