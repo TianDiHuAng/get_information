@@ -237,11 +237,14 @@ def run() -> dict:
         it.region = it.extra.get("region") or region_of(it.source)
     if DOMESTIC_PATTERNS:
         before = len(items)
+        # 豁免：羊毛/福利源的标题往往不含 AI 关键词，但仍属目标内容，
+        # 不能被 AI 词表误杀（deals 是老的羊毛源，saibodan 是 AI 福利榜）。
+        EXEMPT = {"deals", "saibodan"}
         items = [
             it
             for it in items
             if it.region != "domestic"
-            or it.source == "deals"
+            or it.source in EXEMPT
             or any(p.search(f"{it.title} {it.summary}") for p in DOMESTIC_PATTERNS)
         ]
         print(f"      国内源按科技/AI 词表过滤: {before} → {len(items)} 条")
