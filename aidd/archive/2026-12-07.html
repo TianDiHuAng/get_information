@@ -1,0 +1,734 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Z-Bit · 2026-12-07T09:27</title>
+<meta property="og:type" content="website">
+<meta property="og:title" content="Z-Bit · 2026-12-07">
+<meta property="og:description" content="通过独特数学分析混合动力学与机器学习模型，预测聚合物体系中的药物释放速率">
+<meta property="og:image" content="http://10.4.2.231:8124/og.png">
+<meta property="og:url" content="http://10.4.2.231:8124/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Z-Bit · 2026-12-07">
+<meta name="twitter:image" content="http://10.4.2.231:8124/og.png">
+<link rel="alternate" type="application/rss+xml" title="Z-Bit · 今日要闻" href="/get_information/aidd/feed.xml">
+<link rel="alternate" type="application/rss+xml" title="Z-Bit · 全部动态" href="/get_information/aidd/feed-all.xml">
+<link rel="alternate" type="application/json" title="结构化数据" href="/get_information/aidd/api/v1/latest.json">
+<style>
+  :root { color-scheme: dark; }
+  /* 全站导航条：与 collector/site.py 生成的页面保持一致 */
+  .nav { display:flex; flex-wrap:wrap; gap:14px; align-items:center;
+          padding:11px 20px; border-bottom:1px solid #1f2a37;
+          background:#0d131bf2; position:sticky; top:0; z-index:10; }
+  .nav .brand { font-weight:700; color:#e6edf3; margin-right:8px; }
+  .nav a { font-size:13px; color:#9fb0c0; text-decoration:none; }
+  .nav a:hover { color:#7dd3fc; }
+  .nav a.on { color:#7dd3fc; font-weight:600; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:#0b0f14; color:#e6edf3;
+         font:15px/1.6 -apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif; }
+  .wrap { max-width:1180px; margin:0 auto; padding:40px 20px 80px; }
+  header h1 { font-size:30px; margin:0 0 6px; letter-spacing:-.5px; }
+  header .sub { color:#8b98a5; font-size:13px; }
+  .stats { display:flex; gap:26px; margin:24px 0 8px; flex-wrap:wrap; }
+  .stat b { display:block; font-size:24px; font-weight:650; }
+  .stat span { color:#8b98a5; font-size:12px; }
+  .coverage { display:flex; gap:8px; flex-wrap:wrap; margin:18px 0 26px; }
+  .charts { display:grid; grid-template-columns:repeat(auto-fit,minmax(255px,1fr)); gap:14px;
+             margin:26px 0 22px; }
+  .panel { background:#0f151d; border:1px solid #1a2331; border-radius:12px; padding:14px 16px 10px; }
+  .panel h2 { font-size:13px; color:#7d8b99; font-weight:600; letter-spacing:.08em; margin:0 0 6px; }
+  .panel svg { display:block; width:100%; height:auto; }
+  .panel svg text { font-family:inherit; }
+  .lmx { margin:0 0 22px; }
+  .lmx table { width:100%; border-collapse:collapse; font-size:13px; }
+  .lmx th { text-align:left; color:#5f6b78; font-weight:500; font-size:11px;
+             padding:4px 10px; border-bottom:1px solid #1a2331; }
+  .lmx th.s { text-align:right; }
+  .lmx td { padding:7px 10px; border-bottom:1px solid #141d29; }
+  .lmx td.r { color:#8b98a5; width:60px; font-variant-numeric:tabular-nums; }
+  .lmx td.c { width:70px; font-variant-numeric:tabular-nums; }
+  .lmx td.m { font-weight:600; }
+  .lmx td.o { color:#8b98a5; }
+  .lmx td.s { color:#e6edf3; font-variant-numeric:tabular-nums; text-align:right; width:90px; }
+  .chip { font-size:12px; padding:5px 10px; border-radius:999px; border:1px solid #1f2937;
+           background:#111823; color:#9aa7b4; display:inline-flex; gap:6px; align-items:center; }
+  .chip b { font-weight:500; color:#5f6b78; font-size:11px; }
+  .chip.on { border-color:#1d4d3a; background:#0d1f19; color:#a7f3d0; }
+  .chip.on b { color:#34d399; }
+  .chip.off { opacity:.55; }
+  .filters { display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px; }
+  .f { cursor:pointer; border:1px solid #1f2937; background:#0f151d; color:#9aa7b4;
+        padding:6px 14px; border-radius:8px; font-size:13px; }
+  .f:hover { border-color:#374151; color:#e6edf3; }
+  .f.active { background:#e6edf3; color:#0b0f14; border-color:#e6edf3; font-weight:600; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(340px,1fr)); gap:14px; }
+  .zone { margin-bottom:8px; }
+  .zone h2 { font-size:17px; margin:30px 0 2px; display:flex; align-items:baseline; gap:10px; }
+  .zone h2 span { font-size:12px; color:#6b7785; font-weight:400; }
+  .zone-sub { margin:0 0 14px; color:#5f6b78; font-size:12px; }
+  .card { position:relative; display:flex; background:#0f151d; border:1px solid #1a2331;
+           border-radius:12px; overflow:hidden; text-decoration:none; color:inherit;
+           transition:border-color .15s, transform .15s; }
+  .card:hover { border-color:#2f3d50; transform:translateY(-2px); }
+  .bar { width:3px; flex:0 0 3px; }
+  .body { padding:14px 16px; display:flex; flex-direction:column; gap:8px; min-width:0; }
+  .meta { display:flex; gap:8px; align-items:center; flex-wrap:wrap; font-size:11px; }
+  .badge { border:1px solid; padding:1px 7px; border-radius:6px; }  .tag { color:#6b7785; }
+  .time { margin-left:auto; color:#6b7785; }
+  h3 { margin:0; font-size:15px; line-height:1.45; font-weight:600; }
+  p { margin:0; color:#8b98a5; font-size:12.5px; display:-webkit-box; -webkit-line-clamp:2;
+       -webkit-box-orient:vertical; overflow:hidden; }
+  .foot { display:flex; gap:12px; align-items:center; font-size:11px; color:#6b7785; margin-top:auto; }
+  .score { margin-left:auto; }
+  /* 反馈按钮：点一下就记，不用登录也不用刷新 */
+  .fb { cursor:pointer; opacity:.35; font-size:13px; line-height:1; padding:2px 4px; border-radius:5px;
+         user-select:none; transition:opacity .15s, background .15s; }
+  .fb:hover { opacity:.9; background:#ffffff14; }
+  .fb.on { opacity:1; background:#22c55e26; }
+  .hero { background:linear-gradient(135deg,#101a26,#0d141d); border:1px solid #1d2a3a;
+           border-radius:14px; padding:6px 18px; margin-bottom:22px; }
+  .hero h2 { font-size:13px; color:#7d8b99; font-weight:600; letter-spacing:.08em; margin:14px 0 6px; }
+  .hero-item { display:flex; gap:12px; align-items:baseline; padding:9px 0; text-decoration:none;
+                color:inherit; border-bottom:1px solid #16202c; }
+  .hero-item:last-child { border-bottom:0; }
+  .hero-item:hover .ht { color:#7dd3fc; }
+  .num { color:#3b4b5e; font-variant-numeric:tabular-nums; font-size:12px; }
+  .ht { font-size:14.5px; font-weight:600; flex:1; }
+  .hs { color:#5f6b78; font-size:11px; white-space:nowrap; }
+  .chip.bad { border-color:#5c1f1f; background:#1d0f0f; color:#fca5a5; }
+  .chip.bad b { color:#ef4444; }
+  .chip.warn { border-color:#5c441f; background:#1d160f; color:#fcd34d; }
+  .chip.warn b { color:#f59e0b; }
+  footer { margin-top:40px; color:#4b5563; font-size:12px; }
+  @media (max-width:520px) { .grid { grid-template-columns:1fr; } }
+</style>
+<style>
+:root{color-scheme:light;
+ --bg:#faf9f6;--bg-sunk:#f3f3ef;--bg-muted:#e9ede9;--well:#f3f3ef;
+ --surface:#fff;--surface-2:#fdfdfb;--raised:#fff;--sidebar:#fdfdfb;--daybar:#f0f2ee;
+ --ink:#202a30;--ink-2:#303c42;--ink-3:#59656b;--ink-4:#657176;
+ --line:#dfe4e1;--line-strong:#d1d9d5;--line-soft:#e9ede9;
+ --accent:#176b75;--accent-ink:#145f68;--accent-soft:rgba(23,107,117,.08);
+ --accent-softer:rgba(23,107,117,.05);--note:#526f72;--hot:#b3402a;--hot-soft:rgba(179,64,42,.08);
+ --ok:#2f7d5c;--rank-1:#b3402a;--rank-2:#a3642f;--rank-3:#96702e;--rank-rest:#6b7684;
+ --r-mark:5px;--r-control:8px;--r-tile:10px;--r-card:12px;--r-panel:14px;
+ --font-sans:system-ui,-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+ --font-mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+[data-theme="dark"]{color-scheme:dark;
+ --bg:#13191c;--bg-sunk:#182024;--bg-muted:#202a2f;--well:rgba(32,42,47,.6);
+ --surface:#1a2226;--surface-2:#1d272b;--raised:#202a2f;--sidebar:#161e21;--daybar:#182024;
+ --ink:#e7eceb;--ink-2:#d2dada;--ink-3:#a5b0b3;--ink-4:#89979d;
+ --line:rgba(255,255,255,.08);--line-strong:rgba(255,255,255,.12);--line-soft:rgba(255,255,255,.06);
+ --accent:#12ccd8;--accent-ink:#2ce2e8;--accent-soft:rgba(18,204,216,.12);
+ --accent-softer:rgba(18,204,216,.06);--note:#8fb8a8;--hot:#d86a52;--hot-soft:rgba(216,106,82,.12);
+ --ok:#5fc79a;--rank-1:#d86a52;--rank-2:#d18a5e;--rank-3:#d3b26a;--rank-rest:#7b869a}
+body{background:var(--bg) !important;color:var(--ink) !important;
+     font-family:var(--font-sans) !important;
+     /* 老页面没有 .shell 外壳：让 body 自己充当 flex 容器，侧栏和内容并排 */
+     display:flex !important;min-height:100dvh}
+.wrap{flex:1;min-width:0;max-width:max(1200px,calc(270dvh - 236px)) !important;
+      margin:0 auto !important;padding:0 0 72px !important}
+@media(min-width:700px){.wrap{padding:24px 20px 72px !important}}
+@media(min-width:941px){.wrap{padding:24px 28px 72px !important}}
+h1,h2,h3{color:var(--ink) !important;font-family:var(--font-sans) !important}
+a{color:var(--accent) !important}
+.card,.tile{background:var(--surface) !important;border-color:var(--line) !important;
+            color:var(--ink) !important}
+.muted,.sub,.k,.h,.bn,.bl{color:var(--ink-3) !important}
+footer{color:var(--ink-4) !important}
+table th{color:var(--ink-4) !important;border-color:var(--line) !important}
+table td{border-color:var(--line-soft) !important}
+</style>
+</head>
+<body>
+<aside class="side"><a class="brand" href="@@ROOT@@/" aria-label="Z-Bit AIDD 首页"><img class="brand-mark" src="@@ROOT@@/get_information/aidd/logo-mark.png" alt="Z-Bit AIDD"><img class="brand-full brand-light" src="@@ROOT@@/get_information/aidd/logo-text-aidd.png" alt="Z-Bit AIDD"><img class="brand-full brand-dark" src="@@ROOT@@/get_information/aidd/logo-text-aidd-dark.png" alt="Z-Bit AIDD"></a><div class="grp"><div class="sec-title">内容</div><a class="item on" href="/get_information/aidd/"><span class="ico"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4.5 13.5H11l-1 8.5 8.5-11.5H12l1-8.5Z"/></svg></span><span class="lbl">精选</span></a><a class="item" href="/get_information/aidd/all.html"><span class="ico"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></svg></span><span class="lbl">全部动态</span></a><a class="item" href="/get_information/aidd/hot.html"><span class="ico"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2c1 4-2 5-2 8a2 2 0 0 0 4 0c0-1-.5-2-.5-2S17 11 17 15a5 5 0 0 1-10 0c0-5 5-6 5-13Z"/></svg></span><span class="lbl">热点榜</span></a><a class="item" href="/get_information/aidd/daily.html"><span class="ico"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6M9 13h6M9 17h4"/></svg></span><span class="lbl">日报</span></a><a class="item" href="/get_information/aidd/topics.html"><span class="ico"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg></span><span class="lbl">主题</span></a><a class="item" href="/get_information/aidd/starred.html"><span class="ico"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21 12 16 5 21V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2Z"/></svg></span><span class="lbl">收藏</span></a></div><div class="grp"><div class="sec-title">模型</div><a class="item" href="/get_information/aidd/monthly.html"><span class="ico"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6M9 13h6M9 17h4"/></svg></span><span class="lbl">月报</span></a><a class="item" href="/get_information/aidd/timeline.html"><span class="ico"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><span class="lbl">时间线</span></a><a class="item" href="/get_information/aidd/leaderboard.html"><span class="ico"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="M7 15l4-5 3 3 5-7"/></svg></span><span class="lbl">模型榜</span></a></div><div class="grp"><div class="sec-title">更多</div><a class="item" href="/get_information/aidd/agent.html"><span class="ico"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22v-5"/><path d="M9 8V2M15 8V2"/><path d="M6 8h12v3a6 6 0 0 1-12 0Z"/></svg></span><span class="lbl">Agent 接入</span></a><a class="item" href="/get_information/aidd/about.html"><span class="ico"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 5.6a5 5 0 0 0-7.1 0L12 7.3l-1.7-1.7a5 5 0 1 0-7.1 7.1L12 21.5l8.8-8.8a5 5 0 0 0 0-7.1Z"/></svg></span><span class="lbl">关于</span></a><a class="item" href="/get_information/aidd/changelog.html"><span class="ico"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/><path d="M12 8v5l4 2"/></svg></span><span class="lbl">更新日志</span></a><a class="item" href="/get_information/aidd/feedback.html"><span class="ico"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H8l-5 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2Z"/></svg></span><span class="lbl">反馈</span></a><a class="item" href="/get_information/aidd/board.html"><span class="ico"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg></span><span class="lbl">运行看板</span></a><a class="item" href="/get_information/aidd/about.html"><span class="ico"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg></span><span class="lbl">说明</span></a></div><div class="foot"><a class="gh" href="https://github.com/TianDiHuAng/get_information" target="_blank" rel="noopener"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg> GitHub 开源</a><button class="themebtn" type="button" id="themebtn">◐ 跟随系统</button></div></aside><div class="bnav"><a href="/get_information/aidd/" class="on"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4.5 13.5H11l-1 8.5 8.5-11.5H12l1-8.5Z"/></svg>精选</a><a href="/get_information/aidd/hot.html"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2c1 4-2 5-2 8a2 2 0 0 0 4 0c0-1-.5-2-.5-2S17 11 17 15a5 5 0 0 1-10 0c0-5 5-6 5-13Z"/></svg>热点</a><a href="/get_information/aidd/daily.html"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6M9 13h6M9 17h4"/></svg>日报</a><a href="/get_information/aidd/more.html"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21v-1a7 7 0 0 1 14 0v1"/></svg>我的</a></div>
+<div class="wrap">
+  <header>
+    <h1>Z-Bit</h1>
+    <div class="sub">生成于 2026-12-07 09:27:55 · 每 78 个源中已启用 55 个 · 代理 可用</div>
+    <div class="stats">
+      <div class="stat"><b>27</b><span>去重后条目</span></div>
+      <div class="stat"><b>27</b><span>国外</span></div>
+      <div class="stat"><b>0</b><span>国内</span></div>
+      <div class="stat"><b>8</b><span>本次可用源</span></div>
+      <div class="stat"><b>5</b><span>失败源</span></div>
+    </div>
+    <div class="coverage"><span class="chip off" title="直连 · ok">smol.ai AINews<b>ok</b></span><span class="chip off" title="直连 · ok">The Batch<b>ok</b></span><span class="chip off" title="代理 · ok">HF Daily Papers<b>ok</b></span><span class="chip on" title="代理 · ok">OpenRouter 免费模型<b>ok</b></span><span class="chip bad" title="直连 · 连续失败 20 次">XFeed AI 创作者<b>连续失败 20 次</b></span><span class="chip off" title="直连 · ok">Hacker News<b>ok</b></span><span class="chip off" title="直连 · ok">GitHub 新项目<b>ok</b></span><span class="chip off" title="直连 · ok">B站科技区<b>ok</b></span><span class="chip off" title="直连 · ok">头条热榜<b>ok</b></span><span class="chip off" title="直连 · ok">arXiv cs.AI/CL<b>ok</b></span><span class="chip off" title="直连 · ok">36氪<b>ok</b></span><span class="chip off" title="直连 · ok">少数派<b>ok</b></span><span class="chip off" title="代理 · ok">Google News 搜索<b>ok</b></span><span class="chip off" title="代理 · ok">羊毛情报<b>ok</b></span><span class="chip off" title="代理 · ok">AI Agent 用例<b>ok</b></span><span class="chip off" title="参考页 · 无公开 API">alphaXiv<b>无公开 API</b></span><span class="chip off" title="参考页 · 403 受限">LMArena<b>403 受限</b></span><span class="chip off" title="参考页 · 无公开 API">Artificial Analysis<b>无公开 API</b></span><span class="chip off" title="Cookie · 需 Cookie">微博热搜<b>需 Cookie</b></span><span class="chip off" title="Cookie · 需 Cookie">知乎热榜<b>需 Cookie</b></span><span class="chip off" title="fxtwitter · ok">X / Twitter<b>ok</b></span><span class="chip off" title="代理 · ok">Telegram 频道<b>ok</b></span><span class="chip off" title="代理 · 403 受限">Reddit<b>403 受限</b></span><span class="chip off" title="代理 · 429 限流">GDELT 全球新闻<b>429 限流</b></span><span class="chip off" title="直连 · 不可达">V2EX<b>不可达</b></span><span class="chip on" title="代理 · ok">Endpoints News<b>ok</b></span><span class="chip on" title="代理 · ok">STAT<b>ok</b></span><span class="chip warn" title="代理 · 失败 1 次">GEN<b>失败 1 次</b></span><span class="chip on" title="代理 · ok">BioPharma Dive<b>ok</b></span><span class="chip on" title="代理 · ok">Labiotech<b>ok</b></span><span class="chip on" title="代理 · ok">Nature Biotechnology<b>ok</b></span><span class="chip on" title="代理 · ok">Nature Reviews Drug Discovery<b>ok</b></span><span class="chip on" title="代理 · ok">arXiv q-bio<b>ok</b></span><span class="chip on" title="代理 · ok">bioRxiv<b>ok</b></span><span class="chip on" title="代理 · ok">ScienceDaily 药学<b>ok</b></span><span class="chip on" title="代理 · ok">腾讯 智慧医疗（Google 新闻）<b>ok</b></span><span class="chip on" title="代理 · ok">AI 制药（Google 新闻）<b>ok</b></span><span class="chip on" title="代理 · ok">AI 药物发现（Google 新闻）<b>ok</b></span><span class="chip on" title="代理 · ok">医疗 AI 大模型（Google 新闻）<b>ok</b></span><span class="chip on" title="直连 · ok">AI 药物发现（PubMed）<b>ok</b></span><span class="chip on" title="直连 · ok">LLM × 生物医药（PubMed）<b>ok</b></span><span class="chip on" title="直连 · ok">生成式分子/蛋白设计（PubMed）<b>ok</b></span><span class="chip on" title="代理 · ok">medRxiv 预印本<b>ok</b></span><span class="chip on" title="代理 · ok">Nature Machine Intelligence<b>ok</b></span><span class="chip on" title="代理 · ok">Nature Chemical Biology<b>ok</b></span><span class="chip on" title="代理 · ok">Nature Communications<b>ok</b></span><span class="chip bad" title="代理 · 连续失败 10 次">Reddit r/drugdiscovery<b>连续失败 10 次</b></span><span class="chip bad" title="代理 · 连续失败 10 次">Reddit r/bioinformatics<b>连续失败 10 次</b></span><span class="chip on" title="代理 · ok">BioTechniques<b>ok</b></span><span class="chip on" title="直连 · ok">药渡头条<b>ok</b></span><span class="chip on" title="代理 · ok">JCIM 计算药物化学（PubMed）<b>ok</b></span><span class="chip on" title="代理 · ok">J. Med. Chem.（PubMed）<b>ok</b></span><span class="chip on" title="代理 · ok">Nature Methods<b>ok</b></span><span class="chip on" title="代理 · ok">npj Drug Discovery<b>ok</b></span><span class="chip on" title="代理 · ok">Nature<b>ok</b></span><span class="chip on" title="代理 · ok">Science News<b>ok</b></span><span class="chip on" title="代理 · ok">Chan Zuckerberg Biohub<b>ok</b></span><span class="chip on" title="代理 · ok">Google DeepMind<b>ok</b></span><span class="chip on" title="代理 · ok">NVIDIA 生成式 AI 博客<b>ok</b></span><span class="chip on" title="代理 · ok">PharmaVoice<b>ok</b></span><span class="chip on" title="代理 · ok">MIT News · AI<b>ok</b></span><span class="chip on" title="代理 · ok">npj Digital Medicine<b>ok</b></span><span class="chip on" title="代理 · ok">Microsoft Research 博客<b>ok</b></span><span class="chip on" title="代理 · ok">Owl Posting<b>ok</b></span><span class="chip on" title="直连 · ok">晶泰科技<b>ok</b></span><span class="chip warn" title="代理 · 失败 1 次">GEN<b>失败 1 次</b></span><span class="chip on" title="代理 · ok">PharmaTimes<b>ok</b></span><span class="chip on" title="代理 · ok">Nature · 计算生物学<b>ok</b></span><span class="chip on" title="代理 · ok">Nature · 机器学习<b>ok</b></span><span class="chip on" title="代理 · ok">Nature · 药物发现<b>ok</b></span><span class="chip on" title="代理 · ok">Cradle 博客<b>ok</b></span><span class="chip on" title="代理 · ok">bioRxiv 药理与毒理<b>ok</b></span><span class="chip on" title="代理 · ok">Nature Computational Science<b>ok</b></span><span class="chip on" title="代理 · ok">Google Research 博客<b>ok</b></span><span class="chip on" title="代理 · ok">PharmaFile<b>ok</b></span><span class="chip on" title="代理 · ok">Manufacturing Chemist<b>ok</b></span><span class="chip on" title="代理 · ok">PLOS Computational Biology<b>ok</b></span><span class="chip on" title="代理 · ok">PLOS Digital Health<b>ok</b></span></div>
+  </header>
+  <section class="charts"><div class="panel"><h2>条目层级分布</h2><svg viewBox="0 0 320 220" xmlns="http://www.w3.org/2000/svg" role="img" preserveAspectRatio="xMidYMid meet"><circle cx="82" cy="110.0" r="68" fill="none" stroke="#f472b6" stroke-width="16" stroke-dasharray="348.14 79.12" stroke-dashoffset="-0.00" transform="rotate(-90 82 110.0)" /><circle cx="82" cy="110.0" r="68" fill="none" stroke="#38bdf8" stroke-width="16" stroke-dasharray="79.12 348.14" stroke-dashoffset="-348.14" transform="rotate(-90 82 110.0)" /><text x="82" y="111.0" text-anchor="middle" fill="#e6edf3" font-size="24" font-weight="650">27</text><text x="82" y="131.0" text-anchor="middle" fill="#f472b6" font-size="10">AI 相关 1</text><rect x="172" y="89.0" width="10" height="10" rx="3" fill="#f472b6" /><text x="188" y="97.0" fill="#8b98a5" font-size="11">一手 22</text><rect x="172" y="115.0" width="10" height="10" rx="3" fill="#38bdf8" /><text x="188" y="123.0" fill="#8b98a5" font-size="11">广谱 5</text></svg></div><div class="panel"><h2>各源条目数</h2><svg viewBox="0 0 320 220" xmlns="http://www.w3.org/2000/svg" role="img" preserveAspectRatio="xMidYMid meet"><text x="82" y="21" text-anchor="end" fill="#8b98a5" font-size="11">endpoints</text><rect x="92" y="12" width="192" height="11" rx="3" fill="#131c27" /><rect x="92" y="12" width="192.0" height="11" rx="3" fill="#f472b6" /><text x="316" y="21" text-anchor="end" fill="#6b7785" font-size="10">12</text><text x="82" y="40" text-anchor="end" fill="#8b98a5" font-size="11">pubmed_aidd_dl</text><rect x="92" y="31" width="192" height="11" rx="3" fill="#131c27" /><rect x="92" y="31" width="192.0" height="11" rx="3" fill="#f472b6" /><text x="316" y="40" text-anchor="end" fill="#6b7785" font-size="10">12</text><text x="82" y="59" text-anchor="end" fill="#8b98a5" font-size="11">pubmed_jcim</text><rect x="92" y="50" width="192" height="11" rx="3" fill="#131c27" /><rect x="92" y="50" width="192.0" height="11" rx="3" fill="#f472b6" /><text x="316" y="59" text-anchor="end" fill="#6b7785" font-size="10">12</text><text x="82" y="78" text-anchor="end" fill="#8b98a5" font-size="11">stat</text><rect x="92" y="69" width="192" height="11" rx="3" fill="#131c27" /><rect x="92" y="69" width="192.0" height="11" rx="3" fill="#f472b6" /><text x="316" y="78" text-anchor="end" fill="#6b7785" font-size="10">12</text><text x="82" y="97" text-anchor="end" fill="#8b98a5" font-size="11">pubmed_jmedchem</text><rect x="92" y="88" width="192" height="11" rx="3" fill="#131c27" /><rect x="92" y="88" width="192.0" height="11" rx="3" fill="#f472b6" /><text x="316" y="97" text-anchor="end" fill="#6b7785" font-size="10">12</text><text x="82" y="116" text-anchor="end" fill="#8b98a5" font-size="11">pubmed_aidd_llm</text><rect x="92" y="107" width="192" height="11" rx="3" fill="#131c27" /><rect x="92" y="107" width="192.0" height="11" rx="3" fill="#f472b6" /><text x="316" y="116" text-anchor="end" fill="#6b7785" font-size="10">12</text><text x="82" y="135" text-anchor="end" fill="#8b98a5" font-size="11">pubmed_aidd_design</text><rect x="92" y="126" width="192" height="11" rx="3" fill="#131c27" /><rect x="92" y="126" width="192.0" height="11" rx="3" fill="#f472b6" /><text x="316" y="135" text-anchor="end" fill="#6b7785" font-size="10">12</text><text x="82" y="154" text-anchor="end" fill="#8b98a5" font-size="11">gn_aidd_rd</text><rect x="92" y="145" width="192" height="11" rx="3" fill="#131c27" /><rect x="92" y="145" width="192.0" height="11" rx="3" fill="#a78bfa" /><text x="316" y="154" text-anchor="end" fill="#6b7785" font-size="10">12</text><text x="82" y="173" text-anchor="end" fill="#8b98a5" font-size="11">gn_tencent_med2</text><rect x="92" y="164" width="192" height="11" rx="3" fill="#131c27" /><rect x="92" y="164" width="192.0" height="11" rx="3" fill="#a78bfa" /><text x="316" y="173" text-anchor="end" fill="#6b7785" font-size="10">12</text><text x="82" y="192" text-anchor="end" fill="#8b98a5" font-size="11">gn_med_llm</text><rect x="92" y="183" width="192" height="11" rx="3" fill="#131c27" /><rect x="92" y="183" width="192.0" height="11" rx="3" fill="#a78bfa" /><text x="316" y="192" text-anchor="end" fill="#6b7785" font-size="10">12</text><text x="82" y="211" text-anchor="end" fill="#8b98a5" font-size="11">gn_aidd_discover</text><rect x="92" y="202" width="192" height="11" rx="3" fill="#131c27" /><rect x="92" y="202" width="192.0" height="11" rx="3" fill="#a78bfa" /><text x="316" y="211" text-anchor="end" fill="#6b7785" font-size="10">12</text></svg></div><div class="panel"><h2>近 72h 发布节奏</h2><svg viewBox="0 0 320 220" xmlns="http://www.w3.org/2000/svg" role="img" preserveAspectRatio="xMidYMid meet"><line x1="8" y1="200" x2="312" y2="200" stroke="#1a2331" /><rect x="84.0" y="170.0" width="19.3" height="30.0" rx="3" fill="#38bdf8" opacity="0.85" /><text x="93.7" y="166.0" text-anchor="middle" fill="#8b98a5" font-size="9">3</text><rect x="134.7" y="160.0" width="19.3" height="40.0" rx="3" fill="#38bdf8" opacity="0.85" /><text x="144.3" y="156.0" text-anchor="middle" fill="#8b98a5" font-size="9">4</text><rect x="160.0" y="190.0" width="19.3" height="10.0" rx="3" fill="#38bdf8" opacity="0.85" /><text x="169.7" y="186.0" text-anchor="middle" fill="#8b98a5" font-size="9">1</text><rect x="185.3" y="30.0" width="19.3" height="170.0" rx="3" fill="#38bdf8" opacity="0.85" /><text x="195.0" y="26.0" text-anchor="middle" fill="#8b98a5" font-size="9">17</text><rect x="261.3" y="180.0" width="19.3" height="20.0" rx="3" fill="#38bdf8" opacity="0.85" /><text x="271.0" y="176.0" text-anchor="middle" fill="#8b98a5" font-size="9">2</text><text x="17.7" y="216" text-anchor="middle" fill="#6b7785" font-size="10">-72h</text><text x="119.0" y="216" text-anchor="middle" fill="#6b7785" font-size="10">-48h</text><text x="220.3" y="216" text-anchor="middle" fill="#6b7785" font-size="10">-24h</text><text x="296.3" y="216" text-anchor="middle" fill="#6b7785" font-size="10">现在</text></svg></div><div class="panel"><h2>近 7 天趋势</h2><svg viewBox="0 0 320 220" xmlns="http://www.w3.org/2000/svg" role="img" preserveAspectRatio="xMidYMid meet"><line x1="8" y1="200" x2="312" y2="200" stroke="#1a2331" /><polyline points="8.0,135.1 58.7,32.0 109.3,101.3 160.0,113.0 210.7,128.1 261.3,87.3 312.0,182.3" fill="none" stroke="#38bdf8" stroke-width="2" /><circle cx="8.0" cy="135.1" r="3" fill="#38bdf8" /><circle cx="58.7" cy="32.0" r="3" fill="#38bdf8" /><circle cx="109.3" cy="101.3" r="3" fill="#38bdf8" /><circle cx="160.0" cy="113.0" r="3" fill="#38bdf8" /><circle cx="210.7" cy="128.1" r="3" fill="#38bdf8" /><circle cx="261.3" cy="87.3" r="3" fill="#38bdf8" /><circle cx="312.0" cy="182.3" r="3" fill="#38bdf8" /><text x="304.0" y="174.3" text-anchor="middle" fill="#38bdf8" font-size="10" font-weight="600">27</text><polyline points="8.0,115.0 58.7,32.0 109.3,97.0 160.0,93.3 210.7,100.6 261.3,50.0 312.0,169.1" fill="none" stroke="#34d399" stroke-width="2" /><circle cx="8.0" cy="115.0" r="3" fill="#34d399" /><circle cx="58.7" cy="32.0" r="3" fill="#34d399" /><circle cx="109.3" cy="97.0" r="3" fill="#34d399" /><circle cx="160.0" cy="93.3" r="3" fill="#34d399" /><circle cx="210.7" cy="100.6" r="3" fill="#34d399" /><circle cx="261.3" cy="50.0" r="3" fill="#34d399" /><circle cx="312.0" cy="169.1" r="3" fill="#34d399" /><text x="304.0" y="161.1" text-anchor="middle" fill="#34d399" font-size="10" font-weight="600">8</text><text x="8.0" y="216" text-anchor="middle" fill="#6b7785" font-size="9">11-24</text><text x="58.7" y="216" text-anchor="middle" fill="#6b7785" font-size="9">12-02</text><text x="109.3" y="216" text-anchor="middle" fill="#6b7785" font-size="9">12-03</text><text x="160.0" y="216" text-anchor="middle" fill="#6b7785" font-size="9">12-04</text><text x="210.7" y="216" text-anchor="middle" fill="#6b7785" font-size="9">12-05</text><text x="261.3" y="216" text-anchor="middle" fill="#6b7785" font-size="9">12-06</text><text x="312.0" y="216" text-anchor="middle" fill="#6b7785" font-size="9">12-07</text><circle cx="14" cy="10" r="3.5" fill="#38bdf8" /><text x="22" y="14" fill="#8b98a5" font-size="10">条目</text><circle cx="64" cy="10" r="3.5" fill="#34d399" /><text x="72" y="14" fill="#8b98a5" font-size="10">可用源</text></svg></div></section>
+  <section class="panel lmx"><h2>LMArena 总榜 Top 10 · 数据 2026-11-22</h2><table><thead><tr><th>排名</th><th>变化</th><th>模型</th><th>组织</th><th class="s">评分</th></tr></thead><tbody><tr><td class="r">1</td><td class="c" style="color:#38bdf8">新</td><td class="m">Gemini 4 Carbon (High)</td><td class="o">google</td><td class="s">1538.9</td></tr><tr><td class="r">2</td><td class="c" style="color:#38bdf8">新</td><td class="m">Gemini 4 Argon (High)</td><td class="o">google</td><td class="s">1527.7</td></tr><tr><td class="r">3</td><td class="c" style="color:#38bdf8">新</td><td class="m">Gemini 4 Neon (High)</td><td class="o">google</td><td class="s">1522.9</td></tr><tr><td class="r">4</td><td class="c" style="color:#38bdf8">新</td><td class="m">Claude Opus 5.5 (High)</td><td class="o">anthropic</td><td class="s">1514.1</td></tr><tr><td class="r">5</td><td class="c" style="color:#38bdf8">新</td><td class="m">Claude Fable 5.1 (Max)</td><td class="o">anthropic</td><td class="s">1511.8</td></tr><tr><td class="r">6</td><td class="c" style="color:#38bdf8">新</td><td class="m">Claude Opus 5 (Max)</td><td class="o">anthropic</td><td class="s">1506.2</td></tr><tr><td class="r">7</td><td class="c" style="color:#38bdf8">新</td><td class="m">Muse Wonder (Max)</td><td class="o">meta</td><td class="s">1503.7</td></tr><tr><td class="r">8</td><td class="c" style="color:#38bdf8">新</td><td class="m">Claude Opus 5 (High)</td><td class="o">anthropic</td><td class="s">1502.2</td></tr><tr><td class="r">9</td><td class="c" style="color:#38bdf8">新</td><td class="m">Gemini 4 Hydrogen (High)</td><td class="o">google</td><td class="s">1502.1</td></tr><tr><td class="r">10</td><td class="c" style="color:#38bdf8">新</td><td class="m">Claude Opus 4.6 (High)</td><td class="o">anthropic</td><td class="s">1501.5</td></tr></tbody></table></section>
+  
+  <section class="hero">
+    <h2>今日必看</h2>
+    <a class="hero-item" href="/get_information/aidd/items/498.html" target="_blank" rel="noopener"><span class="num">01</span><span class="ht">病理基础模型的真实场景泛化：基于中国多机构肺癌与结直肠癌大规模队列的基准研究</span><span class="hs">nature_compbio</span></a><a class="hero-item" href="/get_information/aidd/items/501.html" target="_blank" rel="noopener"><span class="num">02</span><span class="ht">通过独特数学分析混合动力学与机器学习模型，预测聚合物体系中的药物释放速率</span><span class="hs">nature_compbio</span></a><a class="hero-item" href="/get_information/aidd/items/505.html" target="_blank" rel="noopener"><span class="num">03</span><span class="ht">全蛋白质组筛查发现Skp可抑制p53凝聚体由液态转为固态</span><span class="hs">nature_compbio</span></a><a class="hero-item" href="/get_information/aidd/items/515.html" target="_blank" rel="noopener"><span class="num">04</span><span class="ht">AKT信号状态影响前列腺细胞中ERG功能的调控</span><span class="hs">nature_drugdisc_aidd</span></a><a class="hero-item" href="/get_information/aidd/items/509.html" target="_blank" rel="noopener"><span class="num">05</span><span class="ht">利用蛋白质语言模型驱动的方法评估突变引起的蛋白质相互作用变化趋势</span><span class="hs">nature_ml</span></a>
+  </section>
+  <div class="filters"><button class="f active" data-f="all">全部 27</button><button class="f" data-f="topic" style="--c:#f472b6">AI 相关 1</button><button class="f" data-f="overseas">国外 27</button><button class="f" data-f="domestic">国内 0</button><button class="f" data-f="primary" style="--c:#f472b6">一手 22</button><button class="f" data-f="broad" style="--c:#38bdf8">广谱 5</button></div>
+  
+  <section class="zone" data-zone="overseas"><h2>国外 · 一手与社区<span>27 条</span></h2><p class="zone-sub">Horizon 式渠道：论文 / HN / GitHub / X / 长文分析</p><div class="grid">
+      <a class="card" data-region="overseas" data-deal="0" data-layer="primary" data-topic="1" data-source="nature_compbio" href="/get_information/aidd/items/498.html" target="_blank" rel="noopener" title="Pathology foundation models for real-world generalization: a benchmark study on lung and colorectal cancer with a large multi-institutional cohort from China">
+        <div class="bar" style="background:#f472b6"></div>
+        <div class="body">
+          <div class="meta">
+            <span class="badge" style="color:#f472b6;border-color:#f472b633;background:#f472b614">一手</span>
+            <span class="tag">nature_compbio</span>
+            <span class="badge" style="color:#f472b6;border-color:#f472b633;background:#f472b614">AI</span>
+            
+            <span class="time">1 天前</span>
+          </div>
+          <h3>病理基础模型的真实场景泛化：基于中国多机构肺癌与结直肠癌大规模队列的基准研究</h3>
+          <p></p>
+          <div class="foot"><span class="score">权重 38.8</span><span class="fb" data-kind="up" data-url="https://www.nature.com/articles/s41598-026-83481-8" title="有用：以后多推这类">👍</span><span class="fb" data-kind="down" data-url="https://www.nature.com/articles/s41598-026-83481-8" title="没用：以后少推这类">👎</span></div>
+        </div>
+      </a>
+      <a class="card" data-region="overseas" data-deal="0" data-layer="primary" data-topic="0" data-source="stat" href="/get_information/aidd/items/499.html" target="_blank" rel="noopener" title="Ebola relief supply workers killed in Congo armed attack, WHO chief says">
+        <div class="bar" style="background:#f472b6"></div>
+        <div class="body">
+          <div class="meta">
+            <span class="badge" style="color:#f472b6;border-color:#f472b633;background:#f472b614">一手</span>
+            <span class="tag">stat</span>
+            
+            
+            <span class="time">6 小时前</span>
+          </div>
+          <h3>世卫组织负责人称，刚果武装袭击致埃博拉救援物资运输人员死亡</h3>
+          <p>世卫组织总干事周日表示，两名运送埃博拉应对物资的男子在刚果遭武装袭击身亡。</p>
+          <div class="foot"><span class="score">权重 37.0</span><span class="fb" data-kind="up" data-url="https://www.statnews.com/2026/12/06/ebola-congo-relief-supply-workers-killed-armed-attack" title="有用：以后多推这类">👍</span><span class="fb" data-kind="down" data-url="https://www.statnews.com/2026/12/06/ebola-congo-relief-supply-workers-killed-armed-attack" title="没用：以后少推这类">👎</span></div>
+        </div>
+      </a>
+      <a class="card" data-region="overseas" data-deal="0" data-layer="primary" data-topic="0" data-source="stat" href="/get_information/aidd/items/500.html" target="_blank" rel="noopener" title="Luigi Mangione says he’s ‘not a hero,’ apologizes for killing UnitedHealthcare CEO">
+        <div class="bar" style="background:#f472b6"></div>
+        <div class="body">
+          <div class="meta">
+            <span class="badge" style="color:#f472b6;border-color:#f472b633;background:#f472b614">一手</span>
+            <span class="tag">stat</span>
+            
+            
+            <span class="time">6 小时前</span>
+          </div>
+          <h3>Luigi Mangione称自己“不是英雄”，并为杀害UnitedHealthcare首席执行官道歉</h3>
+          <p>Luigi Mangione在法庭文件中为杀害UnitedHealthcare首席执行官Brian Thompson道歉，并称自己“不是英雄”。</p>
+          <div class="foot"><span class="score">权重 37.0</span><span class="fb" data-kind="up" data-url="https://www.statnews.com/2026/12/06/luigi-mangione-apologizes-for-killing-unitedhealthcare-ceo" title="有用：以后多推这类">👍</span><span class="fb" data-kind="down" data-url="https://www.statnews.com/2026/12/06/luigi-mangione-apologizes-for-killing-unitedhealthcare-ceo" title="没用：以后少推这类">👎</span></div>
+        </div>
+      </a>
+      <a class="card" data-region="overseas" data-deal="0" data-layer="primary" data-topic="0" data-source="nature_compbio" href="/get_information/aidd/items/501.html" target="_blank" rel="noopener" title="Hybrid kinetic–machine learning modeling of drug release rate in polymeric system through unique mathematical analysis">
+        <div class="bar" style="background:#f472b6"></div>
+        <div class="body">
+          <div class="meta">
+            <span class="badge" style="color:#f472b6;border-color:#f472b633;background:#f472b614">一手</span>
+            <span class="tag">nature_compbio</span><span class="tag">+nature_drugdisc_aidd</span>
+            
+            
+            <span class="time">1 天前</span>
+          </div>
+          <h3>通过独特数学分析混合动力学与机器学习模型，预测聚合物体系中的药物释放速率</h3>
+          <p></p>
+          <div class="foot"><span class="score">权重 60.3</span><span class="fb" data-kind="up" data-url="https://www.nature.com/articles/s41598-026-81774-6" title="有用：以后多推这类">👍</span><span class="fb" data-kind="down" data-url="https://www.nature.com/articles/s41598-026-81774-6" title="没用：以后少推这类">👎</span></div>
+        </div>
+      </a>
+      <a class="card" data-region="overseas" data-deal="0" data-layer="primary" data-topic="0" data-source="nature_compbio" href="/get_information/aidd/items/502.html" target="_blank" rel="noopener" title="ECFNet: an enhanced cross-modal fusion network with quality-aware hybrid routing and uncertainty-guided refinement for RGB-D salient object detection">
+        <div class="bar" style="background:#f472b6"></div>
+        <div class="body">
+          <div class="meta">
+            <span class="badge" style="color:#f472b6;border-color:#f472b633;background:#f472b614">一手</span>
+            <span class="tag">nature_compbio</span>
+            
+            
+            <span class="time">1 天前</span>
+          </div>
+          <h3>ECFNet：结合质量感知混合路由与不确定性引导细化的增强型跨模态融合网络，用于RGB-D显著目标检测</h3>
+          <p></p>
+          <div class="foot"><span class="score">权重 34.6</span><span class="fb" data-kind="up" data-url="https://www.nature.com/articles/s41598-026-83174-2" title="有用：以后多推这类">👍</span><span class="fb" data-kind="down" data-url="https://www.nature.com/articles/s41598-026-83174-2" title="没用：以后少推这类">👎</span></div>
+        </div>
+      </a>
+      <a class="card" data-region="overseas" data-deal="0" data-layer="primary" data-topic="0" data-source="nature_compbio" href="/get_information/aidd/items/503.html" target="_blank" rel="noopener" title="A hybrid CNN-Transformer architecture for ultra-high-resolution medical image segmentation under limited annotation">
+        <div class="bar" style="background:#f472b6"></div>
+        <div class="body">
+          <div class="meta">
+            <span class="badge" style="color:#f472b6;border-color:#f472b633;background:#f472b614">一手</span>
+            <span class="tag">nature_compbio</span>
+            
+            
+            <span class="time">1 天前</span>
+          </div>
+          <h3>一种用于有限标注条件下超高分辨率医学图像分割的混合CNN-Transformer架构</h3>
+          <p></p>
+          <div class="foot"><span class="score">权重 34.6</span><span class="fb" data-kind="up" data-url="https://www.nature.com/articles/s41598-026-81040-9" title="有用：以后多推这类">👍</span><span class="fb" data-kind="down" data-url="https://www.nature.com/articles/s41598-026-81040-9" title="没用：以后少推这类">👎</span></div>
+        </div>
+      </a>
+      <a class="card" data-region="overseas" data-deal="0" data-layer="primary" data-topic="0" data-source="nature_compbio" href="/get_information/aidd/items/504.html" target="_blank" rel="noopener" title="Latent geometry shapes fidelity in diffusion-based medical image super-resolution">
+        <div class="bar" style="background:#f472b6"></div>
+        <div class="body">
+          <div class="meta">
+            <span class="badge" style="color:#f472b6;border-color:#f472b633;background:#f472b614">一手</span>
+            <span class="tag">nature_compbio</span>
+            
+            
+            <span class="time">1 天前</span>
+          </div>
+          <h3>潜在几何结构影响扩散式医学图像超分辨率的保真度</h3>
+          <p></p>
+          <div class="foot"><span class="score">权重 34.6</span><span class="fb" data-kind="up" data-url="https://www.nature.com/articles/s41598-026-82708-y" title="有用：以后多推这类">👍</span><span class="fb" data-kind="down" data-url="https://www.nature.com/articles/s41598-026-82708-y" title="没用：以后少推这类">👎</span></div>
+        </div>
+      </a>
+      <a class="card" data-region="overseas" data-deal="0" data-layer="primary" data-topic="0" data-source="nature_compbio" href="/get_information/aidd/items/505.html" target="_blank" rel="noopener" title="Proteome-wide screening identifies Skp as a suppressor of the liquid-to-solid transition of p53 condensates">
+        <div class="bar" style="background:#f472b6"></div>
+        <div class="body">
+          <div class="meta">
+            <span class="badge" style="color:#f472b6;border-color:#f472b633;background:#f472b614">一手</span>
+            <span class="tag">nature_compbio</span>
+            
+            
+            <span class="time">1 天前</span>
+          </div>
+          <h3>全蛋白质组筛查发现Skp可抑制p53凝聚体由液态转为固态</h3>
+          <p></p>
+          <div class="foot"><span class="score">权重 56.3</span><span class="fb" data-kind="up" data-url="https://www.nature.com/articles/s41598-026-82289-w" title="有用：以后多推这类">👍</span><span class="fb" data-kind="down" data-url="https://www.nature.com/articles/s41598-026-82289-w" title="没用：以后少推这类">👎</span></div>
+        </div>
+      </a>
+      <a class="card" data-region="overseas" data-deal="0" data-layer="primary" data-topic="0" data-source="nature_compbio" href="/get_information/aidd/items/506.html" target="_blank" rel="noopener" title="Exploring the therapeutic efficacy of quercetin as a potent phytoestrogen against polycystic ovary syndrome through in-silico investigations">
+        <div class="bar" style="background:#f472b6"></div>
+        <div class="body">
+          <div class="meta">
+            <span class="badge" style="color:#f472b6;border-color:#f472b633;background:#f472b614">一手</span>
+            <span class="tag">nature_compbio</span><span class="tag">+nature_drugdisc_aidd</span>
+            
+            
+            <span class="time">1 天前</span>
+          </div>
+          <h3>通过计算机模拟研究槲皮素作为强效植物雌激素治疗多囊卵巢综合征的疗效</h3>
+          <p></p>
+          <div class="foot"><span class="score">权重 37.1</span><span class="fb" data-kind="up" data-url="https://www.nature.com/articles/s41598-026-82272-5" title="有用：以后多推这类">👍</span><span class="fb" data-kind="down" data-url="https://www.nature.com/articles/s41598-026-82272-5" title="没用：以后少推这类">👎</span></div>
+        </div>
+      </a>
+      <a class="card" data-region="overseas" data-deal="0" data-layer="primary" data-topic="0" data-source="nature_compbio" href="/get_information/aidd/items/507.html" target="_blank" rel="noopener" title="A forward-looking high pathogenicity avian influenza monthly risk model for counties in the conterminous United States">
+        <div class="bar" style="background:#f472b6"></div>
+        <div class="body">
+          <div class="meta">
+            <span class="badge" style="color:#f472b6;border-color:#f472b633;background:#f472b614">一手</span>
+            <span class="tag">nature_compbio</span>
+            
+            
+            <span class="time">1 天前</span>
+          </div>
+          <h3>美国本土各县高致病性禽流感前瞻性月度风险模型</h3>
+          <p></p>
+          <div class="foot"><span class="score">权重 34.6</span><span class="fb" data-kind="up" data-url="https://www.nature.com/articles/s41598-026-83432-3" title="有用：以后多推这类">👍</span><span class="fb" data-kind="down" data-url="https://www.nature.com/articles/s41598-026-83432-3" title="没用：以后少推这类">👎</span></div>
+        </div>
+      </a>
+      <a class="card" data-region="overseas" data-deal="0" data-layer="primary" data-topic="0" data-source="nature_compbio" href="/get_information/aidd/items/508.html" target="_blank" rel="noopener" title="Bayesian and frequentist inference for partially observed stochastic SIR epidemic models with application to Ebola in Sierra Leone">
+        <div class="bar" style="background:#f472b6"></div>
+        <div class="body">
+          <div class="meta">
+            <span class="badge" style="color:#f472b6;border-color:#f472b633;background:#f472b614">一手</span>
+            <span class="tag">nature_compbio</span>
+            
+            
+            <span class="time">1 天前</span>
+          </div>
+          <h3>部分观测随机SIR疫情模型的贝叶斯与频率学派推断及其在塞拉利昂埃博拉疫情中的应用</h3>
+          <p></p>
+          <div class="foot"><span class="score">权重 34.6</span><span class="fb" data-kind="up" data-url="https://www.nature.com/articles/s41598-026-82112-6" title="有用：以后多推这类">👍</span><span class="fb" data-kind="down" data-url="https://www.nature.com/articles/s41598-026-82112-6" title="没用：以后少推这类">👎</span></div>
+        </div>
+      </a>
+      <a class="card" data-region="overseas" data-deal="0" data-layer="primary" data-topic="0" data-source="nature_ml" href="/get_information/aidd/items/509.html" target="_blank" rel="noopener" title="Assessment of trends in variations of mutation-induced protein–protein interactions using a protein language-driven method">
+        <div class="bar" style="background:#f472b6"></div>
+        <div class="body">
+          <div class="meta">
+            <span class="badge" style="color:#f472b6;border-color:#f472b633;background:#f472b614">一手</span>
+            <span class="tag">nature_ml</span>
+            
+            
+            <span class="time">1 天前</span>
+          </div>
+          <h3>利用蛋白质语言模型驱动的方法评估突变引起的蛋白质相互作用变化趋势</h3>
+          <p></p>
+          <div class="foot"><span class="score">权重 43.5</span><span class="fb" data-kind="up" data-url="https://www.nature.com/articles/s41467-026-80260-x" title="有用：以后多推这类">👍</span><span class="fb" data-kind="down" data-url="https://www.nature.com/articles/s41467-026-80260-x" title="没用：以后少推这类">👎</span></div>
+        </div>
+      </a>
+      <a class="card" data-region="overseas" data-deal="0" data-layer="primary" data-topic="0" data-source="nature_drugdisc_aidd" href="/get_information/aidd/items/510.html" target="_blank" rel="noopener" title="Antibacterial and antioxidant activities of Pinus brutia cone extracts prepared with different solvents and LC–MS/MS profiling of the methanol extract">
+        <div class="bar" style="background:#f472b6"></div>
+        <div class="body">
+          <div class="meta">
+            <span class="badge" style="color:#f472b6;border-color:#f472b633;background:#f472b614">一手</span>
+            <span class="tag">nature_drugdisc_aidd</span>
+            
+            
+            <span class="time">1 天前</span>
+          </div>
+          <h3>不同溶剂制备的土耳其松球果提取物活性及成分分析</h3>
+          <p>研究土耳其松球果提取物的抗菌和抗氧化活性，并用LC–MS/MS分析甲醇提取物。</p>
+          <div class="foot"><span class="score">权重 34.6</span><span class="fb" data-kind="up" data-url="https://www.nature.com/articles/s41598-026-83699-6" title="有用：以后多推这类">👍</span><span class="fb" data-kind="down" data-url="https://www.nature.com/articles/s41598-026-83699-6" title="没用：以后少推这类">👎</span></div>
+        </div>
+      </a>
+      <a class="card" data-region="overseas" data-deal="0" data-layer="primary" data-topic="0" data-source="nature_drugdisc_aidd" href="/get_information/aidd/items/511.html" target="_blank" rel="noopener" title="Cardiac safety evaluation of risperidone and Salix mucronata in ketamine-induced Sprague–Dawley rats">
+        <div class="bar" style="background:#f472b6"></div>
+        <div class="body">
+          <div class="meta">
+            <span class="badge" style="color:#f472b6;border-color:#f472b633;background:#f472b614">一手</span>
+            <span class="tag">nature_drugdisc_aidd</span>
+            
+            
+            <span class="time">1 天前</span>
+          </div>
+          <h3>利培酮与Salix mucronata的心脏安全性评估</h3>
+          <p>在氯胺酮诱导的Sprague–Dawley大鼠中评估利培酮和Salix mucronata的心脏安全性。</p>
+          <div class="foot"><span class="score">权重 35.5</span><span class="fb" data-kind="up" data-url="https://www.nature.com/articles/s41598-026-81662-z" title="有用：以后多推这类">👍</span><span class="fb" data-kind="down" data-url="https://www.nature.com/articles/s41598-026-81662-z" title="没用：以后少推这类">👎</span></div>
+        </div>
+      </a>
+      <a class="card" data-region="overseas" data-deal="0" data-layer="primary" data-topic="0" data-source="nature_drugdisc_aidd" href="/get_information/aidd/items/512.html" target="_blank" rel="noopener" title="Antidiabetic and antioxidant potential of Oenocarpus bataua Mart: a metabolomic and in silico study">
+        <div class="bar" style="background:#f472b6"></div>
+        <div class="body">
+          <div class="meta">
+            <span class="badge" style="color:#f472b6;border-color:#f472b633;background:#f472b614">一手</span>
+            <span class="tag">nature_drugdisc_aidd</span>
+            
+            
+            <span class="time">1 天前</span>
+          </div>
+          <h3>Oenocarpus bataua的抗糖尿病和抗氧化潜力</h3>
+          <p>通过代谢组学和计算机模拟研究Oenocarpus bataua的抗糖尿病和抗氧化潜力。</p>
+          <div class="foot"><span class="score">权重 43.5</span><span class="fb" data-kind="up" data-url="https://www.nature.com/articles/s41538-026-01279-4" title="有用：以后多推这类">👍</span><span class="fb" data-kind="down" data-url="https://www.nature.com/articles/s41538-026-01279-4" title="没用：以后少推这类">👎</span></div>
+        </div>
+      </a>
+      <a class="card" data-region="overseas" data-deal="0" data-layer="primary" data-topic="0" data-source="nature_drugdisc_aidd" href="/get_information/aidd/items/513.html" target="_blank" rel="noopener" title="Potential link between gut dysbiosis, cardiovascular and skeletal muscle deconditioning, and recovery in simulated microgravity">
+        <div class="bar" style="background:#f472b6"></div>
+        <div class="body">
+          <div class="meta">
+            <span class="badge" style="color:#f472b6;border-color:#f472b633;background:#f472b614">一手</span>
+            <span class="tag">nature_drugdisc_aidd</span>
+            
+            
+            <span class="time">1 天前</span>
+          </div>
+          <h3>模拟微重力下肠道菌群失调与机体功能变化的关联</h3>
+          <p>探讨肠道菌群失调与心血管及骨骼肌功能衰退和恢复在模拟微重力下的潜在关联。</p>
+          <div class="foot"><span class="score">权重 34.6</span><span class="fb" data-kind="up" data-url="https://www.nature.com/articles/s41526-026-00675-0" title="有用：以后多推这类">👍</span><span class="fb" data-kind="down" data-url="https://www.nature.com/articles/s41526-026-00675-0" title="没用：以后少推这类">👎</span></div>
+        </div>
+      </a>
+      <a class="card" data-region="overseas" data-deal="0" data-layer="primary" data-topic="0" data-source="nature_drugdisc_aidd" href="/get_information/aidd/items/514.html" target="_blank" rel="noopener" title="Integrated virtual screening and molecular dynamics identify a potential dual LasR/PqsR-targeting natural product against Pseudomonas aeruginosa">
+        <div class="bar" style="background:#f472b6"></div>
+        <div class="body">
+          <div class="meta">
+            <span class="badge" style="color:#f472b6;border-color:#f472b633;background:#f472b614">一手</span>
+            <span class="tag">nature_drugdisc_aidd</span>
+            
+            
+            <span class="time">1 天前</span>
+          </div>
+          <h3>筛选出潜在双靶点天然产物以对抗铜绿假单胞菌</h3>
+          <p>虚拟筛选结合分子动力学，发现一种潜在靶向LasR和PqsR的天然产物。</p>
+          <div class="foot"><span class="score">权重 30.7</span><span class="fb" data-kind="up" data-url="https://www.nature.com/articles/s41598-026-83231-w" title="有用：以后多推这类">👍</span><span class="fb" data-kind="down" data-url="https://www.nature.com/articles/s41598-026-83231-w" title="没用：以后少推这类">👎</span></div>
+        </div>
+      </a>
+      <a class="card" data-region="overseas" data-deal="0" data-layer="primary" data-topic="0" data-source="nature_drugdisc_aidd" href="/get_information/aidd/items/515.html" target="_blank" rel="noopener" title="ERG function in prostate cells is regulated by distinct positive feedback loops depending on AKT signaling status">
+        <div class="bar" style="background:#f472b6"></div>
+        <div class="body">
+          <div class="meta">
+            <span class="badge" style="color:#f472b6;border-color:#f472b633;background:#f472b614">一手</span>
+            <span class="tag">nature_drugdisc_aidd</span>
+            
+            
+            <span class="time">1 天前</span>
+          </div>
+          <h3>AKT信号状态影响前列腺细胞中ERG功能的调控</h3>
+          <p>前列腺细胞中的ERG功能受不同正反馈环路调控，具体环路取决于AKT信号状态。</p>
+          <div class="foot"><span class="score">权重 52.3</span><span class="fb" data-kind="up" data-url="https://www.nature.com/articles/s41388-026-04035-w" title="有用：以后多推这类">👍</span><span class="fb" data-kind="down" data-url="https://www.nature.com/articles/s41388-026-04035-w" title="没用：以后少推这类">👎</span></div>
+        </div>
+      </a>
+      <a class="card" data-region="overseas" data-deal="0" data-layer="primary" data-topic="0" data-source="endpoints" href="/get_information/aidd/items/484.html" target="_blank" rel="noopener" title="Roche’s big Alzheimer’s bet; Drug pricing protections in licensing deals; and more">
+        <div class="bar" style="background:#f472b6"></div>
+        <div class="body">
+          <div class="meta">
+            <span class="badge" style="color:#f472b6;border-color:#f472b633;background:#f472b614">一手</span>
+            <span class="tag">endpoints</span>
+            
+            
+            <span class="time">1 天前</span>
+          </div>
+          <h3>Roche押注阿尔茨海默病；许可协议中的药品定价保护等</h3>
+          <p>欢迎阅读新一期《Endpoints Weekly》！希望你的感恩节假期轻松愉快，正是你所需要的。也祝庆祝光明节的读者节日快乐。</p>
+          <div class="foot"><span class="score">权重 31.7</span><span class="fb" data-kind="up" data-url="https://endpoints.news/roches-big-alzheimers-bet-drug-pricing-protections-in-licensing-deals-and-more" title="有用：以后多推这类">👍</span><span class="fb" data-kind="down" data-url="https://endpoints.news/roches-big-alzheimers-bet-drug-pricing-protections-in-licensing-deals-and-more" title="没用：以后少推这类">👎</span></div>
+        </div>
+      </a>
+      <a class="card" data-region="overseas" data-deal="0" data-layer="primary" data-topic="0" data-source="pubmed_jcim" href="/get_information/aidd/items/516.html" target="_blank" rel="noopener" title="Artificial Intelligence in Drug Repurposing for Cancer across Knowledge Contexts.">
+        <div class="bar" style="background:#f472b6"></div>
+        <div class="body">
+          <div class="meta">
+            <span class="badge" style="color:#f472b6;border-color:#f472b633;background:#f472b614">一手</span>
+            <span class="tag">pubmed_jcim</span>
+            
+            
+            <span class="time">2 天前</span>
+          </div>
+          <h3>跨知识语境的人工智能癌症药物再利用</h3>
+          <p>癌症药物再利用可降低成本并加快肿瘤药物发现，但癌症的复杂性和异质性超出传统计算与实验方法的能力。人工智能（AI）</p>
+          <div class="foot"><span class="score">权重 31.3</span><span class="fb" data-kind="up" data-url="https://pubmed.ncbi.nlm.nih.gov/43142449" title="有用：以后多推这类">👍</span><span class="fb" data-kind="down" data-url="https://pubmed.ncbi.nlm.nih.gov/43142449" title="没用：以后少推这类">👎</span></div>
+        </div>
+      </a>
+      <a class="card" data-region="overseas" data-deal="0" data-layer="primary" data-topic="0" data-source="pubmed_jcim" href="/get_information/aidd/items/517.html" target="_blank" rel="noopener" title="AlloyAgent: An Auditable Agent for Composition Design and Atomistic Simulations of Alloys.">
+        <div class="bar" style="background:#f472b6"></div>
+        <div class="body">
+          <div class="meta">
+            <span class="badge" style="color:#f472b6;border-color:#f472b633;background:#f472b614">一手</span>
+            <span class="tag">pubmed_jcim</span>
+            
+            
+            <span class="time">2 天前</span>
+          </div>
+          <h3>AlloyAgent：可审计的合金成分设计与原子模拟智能体</h3>
+          <p>合金研究日益依赖数据驱动建模、成分优化和原子模拟，但这些流程分散在不同脚本、模型和结果文件中，给溯源与复现带来困难。</p>
+          <div class="foot"><span class="score">权重 32.1</span><span class="fb" data-kind="up" data-url="https://pubmed.ncbi.nlm.nih.gov/43142318" title="有用：以后多推这类">👍</span><span class="fb" data-kind="down" data-url="https://pubmed.ncbi.nlm.nih.gov/43142318" title="没用：以后少推这类">👎</span></div>
+        </div>
+      </a>
+      <a class="card" data-region="overseas" data-deal="0" data-layer="primary" data-topic="0" data-source="nature_drugdisc_aidd" href="/get_information/aidd/items/485.html" target="_blank" rel="noopener" title="Deep ensemble-driven mining of human antimicrobial encrypted peptides for anti-infective therapy">
+        <div class="bar" style="background:#f472b6"></div>
+        <div class="body">
+          <div class="meta">
+            <span class="badge" style="color:#f472b6;border-color:#f472b633;background:#f472b614">一手</span>
+            <span class="tag">nature_drugdisc_aidd</span>
+            
+            
+            <span class="time">2 天前</span>
+          </div>
+          <h3>利用深度集成挖掘人类抗菌加密肽，用于抗感染治疗</h3>
+          <p></p>
+          <div class="foot"><span class="score">权重 25.6</span><span class="fb" data-kind="up" data-url="https://www.nature.com/articles/s42003-026-11508-x" title="有用：以后多推这类">👍</span><span class="fb" data-kind="down" data-url="https://www.nature.com/articles/s42003-026-11508-x" title="没用：以后少推这类">👎</span></div>
+        </div>
+      </a>
+      <a class="card" data-region="overseas" data-deal="0" data-layer="broad" data-topic="0" data-source="sciencedaily_pharm" href="/get_information/aidd/items/518.html" target="_blank" rel="noopener" title="People who live to 100 share a surprising gut bacteria trait">
+        <div class="bar" style="background:#38bdf8"></div>
+        <div class="body">
+          <div class="meta">
+            <span class="badge" style="color:#38bdf8;border-color:#38bdf833;background:#38bdf814">广谱</span>
+            <span class="tag">sciencedaily_pharm</span>
+            
+            
+            <span class="time">1 天前</span>
+          </div>
+          <h3>百岁老人共有一种意想不到的肠道细菌特征</h3>
+          <p>科学家发现，与人类超长寿相关的肠道细菌具有潜在保护作用。利用工程化细菌增强这种活性后，改善了 m</p>
+          <div class="foot"><span class="score">权重 29.9</span><span class="fb" data-kind="up" data-url="https://www.sciencedaily.com/releases/2026/12/261202080902.htm" title="有用：以后多推这类">👍</span><span class="fb" data-kind="down" data-url="https://www.sciencedaily.com/releases/2026/12/261202080902.htm" title="没用：以后少推这类">👎</span></div>
+        </div>
+      </a>
+      <a class="card" data-region="overseas" data-deal="0" data-layer="broad" data-topic="0" data-source="sciencedaily_pharm" href="/get_information/aidd/items/494.html" target="_blank" rel="noopener" title="Nearly 10,000 patients reveal what really works for knee arthritis pain">
+        <div class="bar" style="background:#38bdf8"></div>
+        <div class="body">
+          <div class="meta">
+            <span class="badge" style="color:#38bdf8;border-color:#38bdf833;background:#38bdf814">广谱</span>
+            <span class="tag">sciencedaily_pharm</span>
+            
+            
+            <span class="time">1 天前</span>
+          </div>
+          <h3>近万名患者揭示膝关节炎疼痛的有效疗法</h3>
+          <p>一项纳入近万人的139项临床试验分析发现，膝关节支具、水疗和运动是最有希望的非药物膝骨关节炎治疗方法。</p>
+          <div class="foot"><span class="score">权重 28.1</span><span class="fb" data-kind="up" data-url="https://www.sciencedaily.com/releases/2026/12/261202040559.htm" title="有用：以后多推这类">👍</span><span class="fb" data-kind="down" data-url="https://www.sciencedaily.com/releases/2026/12/261202040559.htm" title="没用：以后少推这类">👎</span></div>
+        </div>
+      </a>
+      <a class="card" data-region="overseas" data-deal="0" data-layer="broad" data-topic="0" data-source="pharmafile" href="/get_information/aidd/items/495.html" target="_blank" rel="noopener" title="How innovation is tackling the hidden risk of secondary damage from TBI">
+        <div class="bar" style="background:#38bdf8"></div>
+        <div class="body">
+          <div class="meta">
+            <span class="badge" style="color:#38bdf8;border-color:#38bdf833;background:#38bdf814">广谱</span>
+            <span class="tag">pharmafile</span>
+            
+            
+            <span class="time">1 天前</span>
+          </div>
+          <h3>创新如何应对TBI继发性损伤这一隐性风险</h3>
+          <p>作者：Fiona Schaefer。英国1至40岁人群中，头部损伤是死亡和残疾最常见的原因；令人意外的是，20%</p>
+          <div class="foot"><span class="score">权重 22.7</span><span class="fb" data-kind="up" data-url="https://pharmafile.com/features/how-innovation-is-tackling-the-hidden-risk-of-secondary-damage-from-tbi" title="有用：以后多推这类">👍</span><span class="fb" data-kind="down" data-url="https://pharmafile.com/features/how-innovation-is-tackling-the-hidden-risk-of-secondary-damage-from-tbi" title="没用：以后少推这类">👎</span></div>
+        </div>
+      </a>
+      <a class="card" data-region="overseas" data-deal="0" data-layer="broad" data-topic="0" data-source="pharmafile" href="/get_information/aidd/items/496.html" target="_blank" rel="noopener" title="Five Facts about Traumatic Brain Injury">
+        <div class="bar" style="background:#38bdf8"></div>
+        <div class="body">
+          <div class="meta">
+            <span class="badge" style="color:#38bdf8;border-color:#38bdf833;background:#38bdf814">广谱</span>
+            <span class="tag">pharmafile</span>
+            
+            
+            <span class="time">1 天前</span>
+          </div>
+          <h3>关于创伤性脑损伤的五项事实</h3>
+          <p>2021年全球估计新增创伤性脑损伤病例2080万例，约3790万人仍承受其影响。创伤性脑损伤是导致死亡和残疾的主要原因。</p>
+          <div class="foot"><span class="score">权重 26.8</span><span class="fb" data-kind="up" data-url="https://pharmafile.com/features/five-facts-about-traumatic-brain-injury" title="有用：以后多推这类">👍</span><span class="fb" data-kind="down" data-url="https://pharmafile.com/features/five-facts-about-traumatic-brain-injury" title="没用：以后少推这类">👎</span></div>
+        </div>
+      </a>
+      <a class="card" data-region="overseas" data-deal="0" data-layer="broad" data-topic="0" data-source="pharmafile" href="/get_information/aidd/items/497.html" target="_blank" rel="noopener" title="Patient retention starts before the first clinical trial visit">
+        <div class="bar" style="background:#38bdf8"></div>
+        <div class="body">
+          <div class="meta">
+            <span class="badge" style="color:#38bdf8;border-color:#38bdf833;background:#38bdf814">广谱</span>
+            <span class="tag">pharmafile</span>
+            
+            
+            <span class="time">1 天前</span>
+          </div>
+          <h3>患者留存工作始于首次临床试验访视前</h3>
+          <p>Suvoda礼宾服务副总裁Trish Maguire结合十年临床试验经验，通过Suvoda旗下Greenphire Travel统筹患者出行支持。</p>
+          <div class="foot"><span class="score">权重 26.6</span><span class="fb" data-kind="up" data-url="https://pharmafile.com/features/patient-retention-starts-before-the-first-clinical-trial-visit" title="有用：以后多推这类">👍</span><span class="fb" data-kind="down" data-url="https://pharmafile.com/features/patient-retention-starts-before-the-first-clinical-trial-visit" title="没用：以后少推这类">👎</span></div>
+        </div>
+      </a></div></section>
+  <footer>覆盖层级：榜单 = 热度信号 · 广谱 = 稳定订阅 · 搜索 = 长尾兜底 · 社媒 = 人。悬停源标签可看通道与状态 · <a href="/get_information/aidd/topics.html" style="color:#7dd3fc;text-decoration:none;">主题 →</a> · <a href="/get_information/aidd/board.html" style="color:#7dd3fc;text-decoration:none;">运行看板 →</a> · <a href="/get_information/aidd/timeline.html" style="color:#7dd3fc;text-decoration:none;">时间线 →</a> · <a href="/archive/" style="color:#7dd3fc;text-decoration:none;">历史归档 →</a></footer>
+</div>
+<script>
+const cards = [...document.querySelectorAll('.card')];
+const zones = [...document.querySelectorAll('.zone')];
+function apply(f) {
+  cards.forEach(c => {
+    let ok;
+    if (f === 'all') ok = true;
+    else if (f === 'topic') ok = c.dataset.topic === '1';
+    else if (f === 'deal') ok = c.dataset.deal === '1';
+    else if (f === 'overseas' || f === 'domestic') ok = c.dataset.region === f;
+    else ok = c.dataset.layer === f;
+    c.style.display = ok ? '' : 'none';
+  });
+  zones.forEach(z => {
+    const any = [...z.querySelectorAll('.card')].some(c => c.style.display !== 'none');
+    z.style.display = any ? '' : 'none';
+  });
+}
+document.querySelectorAll('.f').forEach(btn => btn.addEventListener('click', () => {
+  document.querySelectorAll('.f').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  apply(btn.dataset.f);
+}));
+// 反馈：卡片是 <a>，必须拦住跳转，否则点一下按钮就打开了原文
+document.addEventListener('click', (e) => {
+  const el = e.target.closest('.fb');
+  if (!el) return;
+  e.preventDefault();
+  e.stopPropagation();
+  const url = el.dataset.url, kind = el.dataset.kind;
+  fetch('/api/feedback', {
+    method: 'POST',
+    headers: { 'content-type': 'application/json' },
+    body: JSON.stringify({ url: url, kind: kind })
+  }).then(r => r.json()).then(j => {
+    if (!j.ok) return;
+    const card = el.closest('.card');
+    card.querySelectorAll('.fb').forEach(b => b.classList.remove('on'));
+    el.classList.add('on');
+  }).catch(() => {});
+});
+</script>
+<script>
+// 双站无刷新切换：AI 主站 ⇄ AIDD 子站
+// 注入到两个站的所有 HTML 页面，拦截 .switcher 里 AI/AIDD 的点击，
+// fetch 目标页并替换 <style> + <body>，用 history.pushState 改地址栏，
+// 从而像本地 serve.py 那样在同一个页面内切换，不整页刷新。
+//
+// 同时负责修正切换器 UI：两站模板不一致（AI 新模板、AIDD 旧模板），
+// 统一由本脚本接管渲染，保证位置与样式一致。
+
+(function () {
+  "use strict";
+
+  var AI_BASE = "/get_information/";
+  var AIDD_BASE = "/get_information/aidd/";
+
+  // 当前是否在 AIDD 视图：以地址栏路径为准
+  function inAidd() {
+    return location.pathname.indexOf("/get_information/aidd") === 0;
+  }
+
+  // 统一渲染切换器：插到 body 顶部，两站长一样
+  function renderSwitcher() {
+    var oldSwitcher = document.querySelector(".switcher");
+    if (oldSwitcher) oldSwitcher.remove();
+
+    var bar = document.createElement("div");
+    bar.className = "switcher zbit-switcher";
+    bar.style.cssText =
+      "position:sticky;top:0;z-index:9999;display:flex;gap:14px;align-items:center;" +
+      "padding:8px 16px;background:rgba(251,250,248,.92);backdrop-filter:blur(8px);" +
+      "border-bottom:1px solid #eeeae2;font-size:13px;line-height:1.4";
+    var cur = inAidd() ? "aidd" : "ai";
+    [
+      ["ai", "AI", AI_BASE],
+      ["aidd", "AIDD", AIDD_BASE],
+    ].forEach(function (item) {
+      var a = document.createElement("a");
+      a.href = item[2];
+      a.textContent = item[1];
+      a.dataset.zbitSwitch = item[0];
+      a.style.cssText =
+        "text-decoration:none;color:" +
+        (item[0] === cur ? "#4a4ac4;font-weight:700" : "#6b665e") +
+        ";cursor:pointer";
+      bar.appendChild(a);
+    });
+    document.body.insertBefore(bar, document.body.firstChild);
+  }
+
+  function swap(url, push) {
+    fetch(url, { credentials: "same-origin" })
+      .then(function (r) {
+        if (!r.ok) throw new Error("HTTP " + r.status);
+        return r.text();
+      })
+      .then(function (html) {
+        var doc = new DOMParser().parseFromString(html, "text/html");
+
+        // 换标题
+        document.title = doc.title;
+
+        // 换样式：两站都是单页内嵌 <style>
+        var oldStyle = document.querySelector("head style");
+        var newStyle = doc.querySelector("head style");
+        if (newStyle) {
+          if (oldStyle) oldStyle.parentNode.replaceChild(newStyle, oldStyle);
+          else document.head.appendChild(newStyle);
+        }
+
+        // 换正文
+        document.body.innerHTML = doc.body.innerHTML;
+
+        // 地址栏（不触发跳转）
+        if (push) history.pushState({ zbit: 1 }, "", url);
+
+        // 重新渲染并绑定切换器
+        renderSwitcher();
+        window.scrollTo(0, 0);
+      })
+      .catch(function (err) {
+        // 拉取失败就退回整页跳转，保证可用
+        console.warn("[zbit-switch] fetch 失败，回退整页跳转", err);
+        location.href = url;
+      });
+  }
+
+  function onClick(e) {
+    var a = e.target.closest("a[data-zbit-switch]");
+    if (!a) return;
+    // 允许新标签页打开
+    if (e.metaKey || e.ctrlKey || e.shiftKey || e.button !== 0) return;
+    e.preventDefault();
+    swap(a.getAttribute("href"), true);
+  }
+
+  // 浏览器前进/后退
+  function onPop() {
+    swap(location.href, false);
+  }
+
+  function init() {
+    renderSwitcher();
+    document.addEventListener("click", onClick);
+    window.addEventListener("popstate", onPop);
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", init);
+  } else {
+    init();
+  }
+})();
+
+</script>
+</body>
+</html>

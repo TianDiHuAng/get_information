@@ -5,115 +5,115 @@
 <link>http://10.4.2.231:8124/</link>
 <description>按结构化分类过滤：other</description>
 <language>zh-CN</language>
-<lastBuildDate>Wed, 02 Dec 2026 15:56:52 +0000</lastBuildDate>
+<lastBuildDate>Sun, 06 Dec 2026 14:01:03 +0000</lastBuildDate>
 <atom:link href="http://10.4.2.231:8124/feed/category/other.xml" rel="self" type="application/rss+xml"/>
 <item>
-<title>Freehand: The Bitter Lesson Comes to Agent Harnesses</title>
-<link>https://huggingface.co/papers/2612.02442</link>
-<guid isPermaLink="true">https://huggingface.co/papers/2612.02442</guid>
-<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-<description>A general-purpose agent harness that gives models a shell, memory, and a meter while minimizing preset decisions outperforms first-party and other harnesses across domains and frontier models, especially as models grow s</description>
+<title>Gentle reminder: You're not pushing these AI models anywhere near what they're actually ca</title>
+<link>https://x.com/ai_for_success/status/2129468756061773925</link>
+<guid isPermaLink="true">https://x.com/ai_for_success/status/2129468756061773925</guid>
+<pubDate>Sun, 06 Dec 2026 06:51:29 +0000</pubDate>
+<description>Gentle reminder: You're not pushing these AI models anywhere near what they're actually capable of.</description>
 <category>other</category>
-<source>hf_papers</source>
+<source>x</source>
 </item>
 <item>
-<title>Sage-Med-Harness: Scaling Medical Agents with a Co-Evolving Component Ecosystem</title>
-<link>https://huggingface.co/papers/2612.02356</link>
-<guid isPermaLink="true">https://huggingface.co/papers/2612.02356</guid>
-<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-<description>Sage-Med-Harness assembles and verifies reusable medical AI agents from a standardized component ecosystem and relation graph, enabling strong performance on viral genomics and pathology tasks.</description>
-<category>other</category>
-<source>hf_papers</source>
-</item>
-<item>
-<title>Objections to "AI"</title>
-<link>https://eugenrochko.com/robots</link>
-<guid isPermaLink="true">https://eugenrochko.com/robots</guid>
-<pubDate>Wed, 02 Dec 2026 14:34:39 +0000</pubDate>
-<description>194 comments</description>
+<title>Joint statement from Anthropic and OpenAI on recent advances in cryptography（5 篇报道）</title>
+<link>https://www.anthropic.com/news/joint-statement-cryptography</link>
+<guid isPermaLink="true">https://www.anthropic.com/news/joint-statement-cryptography</guid>
+<pubDate>Sat, 05 Dec 2026 17:22:31 +0000</pubDate>
+<description>765 comments</description>
 <category>other</category>
 <source>hackernews</source>
 </item>
 <item>
-<title>The Bitter Lesson Ate Your AI Factory</title>
-<link>https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory</link>
-<guid isPermaLink="true">https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory</guid>
-<pubDate>Wed, 02 Dec 2026 11:52:13 +0000</pubDate>
-<description>178 comments</description>
-<category>other</category>
-<source>hackernews</source>
-</item>
-<item>
-<title>Delete the Paper, Beat the Authors: Introducing FrontierCS 2</title>
-<link>http://bair.berkeley.edu/blog/2026/12/02/fcs2</link>
-<guid isPermaLink="true">http://bair.berkeley.edu/blog/2026/12/02/fcs2</guid>
-<pubDate>Wed, 02 Dec 2026 09:00:00 +0000</pubDate>
-<description>We took 48 published CS papers, deleted each one's key contribution from its own repository, and asked frontier agents to write it back better than the authors did. The best agent</description>
-<category>other</category>
-<source>bair</source>
-</item>
-<item>
-<title>NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines</title>
-<link>https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian</link>
-<guid isPermaLink="true">https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian</guid>
-<pubDate>Wed, 02 Dec 2026 01:19:00 +0000</pubDate>
-<description>The last few technology waves were digital. The next one is physical, Rev Lebaredian, vice president of physical AI simulation at NVIDIA, said Tuesday at GTC Washington, D.C., wher</description>
-<category>other</category>
-<source>nvidia_blog</source>
-</item>
-<item>
-<title>Children, AI, and chatbots</title>
-<link>https://news.mit.edu/2026/children-ai-and-chatbots-1201</link>
-<guid isPermaLink="true">https://news.mit.edu/2026/children-ai-and-chatbots-1201</guid>
-<pubDate>Tue, 01 Dec 2026 22:00:00 +0000</pubDate>
-<description>During this year’s Arthur Miller Lecture on Science and Ethics, experts discussed AI and its impacts on children, children’s devices, and their behaviors.</description>
-<category>other</category>
-<source>mit_ai</source>
-</item>
-<item>
-<title>How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson &amp; Omar Sanseviero</title>
-<link>https://latent.space/p/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero</link>
-<guid isPermaLink="true">https://latent.space/p/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero</guid>
-<pubDate>Tue, 01 Dec 2026 20:18:12 +0000</pubDate>
-<description>Google DeepMind’s Melvin Johnson and Omar Sanseviero join us at AI Engineer CODE to explain how Gemini 4 learns to do real engineering work. If you can watch, see the annotated vid</description>
+<title>Top 100 Papers of 2026 — NeurIPS 2026 Preview with alphaXiv</title>
+<link>https://latent.space/p/top_100_papers_of_2026_neurips_2026_preview_with_alphaxiv</link>
+<guid isPermaLink="true">https://latent.space/p/top_100_papers_of_2026_neurips_2026_preview_with_alphaxiv</guid>
+<pubDate>Sun, 06 Dec 2026 05:37:01 +0000</pubDate>
+<description>Which AI papers from 2026 are worth reading in full? We asked five people to bring one pick each. We got four papers. Daniel and swyx both picked Recursive Language Models. Explore</description>
 <category>other</category>
 <source>latent_space</source>
 </item>
 <item>
-<title>NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI</title>
-<link>https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai</link>
-<guid isPermaLink="true">https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai</guid>
-<pubDate>Tue, 01 Dec 2026 18:00:22 +0000</pubDate>
-<description>Amazon EC2 P7 UltraServers and instances powered by the NVIDIA Vera Rubin platform, including Vera Rubin NVL72 systems, are now generally available, expanding AWS customers’ access</description>
+<title>The bitter lesson for agent memory</title>
+<link>https://hatchery.build/blog/the-bitter-lesson-for-agent-memory</link>
+<guid isPermaLink="true">https://hatchery.build/blog/the-bitter-lesson-for-agent-memory</guid>
+<pubDate>Sun, 06 Dec 2026 00:06:28 +0000</pubDate>
+<description>130 comments</description>
 <category>other</category>
-<source>nvidia_blog</source>
+<source>hackernews</source>
 </item>
 <item>
-<title>OpenAI and AWS expand partnership at re:Invent</title>
-<link>https://openai.com/index/openai-aws-reinvent-2026</link>
-<guid isPermaLink="true">https://openai.com/index/openai-aws-reinvent-2026</guid>
-<pubDate>Tue, 01 Dec 2026 16:30:00 +0000</pubDate>
-<description>OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.</description>
-<category>other</category>
-<source>openai_news</source>
-</item>
-<item>
-<title>Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments</title>
-<link>https://huggingface.co/blog/allenai/dr-tulu2</link>
-<guid isPermaLink="true">https://huggingface.co/blog/allenai/dr-tulu2</guid>
-<pubDate>Tue, 01 Dec 2026 15:56:55 +0000</pubDate>
+<title>MJJ 是用哪个AI Agent和 模型搭配呢？</title>
+<link>https://www.nodeseek.com/post-1111162-1</link>
+<guid isPermaLink="true">https://www.nodeseek.com/post-1111162-1</guid>
+<pubDate>Sun, 06 Dec 2026 13:41:07 +0000</pubDate>
 <description></description>
 <category>other</category>
-<source>hf_blog</source>
+<source>nodeseek</source>
 </item>
 <item>
-<title>科技爱好者周刊（第 421 期）：AI 的疯狂造富</title>
-<link>http://www.ruanyifeng.com/blog/2026/11/weekly-issue-421.html</link>
-<guid isPermaLink="true">http://www.ruanyifeng.com/blog/2026/11/weekly-issue-421.html</guid>
-<pubDate>Tue, 01 Dec 2026 12:29:10 +0000</pubDate>
-<description>这里记录每周值得分享的科技内容，周五发布。...</description>
+<title>[分享创造] 用多余 token 做的摸鱼用 V2EX 终端</title>
+<link>https://www.v2ex.com/t/1262562</link>
+<guid isPermaLink="true">https://www.v2ex.com/t/1262562</guid>
+<pubDate>Sun, 06 Dec 2026 12:44:21 +0000</pubDate>
+<description>项目网址： https://github.com/enriquephl/v2exe 因为怀念大学上课时用 ssh 偷看 bss 摸鱼的时光，之前 token 没用完的时候顺手设计了 V2EX 用的终端客户端。 只做完第一版 token 就不够用了 大家无聊可以点评一下 后端是 rust，部分实现借鑑 github 上能找到的其他开源 V2EX 后端/终端。[</description>
 <category>other</category>
-<source>ruanyifeng</source>
+<source>v2ex</source>
+</item>
+<item>
+<title>I'm surprised by how many people don't know that you can actually control Antigravity remo</title>
+<link>https://x.com/ai_for_success/status/2129490062899548391</link>
+<guid isPermaLink="true">https://x.com/ai_for_success/status/2129490062899548391</guid>
+<pubDate>Sun, 06 Dec 2026 08:16:09 +0000</pubDate>
+<description>I'm surprised by how many people don't know that you can actually control Antigravity remotely through its remote desktop feature. I woke up today, started few task at home and then left the house but I'm still able to get the task done remotely. I really like having this optio</description>
+<category>other</category>
+<source>x</source>
+</item>
+<item>
+<title>感觉有了 AI，我都变懒了</title>
+<link>https://www.nodeseek.com/post-1111163-1</link>
+<guid isPermaLink="true">https://www.nodeseek.com/post-1111163-1</guid>
+<pubDate>Sun, 06 Dec 2026 13:41:29 +0000</pubDate>
+<description>之前碰到问题，解决问题。现在连问题都是ai提出的</description>
+<category>other</category>
+<source>nodeseek</source>
+</item>
+<item>
+<title>[职场话题] 大家用 AI 写完线上需求代码后，会自己再梳理一遍，调整一些不合适的代码吗？</title>
+<link>https://www.v2ex.com/t/1262557</link>
+<guid isPermaLink="true">https://www.v2ex.com/t/1262557</guid>
+<pubDate>Sun, 06 Dec 2026 12:29:43 +0000</pubDate>
+<description></description>
+<category>other</category>
+<source>v2ex</source>
+</item>
+<item>
+<title>厦门大学专属AI服务“南强智枢”与“厦小智”上线 - 厦门大学新闻网</title>
+<link>https://news.google.com/rss/articles/CBMiV0FVX3lxTE9vYlZEekVPU015VDZyalJrcjhBVkZIdHNmZjFId091T1ZNd3dTZzJWNm1PTGotd2lkSzNmSWJQXzc5ZTRRUjFvVWV5aHl5dVY5UUxWakpXbw?oc=5</link>
+<guid isPermaLink="true">https://news.google.com/rss/articles/CBMiV0FVX3lxTE9vYlZEekVPU015VDZyalJrcjhBVkZIdHNmZjFId091T1ZNd3dTZzJWNm1PTGotd2lkSzNmSWJQXzc5ZTRRUjFvVWV5aHl5dVY5UUxWakpXbw?oc=5</guid>
+<pubDate>Sun, 06 Dec 2026 13:13:33 +0000</pubDate>
+<description>厦门大学专属AI服务“南强智枢”与“厦小智”上线 厦门大学新闻网</description>
+<category>other</category>
+<source>deals</source>
+</item>
+<item>
+<title>28CM是用哪个AI Agent和 模型搭配呢？</title>
+<link>https://t.me/s/nodeseekc/1060994</link>
+<guid isPermaLink="true">https://t.me/s/nodeseekc/1060994</guid>
+<pubDate>Sun, 06 Dec 2026 13:41:07 +0000</pubDate>
+<description>AI 额度 · 行业资讯 · 70 分 28CM是用哪个AI Agent和 模型搭配呢？ https://t.me/s/nodeseekc/1060994</description>
+<category>other</category>
+<source>zichuanlan</source>
+</item>
+<item>
+<title>11000 阶：我国科研人员发布目前精度最高的“地球重力图”</title>
+<link>https://www.ithome.com/1/037/764.htm</link>
+<guid isPermaLink="true">https://www.ithome.com/1/037/764.htm</guid>
+<pubDate>Sun, 06 Dec 2026 12:18:41 +0000</pubDate>
+<description>IT之家 12 月 6 日消息，据新华社从中国测绘科学研究院获悉，我国科研人员成功构建 11,000 阶地球重力场模型，在目前同类模型中精度最高，空间分辨率约 1.85 公里，局部精度较此前国际最高水平最多提升约 37%。 重力场虽不可见，却作用于万物。用地面重力仪直接读数或用卫星轨道扰动反推，把重力场转化为可计算、成图的模型，是建立统一高程基准的基础，舰船</description>
+<category>other</category>
+<source>ithome</source>
 </item>
 </channel>
 </rss>

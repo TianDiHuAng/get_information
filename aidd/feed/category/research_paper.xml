@@ -5,70 +5,61 @@
 <link>http://10.4.2.231:8124/</link>
 <description>按结构化分类过滤：research_paper</description>
 <language>zh-CN</language>
-<lastBuildDate>Thu, 03 Dec 2026 04:52:48 +0000</lastBuildDate>
+<lastBuildDate>Mon, 07 Dec 2026 01:34:44 +0000</lastBuildDate>
 <atom:link href="http://10.4.2.231:8124/feed/category/research_paper.xml" rel="self" type="application/rss+xml"/>
 <item>
-<title>生物工艺搅拌桨的平均性能会掩盖局部热点</title>
-<link>https://www.genengnews.com/topics/bioprocessing/bioprocess-impeller-performance-averages-hide-hot-spots</link>
-<guid isPermaLink="true">https://www.genengnews.com/topics/bioprocessing/bioprocess-impeller-performance-averages-hide-hot-spots</guid>
-<pubDate>Wed, 02 Dec 2026 17:00:50 +0000</pubDate>
-<description>生物反应器放大影响搅拌桨性能，因此工程师应考虑搅拌桨类型、位置和配置。研究报告指出，最低平均剪切……</description>
+<title>通过独特数学分析混合动力学与机器学习模型，预测聚合物体系中的药物释放速率</title>
+<link>https://www.nature.com/articles/s41598-026-81774-6</link>
+<guid isPermaLink="true">https://www.nature.com/articles/s41598-026-81774-6</guid>
+<pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+<description></description>
 <category>research_paper</category>
-<source>gen</source>
+<source>nature_compbio</source>
 </item>
 <item>
-<title>聚乙二醇化聚乙烯亚胺包覆的载甲氨蝶呤介孔二氧化硅纳米载体肺部递送治疗肺癌</title>
-<link>https://www.nature.com/articles/s41598-026-76705-4</link>
-<guid isPermaLink="true">https://www.nature.com/articles/s41598-026-76705-4</guid>
-<pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+<title>全蛋白质组筛查发现Skp可抑制p53凝聚体由液态转为固态</title>
+<link>https://www.nature.com/articles/s41598-026-82289-w</link>
+<guid isPermaLink="true">https://www.nature.com/articles/s41598-026-82289-w</guid>
+<pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
 <description></description>
+<category>research_paper</category>
+<source>nature_compbio</source>
+</item>
+<item>
+<title>AKT信号状态影响前列腺细胞中ERG功能的调控</title>
+<link>https://www.nature.com/articles/s41388-026-04035-w</link>
+<guid isPermaLink="true">https://www.nature.com/articles/s41388-026-04035-w</guid>
+<pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+<description>前列腺细胞中的ERG功能受不同正反馈环路调控，具体环路取决于AKT信号状态。</description>
 <category>research_paper</category>
 <source>nature_drugdisc_aidd</source>
 </item>
 <item>
-<title>OpenNeuroPD：利用解耦表示与保形弃答，对帕金森病进行不确定性感知鉴别诊断</title>
-<link>https://arxiv.org/abs/2612.00401</link>
-<guid isPermaLink="true">https://arxiv.org/abs/2612.00401</guid>
-<pubDate>Wed, 02 Dec 2026 05:00:00 +0000</pubDate>
-<description>血液转录组特征可区分特发性帕金森病与健康对照，但最大规模研究的诊断结果……</description>
-<category>research_paper</category>
-<source>arxiv_qbio</source>
-</item>
-<item>
-<title>大语言模型评估试验方案中的临床药理学：利福平概念验证</title>
-<link>https://pubmed.ncbi.nlm.nih.gov/43120221</link>
-<guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43120221</guid>
-<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-<description>研究使用ChatGPT分析NCT02153528开放标签随机试验方案，考察大语言模型能否提取和评估其中的临床药理学内容。</description>
-<category>research_paper</category>
-<source>pubmed_aidd_llm</source>
-</item>
-<item>
-<title>药物不良反应AI审查与WHO-UMC评估：药师对照验证及结构化偏倚分析</title>
-<link>https://pubmed.ncbi.nlm.nih.gov/43123255</link>
-<guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43123255</guid>
-<pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-<description>研究验证了执行型AI智能体自动审查药物不良反应报告并按WHO-UMC标准评估因果关系的能力，与临床药师直接比较，并分析偏倚。</description>
-<category>research_paper</category>
-<source>pubmed_aidd_llm</source>
-</item>
-<item>
-<title>J&amp;J口服药Icotyde有望用于克罗恩病</title>
-<link>https://www.biopharmadive.com/news/johnson-jnj-icotyde-crohns-disease-study-results/876034</link>
-<guid isPermaLink="true">https://www.biopharmadive.com/news/johnson-jnj-icotyde-crohns-disease-study-results/876034</guid>
-<pubDate>Tue, 01 Dec 2026 23:15:00 +0000</pubDate>
-<description>新研究显示，Icotyde治疗克罗恩病的疗效可能与注射用生物制剂相当。J&amp;J预计该药年销售额将超过100亿美元。</description>
-<category>research_paper</category>
-<source>biopharmadive</source>
-</item>
-<item>
-<title>环磷酰胺化疗引发卵巢毒性早期p53调控的细胞毒性基因表达变化</title>
-<link>https://www.nature.com/articles/s41420-026-03406-2</link>
-<guid isPermaLink="true">https://www.nature.com/articles/s41420-026-03406-2</guid>
-<pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+<title>利用蛋白质语言模型驱动的方法评估突变引起的蛋白质相互作用变化趋势</title>
+<link>https://www.nature.com/articles/s41467-026-80260-x</link>
+<guid isPermaLink="true">https://www.nature.com/articles/s41467-026-80260-x</guid>
+<pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
 <description></description>
 <category>research_paper</category>
+<source>nature_ml</source>
+</item>
+<item>
+<title>Oenocarpus bataua的抗糖尿病和抗氧化潜力</title>
+<link>https://www.nature.com/articles/s41538-026-01279-4</link>
+<guid isPermaLink="true">https://www.nature.com/articles/s41538-026-01279-4</guid>
+<pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+<description>通过代谢组学和计算机模拟研究Oenocarpus bataua的抗糖尿病和抗氧化潜力。</description>
+<category>research_paper</category>
 <source>nature_drugdisc_aidd</source>
+</item>
+<item>
+<title>百岁老人共有一种意想不到的肠道细菌特征</title>
+<link>https://www.sciencedaily.com/releases/2026/12/261202080902.htm</link>
+<guid isPermaLink="true">https://www.sciencedaily.com/releases/2026/12/261202080902.htm</guid>
+<pubDate>Sat, 05 Dec 2026 20:51:29 +0000</pubDate>
+<description>科学家发现，与人类超长寿相关的肠道细菌具有潜在保护作用。利用工程化细菌增强这种活性后，改善了 m</description>
+<category>research_paper</category>
+<source>sciencedaily_pharm</source>
 </item>
 </channel>
 </rss>

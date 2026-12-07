@@ -5,457 +5,250 @@
 <link>http://10.4.2.231:8124/</link>
 <description>当天采集到的全部条目，按排序分从高到低。</description>
 <language>zh-CN</language>
-<lastBuildDate>Thu, 03 Dec 2026 04:52:48 +0000</lastBuildDate>
+<lastBuildDate>Mon, 07 Dec 2026 01:34:44 +0000</lastBuildDate>
 <atom:link href="http://10.4.2.231:8124/feed-all.xml" rel="self" type="application/rss+xml"/>
 <item>
-<title>Shionogi拟斥资15.5亿美元收购F2G（2 篇报道）</title>
-<link>https://www.manufacturingchemist.com/shionogi-acquire-f2g-1-55bn-deal-olorofim-antifungal</link>
-<guid isPermaLink="true">https://www.manufacturingchemist.com/shionogi-acquire-f2g-1-55bn-deal-olorofim-antifungal</guid>
-<pubDate>Tue, 01 Dec 2026 12:16:00 +0000</pubDate>
-<description>首付款8亿美元。交易将纳入同类首创的在研口服抗真菌药olorofim，该药在侵袭性曲霉病Ⅲ期OASIS试验中达到非劣效性终点。</description>
-<category>industry_event</category>
-<source>manufacturingchemist</source>
-</item>
-<item>
-<title>再次提速：7个月拿下 siRNA 候选 晶泰 Kodexia™打造可复制的新药研发能力</title>
-<link>https://www.xtalpi.com/7%e4%b8%aa%e6%9c%88%e6%8b%bf%e4%b8%8b-sirna-%e5%80%99%e9%80%89-%e6%99%b6%e6%b3%b0-kodexia%e6%89%93%e9%80%a0%e5%8f%af%e5%a4%8d%e5%88%b6%e7%9a%84%e6%96%b0%e8%8d%af%e7%a0%94%e5%8f%91%e8%83%bd</link>
-<guid isPermaLink="true">https://www.xtalpi.com/7%e4%b8%aa%e6%9c%88%e6%8b%bf%e4%b8%8b-sirna-%e5%80%99%e9%80%89-%e6%99%b6%e6%b3%b0-kodexia%e6%89%93%e9%80%a0%e5%8f%af%e5%a4%8d%e5%88%b6%e7%9a%84%e6%96%b0%e8%8d%af%e7%a0%94%e5%8f%91%e8%83%bd</guid>
-<pubDate>Wed, 02 Dec 2026 06:10:46 +0000</pubDate>
-<description>近日，晶泰科技（2228.HK）宣布，其自主研发的 siRNA 药物开发平台 Kodexia™ 完成又一款临床前候选化合物（PCC）确认。自项目立项至 PCC 确认仅用 7 个月，较公司首个 siRNA 项目的 9 个月进一步缩短约 22%，较行业平均水平缩短约 50%。 这是Kodexia™在两个不同靶点上先后完成的第二次 PCC 交付，也标志着平台从单次</description>
-<category>research_paper</category>
-<source>xtalpi</source>
-</item>
-<item>
-<title>晶泰科技自研创新药KQTD-126提交中国IND申请</title>
-<link>https://www.xtalpi.com/%e6%99%b6%e6%b3%b0%e7%a7%91%e6%8a%80%e8%87%aa%e7%a0%94%e5%88%9b%e6%96%b0%e8%8d%afkqtd-126%e6%8f%90%e4%ba%a4%e4%b8%ad%e5%9b%bdind%e7%94%b3%e8%af%b7</link>
-<guid isPermaLink="true">https://www.xtalpi.com/%e6%99%b6%e6%b3%b0%e7%a7%91%e6%8a%80%e8%87%aa%e7%a0%94%e5%88%9b%e6%96%b0%e8%8d%afkqtd-126%e6%8f%90%e4%ba%a4%e4%b8%ad%e5%9b%bdind%e7%94%b3%e8%af%b7</guid>
-<pubDate>Thu, 03 Dec 2026 02:04:50 +0000</pubDate>
-<description>晶泰科技（2228.HK）近日宣布，其自主研发的肠道限制性高选择性 pan-TRK 抑制剂 KQTD-126，已向中国国家药品监督管理局（NMPA）提交新药临床试验（IND）申请。 此前，KQTD-126 已获得美国食品药品监督管理局（FDA）临床试验许可。随着本次中国 IND 提交，这款候选药物的临床开发在中美两地并行推进。 KQTD-126 主要面向肠易</description>
-<category>industry_event</category>
-<source>xtalpi</source>
-</item>
-<item>
-<title>提升卷曲乳杆菌的稳定性</title>
-<link>https://www.genengnews.com/topics/infectious-diseases/enhancing-the-stability-of-lactobacillus-crispatus-for-vaginal-probiotic-therapies</link>
-<guid isPermaLink="true">https://www.genengnews.com/topics/infectious-diseases/enhancing-the-stability-of-lactobacillus-crispatus-for-vaginal-probiotic-therapies</guid>
-<pubDate>Wed, 02 Dec 2026 20:20:23 +0000</pubDate>
-<description>研究人员开发出低成本、耐热配方，使有益阴道菌卷曲乳杆菌在极端温度下无需冷藏也能存活。</description>
-<category>research_paper</category>
-<source>gen</source>
-</item>
-<item>
-<title>超300亿元拿下AI制药史上最大融资，这家Biotech凭什么？ - ByDrug</title>
-<link>https://news.google.com/rss/articles/CBMifkFVX3lxTFBxQllRWUhiODVudk94TEpLRm5OaDJPQ1B2OVVOZnJ5MWZsU3hvTFFYRWhMNjhBNk5RVlFIVVh4X2h4eGFxZGRJQ1FENlJTRGNnZnJrTElybnEwWk1oNk5rS0NGY3hVOFVxejA3MWFKTVYxcFJGTDQza3c3WnAzUQ?oc=5</link>
-<guid isPermaLink="true">https://news.google.com/rss/articles/CBMifkFVX3lxTFBxQllRWUhiODVudk94TEpLRm5OaDJPQ1B2OVVOZnJ5MWZsU3hvTFFYRWhMNjhBNk5RVlFIVVh4X2h4eGFxZGRJQ1FENlJTRGNnZnJrTElybnEwWk1oNk5rS0NGY3hVOFVxejA3MWFKTVYxcFJGTDQza3c3WnAzUQ?oc=5</guid>
-<pubDate>Wed, 02 Dec 2026 09:47:00 +0000</pubDate>
-<description>超300亿元拿下AI制药史上最大融资，这家Biotech凭什么？ ByDrug</description>
-<category>industry_event</category>
-<source>gn_aidd_rd</source>
-</item>
-<item>
-<title>Bexicaserin在广泛DEE人群试验中取得成功</title>
-<link>https://pharmatimes.com/news/bexicaserin-succeeds-in-broad-dee-trial</link>
-<guid isPermaLink="true">https://pharmatimes.com/news/bexicaserin-succeeds-in-broad-dee-trial</guid>
-<pubDate>Tue, 01 Dec 2026 12:36:38 +0000</pubDate>
-<description>这项后期研究为Bexicaserin的监管申报计划提供了支持。</description>
-<category>research_paper</category>
-<source>pharmatimes</source>
-</item>
-<item>
-<title>Argenx公布empasiprubart治疗多灶性运动神经病的III期数据</title>
-<link>https://endpoints.news/argenx-reports-phase-3-empasiprubart-data-in-multifocal-motor-neuropathy</link>
-<guid isPermaLink="true">https://endpoints.news/argenx-reports-phase-3-empasiprubart-data-in-multifocal-motor-neuropathy</guid>
-<pubDate>Wed, 02 Dec 2026 11:20:29 +0000</pubDate>
-<description>Vyvgart生产商argenx的一款罕见神经系统疾病疗法在III期试验中取得成功，公司有望获批第二款药物。</description>
-<category>research_paper</category>
-<source>endpoints</source>
-</item>
-<item>
-<title>Lundbeck斥资数十亿美元收购的癫痫药取得试验进展</title>
-<link>https://www.biopharmadive.com/news/lundbeck-seizure-bexicaserin-dee-longboard-trial-ocean-results/876009</link>
-<guid isPermaLink="true">https://www.biopharmadive.com/news/lundbeck-seizure-bexicaserin-dee-longboard-trial-ocean-results/876009</guid>
-<pubDate>Tue, 01 Dec 2026 17:19:00 +0000</pubDate>
-<description>Longboard Pharmaceuticals开发的药物在减少发育性及癫痫性脑病患者每月发作次数方面显著优于安慰剂。</description>
-<category>research_paper</category>
-<source>biopharmadive</source>
-</item>
-<item>
-<title>中国细胞疗法提速背后的隐忧</title>
-<link>https://www.genengnews.com/topics/bioprocessing/chinas-cell-therapy-speed-has-a-catch</link>
-<guid isPermaLink="true">https://www.genengnews.com/topics/bioprocessing/chinas-cell-therapy-speed-has-a-catch</guid>
-<pubDate>Wed, 02 Dec 2026 17:00:40 +0000</pubDate>
-<description>中国可以加快细胞疗法首次人体试验，但过快启动可能增加后续生产难度。CTMC 首席执行官 Jason Bock 解释了场地转移和不完善检测方法等问题。</description>
-<category>opinion_analysis</category>
-<source>gen</source>
-</item>
-<item>
-<title>Lilly 与 Biolojic Design 开展最高逾 10 亿美元的多特异性抗体合作</title>
-<link>https://www.genengnews.com/topics/drug-discovery/lilly-biolojic-design-launch-up-to-1b-multi-specific-antibody-collaboration</link>
-<guid isPermaLink="true">https://www.genengnews.com/topics/drug-discovery/lilly-biolojic-design-launch-up-to-1b-multi-specific-antibody-collaboration</guid>
-<pubDate>Tue, 01 Dec 2026 20:47:29 +0000</pubDate>
-<description>双方将应用 Biolojic Design 的 AI 抗体平台，该平台旨在设计“多重抗体”，即采用标准格式的多特异性抗体。</description>
-<category>industry_event</category>
-<source>gen</source>
-</item>
-<item>
-<title>生物工艺搅拌桨的平均性能会掩盖局部热点</title>
-<link>https://www.genengnews.com/topics/bioprocessing/bioprocess-impeller-performance-averages-hide-hot-spots</link>
-<guid isPermaLink="true">https://www.genengnews.com/topics/bioprocessing/bioprocess-impeller-performance-averages-hide-hot-spots</guid>
-<pubDate>Wed, 02 Dec 2026 17:00:50 +0000</pubDate>
-<description>生物反应器放大影响搅拌桨性能，因此工程师应考虑搅拌桨类型、位置和配置。研究报告指出，最低平均剪切……</description>
-<category>research_paper</category>
-<source>gen</source>
-</item>
-<item>
-<title>CatalYm筹集1.53亿美元，竞逐癌症恶病质疗法市场</title>
-<link>https://endpoints.news/catalym-collects-153m-for-cancer-cachexia-competition-with-pfizer</link>
-<guid isPermaLink="true">https://endpoints.news/catalym-collects-153m-for-cancer-cachexia-competition-with-pfizer</guid>
-<pubDate>Wed, 02 Dec 2026 12:00:25 +0000</pubDate>
-<description>这家拥有70名员工的德国生物科技公司押注能在癌症恶病质领域与Pfizer竞争，并筹集1.408亿欧元（1.53亿美元）推进计划。</description>
-<category>industry_event</category>
-<source>endpoints</source>
-</item>
-<item>
-<title>Lundbeck收购Longboard研发的癫痫药物获三期试验成功</title>
-<link>https://endpoints.news/lundbeck-scores-phase-3-win-for-epilepsy-drug-from-longboard</link>
-<guid isPermaLink="true">https://endpoints.news/lundbeck-scores-phase-3-win-for-epilepsy-drug-from-longboard</guid>
-<pubDate>Tue, 01 Dec 2026 19:22:14 +0000</pubDate>
-<description>Lundbeck于2024年以26亿美元收购Longboard Pharmaceuticals，出价是最初报价的两倍。该药物周二在一组癫痫病症的三期试验中取得成功。</description>
-<category>research_paper</category>
-<source>endpoints</source>
-</item>
-<item>
-<title>小鼠多巴胺调节身体运动的机制或揭示帕金森病线索</title>
-<link>https://www.genengnews.com/topics/translational-medicine/how-dopamine-modulates-body-movement-in-mice-may-provide-insights-into-parkinsons</link>
-<guid isPermaLink="true">https://www.genengnews.com/topics/translational-medicine/how-dopamine-modulates-body-movement-in-mice-may-provide-insights-into-parkinsons</guid>
-<pubDate>Wed, 02 Dec 2026 20:59:04 +0000</pubDate>
-<description>小鼠研究发现，多巴胺可根据环境变化调节运动速度，为理解运动障碍提供线索。</description>
-<category>research_paper</category>
-<source>gen</source>
-</item>
-<item>
-<title>癌症专科公司CatalYm再获1.53亿美元融资</title>
-<link>https://www.biopharmadive.com/news/catalym-series-e-cancer-visugromab-cachexia/876063</link>
-<guid isPermaLink="true">https://www.biopharmadive.com/news/catalym-series-e-cancer-visugromab-cachexia/876063</guid>
-<pubDate>Wed, 02 Dec 2026 14:14:00 +0000</pubDate>
-<description>CatalYm押注其主力药物visugromab可增强检查点抑制剂及其他标准癌症疗法的效果，同时帮助应对脂肪和肌肉流失。</description>
-<category>industry_event</category>
-<source>biopharmadive</source>
-</item>
-<item>
-<title>STAT+：RSNA 2026聚焦放射学生成式AI</title>
-<link>https://www.statnews.com/2026/12/02/rsna-fda-generative-ai-radiology-liability-whole-body-mri-anxiety</link>
-<guid isPermaLink="true">https://www.statnews.com/2026/12/02/rsna-fda-generative-ai-radiology-liability-whole-body-mri-anxiety</guid>
-<pubDate>Wed, 02 Dec 2026 20:23:44 +0000</pubDate>
-<description>本期STAT《RSNA 30秒快讯》介绍FDA对生成式AI的做法、法律责任及全身MRI的最新情况。</description>
-<category>opinion_analysis</category>
-<source>stat</source>
-</item>
-<item>
-<title>整合与自动化是个体化药物生产商的关键</title>
-<link>https://www.genengnews.com/topics/bioprocessing/integration-and-automation-key-for-personalized-med-makers</link>
-<guid isPermaLink="true">https://www.genengnews.com/topics/bioprocessing/integration-and-automation-key-for-personalized-med-makers</guid>
-<pubDate>Wed, 02 Dec 2026 17:00:12 +0000</pubDate>
-<description>技术公司及 Moderna 合作伙伴 VERDOT 表示，小规模生产难以控制成本，自动化、整合单元操作和简化工艺有助于应对这一挑战。</description>
-<category>opinion_analysis</category>
-<source>gen</source>
-</item>
-<item>
-<title>2026年11月生物科技领域最大融资轮次</title>
-<link>https://www.labiotech.eu/in-depth/biotech-funding-rounds-november-2026</link>
-<guid isPermaLink="true">https://www.labiotech.eu/in-depth/biotech-funding-rounds-november-2026</guid>
-<pubDate>Wed, 02 Dec 2026 14:00:37 +0000</pubDate>
-<description>Isomorphic Labs、Kymera Therapeutics和Windward Bio拿下了当月生物科技领域规模最大的几轮融资。</description>
-<category>industry_event</category>
-<source>labiotech</source>
-</item>
-<item>
-<title>Alterome获1.4亿美元研发KRAS药物</title>
-<link>https://www.biopharmadive.com/news/alterome-kras-drugs-cancer-series-c-rasonque-revmed/876030</link>
-<guid isPermaLink="true">https://www.biopharmadive.com/news/alterome-kras-drugs-cancer-series-c-rasonque-revmed/876030</guid>
-<pubDate>Wed, 02 Dec 2026 12:00:00 +0000</pubDate>
-<description>这家生物科技公司正在研发一种药物，目标是比现有针对KRAS突变的抗癌药物更精准、疗效更广泛。</description>
-<category>industry_event</category>
-<source>biopharmadive</source>
-</item>
-<item>
-<title>STAT+：备受关注的CatalYm实验性抗癌药获1.53亿美元融资</title>
-<link>https://www.statnews.com/2026/12/02/catalym-visugromab-fundraising-cancer-drug-trials</link>
-<guid isPermaLink="true">https://www.statnews.com/2026/12/02/catalym-visugromab-fundraising-cancer-drug-trials</guid>
-<pubDate>Wed, 02 Dec 2026 12:00:00 +0000</pubDate>
-<description>生物科技公司CatalYm表示，已筹集约1.53亿美元新资金，用于推进其备受关注的实验性抗癌药物的新临床试验。</description>
-<category>industry_event</category>
-<source>stat</source>
-</item>
-<item>
-<title>J&amp;J口服药Icotyde有望用于克罗恩病</title>
-<link>https://www.biopharmadive.com/news/johnson-jnj-icotyde-crohns-disease-study-results/876034</link>
-<guid isPermaLink="true">https://www.biopharmadive.com/news/johnson-jnj-icotyde-crohns-disease-study-results/876034</guid>
-<pubDate>Tue, 01 Dec 2026 23:15:00 +0000</pubDate>
-<description>新研究显示，Icotyde治疗克罗恩病的疗效可能与注射用生物制剂相当。J&amp;J预计该药年销售额将超过100亿美元。</description>
-<category>research_paper</category>
-<source>biopharmadive</source>
-</item>
-<item>
-<title>基于DEXA数据的可解释骨质疏松分类：机器学习与模糊逻辑</title>
-<link>https://www.nature.com/articles/s41598-026-79133-6</link>
-<guid isPermaLink="true">https://www.nature.com/articles/s41598-026-79133-6</guid>
-<pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+<title>通过独特数学分析混合动力学与机器学习模型，预测聚合物体系中的药物释放速率</title>
+<link>https://www.nature.com/articles/s41598-026-81774-6</link>
+<guid isPermaLink="true">https://www.nature.com/articles/s41598-026-81774-6</guid>
+<pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
 <description></description>
 <category>research_paper</category>
 <source>nature_compbio</source>
 </item>
 <item>
-<title>基于NHANES数据的2型糖尿病风险分层比较</title>
-<link>https://www.nature.com/articles/s41598-026-69827-2</link>
-<guid isPermaLink="true">https://www.nature.com/articles/s41598-026-69827-2</guid>
-<pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+<title>全蛋白质组筛查发现Skp可抑制p53凝聚体由液态转为固态</title>
+<link>https://www.nature.com/articles/s41598-026-82289-w</link>
+<guid isPermaLink="true">https://www.nature.com/articles/s41598-026-82289-w</guid>
+<pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
 <description></description>
 <category>research_paper</category>
 <source>nature_compbio</source>
 </item>
 <item>
-<title>BRAINS：结合YOLOv8和三元组损失的盲文识别框架</title>
-<link>https://www.nature.com/articles/s41598-026-69815-6</link>
-<guid isPermaLink="true">https://www.nature.com/articles/s41598-026-69815-6</guid>
-<pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-<description></description>
-<category>research_paper</category>
-<source>nature_compbio</source>
-</item>
-<item>
-<title>聚乙二醇化聚乙烯亚胺包覆的载甲氨蝶呤介孔二氧化硅纳米载体肺部递送治疗肺癌</title>
-<link>https://www.nature.com/articles/s41598-026-76705-4</link>
-<guid isPermaLink="true">https://www.nature.com/articles/s41598-026-76705-4</guid>
-<pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-<description></description>
+<title>AKT信号状态影响前列腺细胞中ERG功能的调控</title>
+<link>https://www.nature.com/articles/s41388-026-04035-w</link>
+<guid isPermaLink="true">https://www.nature.com/articles/s41388-026-04035-w</guid>
+<pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+<description>前列腺细胞中的ERG功能受不同正反馈环路调控，具体环路取决于AKT信号状态。</description>
 <category>research_paper</category>
 <source>nature_drugdisc_aidd</source>
 </item>
 <item>
-<title>CDC主任称将发布恢复美国麻疹消除状态计划</title>
-<link>https://www.statnews.com/2026/12/02/cdc-director-measles-elimination-status-remarks</link>
-<guid isPermaLink="true">https://www.statnews.com/2026/12/02/cdc-director-measles-elimination-status-remarks</guid>
-<pubDate>Wed, 02 Dec 2026 22:59:42 +0000</pubDate>
-<description>CDC主任表示，该机构很快将发布旨在恢复美国麻疹消除状态的计划。</description>
-<category>industry_event</category>
-<source>stat</source>
-</item>
-<item>
-<title>Kennedy对超加工食品的定义终于公布</title>
-<link>https://www.statnews.com/2026/12/02/ultra-processed-food-definition-maha-movement-rfk-jr</link>
-<guid isPermaLink="true">https://www.statnews.com/2026/12/02/ultra-processed-food-definition-maha-movement-rfk-jr</guid>
-<pubDate>Wed, 02 Dec 2026 22:08:36 +0000</pubDate>
-<description>经历多次启动失败及食品业强烈反对后，Trump政府发布了联邦政府首个超加工食品定义。</description>
-<category>industry_event</category>
-<source>stat</source>
-</item>
-<item>
-<title>应用于超分辨率STED显微成像的基础模型（2 篇报道）</title>
-<link>https://www.nature.com/articles/s41592-026-03357-7</link>
-<guid isPermaLink="true">https://www.nature.com/articles/s41592-026-03357-7</guid>
-<pubDate>Wed, 02 Dec 2026 00:00:00 +0800</pubDate>
+<title>病理基础模型的真实场景泛化：基于中国多机构肺癌与结直肠癌大规模队列的基准研究</title>
+<link>https://www.nature.com/articles/s41598-026-83481-8</link>
+<guid isPermaLink="true">https://www.nature.com/articles/s41598-026-83481-8</guid>
+<pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
 <description></description>
 <category>research_paper</category>
-<source>nature_methods</source>
+<source>nature_compbio</source>
 </item>
 <item>
-<title>生命科学地产市场回暖的5个信号</title>
-<link>https://www.genengnews.com/topics/drug-discovery/5-signs-the-life-sciences-real-estate-market-is-starting-to-turn-the-corner</link>
-<guid isPermaLink="true">https://www.genengnews.com/topics/drug-discovery/5-signs-the-life-sciences-real-estate-market-is-starting-to-turn-the-corner</guid>
-<pubDate>Wed, 02 Dec 2026 20:35:33 +0000</pubDate>
-<description>截至第三季度末，全国13个主要生命科学集群的企业正在寻求约1330万平方英尺的实验室和研发空间，增幅接近2。</description>
-<category>opinion_analysis</category>
-<source>gen</source>
-</item>
-<item>
-<title>Jensen Huang加入GTC智能体安全小组</title>
-<link>https://blogs.nvidia.com/blog/jensen-huang-agent-safety-panel-gtc-dc</link>
-<guid isPermaLink="true">https://blogs.nvidia.com/blog/jensen-huang-agent-safety-panel-gtc-dc</guid>
-<pubDate>Wed, 02 Dec 2026 19:50:45 +0000</pubDate>
-<description>NVIDIA创始人兼CEO Jensen Huang周三在华盛顿特区GTC大会上表示，安全与能力并非此消彼长。</description>
-<category>opinion_analysis</category>
-<source>nvidia_genai</source>
-</item>
-<item>
-<title>STAT如何深入调查Epic Systems</title>
-<link>https://www.statnews.com/2026/12/02/stat-epic-systems-investigation-inside-look</link>
-<guid isPermaLink="true">https://www.statnews.com/2026/12/02/stat-epic-systems-investigation-inside-look</guid>
-<pubDate>Wed, 02 Dec 2026 18:00:34 +0000</pubDate>
-<description>STAT记者揭示了医疗行业最神秘且最具影响力的公司之一Epic Systems的内部运作方式，并介绍了调查过程。</description>
-<category>opinion_analysis</category>
+<title>世卫组织负责人称，刚果武装袭击致埃博拉救援物资运输人员死亡</title>
+<link>https://www.statnews.com/2026/12/06/ebola-congo-relief-supply-workers-killed-armed-attack</link>
+<guid isPermaLink="true">https://www.statnews.com/2026/12/06/ebola-congo-relief-supply-workers-killed-armed-attack</guid>
+<pubDate>Sun, 06 Dec 2026 18:46:57 +0000</pubDate>
+<description>世卫组织总干事周日表示，两名运送埃博拉应对物资的男子在刚果遭武装袭击身亡。</description>
+<category>industry_event</category>
 <source>stat</source>
 </item>
 <item>
-<title>STAT+：医疗行业存在AI编码膨胀问题，罚医生能解决吗？</title>
-<link>https://www.statnews.com/2026/12/02/will-penalizing-doctors-fix-healthcare-codemaxxing-problem-ai-prognosis</link>
-<guid isPermaLink="true">https://www.statnews.com/2026/12/02/will-penalizing-doctors-fix-healthcare-codemaxxing-problem-ai-prognosis</guid>
-<pubDate>Wed, 02 Dec 2026 15:00:10 +0000</pubDate>
-<description>本期STAT《AI Prognosis》关注AI导致的编码膨胀、ChatGPT带来的健康隐私意外，以及其他医疗AI新闻。</description>
-<category>opinion_analysis</category>
+<title>Luigi Mangione称自己“不是英雄”，并为杀害UnitedHealthcare首席执行官道歉</title>
+<link>https://www.statnews.com/2026/12/06/luigi-mangione-apologizes-for-killing-unitedhealthcare-ceo</link>
+<guid isPermaLink="true">https://www.statnews.com/2026/12/06/luigi-mangione-apologizes-for-killing-unitedhealthcare-ceo</guid>
+<pubDate>Sun, 06 Dec 2026 18:39:07 +0000</pubDate>
+<description>Luigi Mangione在法庭文件中为杀害UnitedHealthcare首席执行官Brian Thompson道歉，并称自己“不是英雄”。</description>
+<category>industry_event</category>
 <source>stat</source>
 </item>
 <item>
-<title>更正：FoMo：视觉觅食的统一理论</title>
-<link>https://journals.plos.org/ploscompbiol/article/asset?id=10.1371%2Fjournal.pcbi.1014996.XML</link>
-<guid isPermaLink="true">https://journals.plos.org/ploscompbiol/article/asset?id=10.1371%2Fjournal.pcbi.1014996.XML</guid>
-<pubDate>Wed, 02 Dec 2026 14:00:00 +0000</pubDate>
-<description>作者：Alasdair D. F. Clarke、Anna E. Hughes。</description>
+<title>利用蛋白质语言模型驱动的方法评估突变引起的蛋白质相互作用变化趋势</title>
+<link>https://www.nature.com/articles/s41467-026-80260-x</link>
+<guid isPermaLink="true">https://www.nature.com/articles/s41467-026-80260-x</guid>
+<pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+<description></description>
 <category>research_paper</category>
-<source>plos_compbiol</source>
+<source>nature_ml</source>
 </item>
 <item>
-<title>将回声定位建模为通过信息觅食主动获取信息</title>
-<link>https://journals.plos.org/ploscompbiol/article/asset?id=10.1371%2Fjournal.pcbi.1014983.XML</link>
-<guid isPermaLink="true">https://journals.plos.org/ploscompbiol/article/asset?id=10.1371%2Fjournal.pcbi.1014983.XML</guid>
-<pubDate>Wed, 02 Dec 2026 14:00:00 +0000</pubDate>
-<description>作者：Wu-Jung Lee、John R. Buck、Peter L. Tyack。回声定位是一种闭环主动感知方式，动物会选择移动方式以获取信息，也会……</description>
+<title>Oenocarpus bataua的抗糖尿病和抗氧化潜力</title>
+<link>https://www.nature.com/articles/s41538-026-01279-4</link>
+<guid isPermaLink="true">https://www.nature.com/articles/s41538-026-01279-4</guid>
+<pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+<description>通过代谢组学和计算机模拟研究Oenocarpus bataua的抗糖尿病和抗氧化潜力。</description>
 <category>research_paper</category>
-<source>plos_compbiol</source>
+<source>nature_drugdisc_aidd</source>
 </item>
 <item>
-<title>步行比可作为帕金森病步态神经运动控制指标</title>
-<link>https://journals.plos.org/digitalhealth/article/asset?id=10.1371%2Fjournal.pdig.0001844.XML</link>
-<guid isPermaLink="true">https://journals.plos.org/digitalhealth/article/asset?id=10.1371%2Fjournal.pdig.0001844.XML</guid>
-<pubDate>Wed, 02 Dec 2026 14:00:00 +0000</pubDate>
-<description>研究使用样本熵验证步行比评估帕金森病患者步态神经运动控制的有效性。</description>
+<title>ECFNet：结合质量感知混合路由与不确定性引导细化的增强型跨模态融合网络，用于RGB-D显著目标检测</title>
+<link>https://www.nature.com/articles/s41598-026-83174-2</link>
+<guid isPermaLink="true">https://www.nature.com/articles/s41598-026-83174-2</guid>
+<pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+<description></description>
 <category>research_paper</category>
-<source>plos_digitalhealth</source>
+<source>nature_compbio</source>
 </item>
 <item>
-<title>KRAS领域热度升温，Alterome筹备1.4亿美元C轮融资</title>
-<link>https://endpoints.news/alterome-lines-up-140m-series-c-as-kras-momentum-builds</link>
-<guid isPermaLink="true">https://endpoints.news/alterome-lines-up-140m-series-c-as-kras-momentum-builds</guid>
-<pubDate>Wed, 02 Dec 2026 12:00:17 +0000</pubDate>
-<description>Alterome Therapeutics受益于上月公布的1/1b期癌症数据，以及Revolution Medicines的里程碑进展带动的RAS和KRAS领域关注度。</description>
+<title>一种用于有限标注条件下超高分辨率医学图像分割的混合CNN-Transformer架构</title>
+<link>https://www.nature.com/articles/s41598-026-81040-9</link>
+<guid isPermaLink="true">https://www.nature.com/articles/s41598-026-81040-9</guid>
+<pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+<description></description>
+<category>research_paper</category>
+<source>nature_compbio</source>
+</item>
+<item>
+<title>潜在几何结构影响扩散式医学图像超分辨率的保真度</title>
+<link>https://www.nature.com/articles/s41598-026-82708-y</link>
+<guid isPermaLink="true">https://www.nature.com/articles/s41598-026-82708-y</guid>
+<pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+<description></description>
+<category>research_paper</category>
+<source>nature_compbio</source>
+</item>
+<item>
+<title>美国本土各县高致病性禽流感前瞻性月度风险模型</title>
+<link>https://www.nature.com/articles/s41598-026-83432-3</link>
+<guid isPermaLink="true">https://www.nature.com/articles/s41598-026-83432-3</guid>
+<pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+<description></description>
+<category>research_paper</category>
+<source>nature_compbio</source>
+</item>
+<item>
+<title>部分观测随机SIR疫情模型的贝叶斯与频率学派推断及其在塞拉利昂埃博拉疫情中的应用</title>
+<link>https://www.nature.com/articles/s41598-026-82112-6</link>
+<guid isPermaLink="true">https://www.nature.com/articles/s41598-026-82112-6</guid>
+<pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+<description></description>
+<category>research_paper</category>
+<source>nature_compbio</source>
+</item>
+<item>
+<title>不同溶剂制备的土耳其松球果提取物活性及成分分析</title>
+<link>https://www.nature.com/articles/s41598-026-83699-6</link>
+<guid isPermaLink="true">https://www.nature.com/articles/s41598-026-83699-6</guid>
+<pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+<description>研究土耳其松球果提取物的抗菌和抗氧化活性，并用LC–MS/MS分析甲醇提取物。</description>
+<category>research_paper</category>
+<source>nature_drugdisc_aidd</source>
+</item>
+<item>
+<title>模拟微重力下肠道菌群失调与机体功能变化的关联</title>
+<link>https://www.nature.com/articles/s41526-026-00675-0</link>
+<guid isPermaLink="true">https://www.nature.com/articles/s41526-026-00675-0</guid>
+<pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+<description>探讨肠道菌群失调与心血管及骨骼肌功能衰退和恢复在模拟微重力下的潜在关联。</description>
+<category>research_paper</category>
+<source>nature_drugdisc_aidd</source>
+</item>
+<item>
+<title>AlloyAgent：可审计的合金成分设计与原子模拟智能体</title>
+<link>https://pubmed.ncbi.nlm.nih.gov/43142318</link>
+<guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43142318</guid>
+<pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+<description>合金研究日益依赖数据驱动建模、成分优化和原子模拟，但这些流程分散在不同脚本、模型和结果文件中，给溯源与复现带来困难。</description>
+<category>research_paper</category>
+<source>pubmed_jcim</source>
+</item>
+<item>
+<title>通过计算机模拟研究槲皮素作为强效植物雌激素治疗多囊卵巢综合征的疗效</title>
+<link>https://www.nature.com/articles/s41598-026-82272-5</link>
+<guid isPermaLink="true">https://www.nature.com/articles/s41598-026-82272-5</guid>
+<pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+<description></description>
+<category>research_paper</category>
+<source>nature_compbio</source>
+</item>
+<item>
+<title>近万名患者揭示膝关节炎疼痛的有效疗法</title>
+<link>https://www.sciencedaily.com/releases/2026/12/261202040559.htm</link>
+<guid isPermaLink="true">https://www.sciencedaily.com/releases/2026/12/261202040559.htm</guid>
+<pubDate>Sat, 05 Dec 2026 17:50:11 +0000</pubDate>
+<description>一项纳入近万人的139项临床试验分析发现，膝关节支具、水疗和运动是最有希望的非药物膝骨关节炎治疗方法。</description>
+<category>research_paper</category>
+<source>sciencedaily_pharm</source>
+</item>
+<item>
+<title>利培酮与Salix mucronata的心脏安全性评估</title>
+<link>https://www.nature.com/articles/s41598-026-81662-z</link>
+<guid isPermaLink="true">https://www.nature.com/articles/s41598-026-81662-z</guid>
+<pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+<description>在氯胺酮诱导的Sprague–Dawley大鼠中评估利培酮和Salix mucronata的心脏安全性。</description>
+<category>research_paper</category>
+<source>nature_drugdisc_aidd</source>
+</item>
+<item>
+<title>关于创伤性脑损伤的五项事实</title>
+<link>https://pharmafile.com/features/five-facts-about-traumatic-brain-injury</link>
+<guid isPermaLink="true">https://pharmafile.com/features/five-facts-about-traumatic-brain-injury</guid>
+<pubDate>Sat, 05 Dec 2026 09:50:00 +0000</pubDate>
+<description>2021年全球估计新增创伤性脑损伤病例2080万例，约3790万人仍承受其影响。创伤性脑损伤是导致死亡和残疾的主要原因。</description>
+<category>tutorial_explainer</category>
+<source>pharmafile</source>
+</item>
+<item>
+<title>患者留存工作始于首次临床试验访视前</title>
+<link>https://pharmafile.com/features/patient-retention-starts-before-the-first-clinical-trial-visit</link>
+<guid isPermaLink="true">https://pharmafile.com/features/patient-retention-starts-before-the-first-clinical-trial-visit</guid>
+<pubDate>Sat, 05 Dec 2026 09:00:00 +0000</pubDate>
+<description>Suvoda礼宾服务副总裁Trish Maguire结合十年临床试验经验，通过Suvoda旗下Greenphire Travel统筹患者出行支持。</description>
+<category>opinion_analysis</category>
+<source>pharmafile</source>
+</item>
+<item>
+<title>Roche押注阿尔茨海默病；许可协议中的药品定价保护等</title>
+<link>https://endpoints.news/roches-big-alzheimers-bet-drug-pricing-protections-in-licensing-deals-and-more</link>
+<guid isPermaLink="true">https://endpoints.news/roches-big-alzheimers-bet-drug-pricing-protections-in-licensing-deals-and-more</guid>
+<pubDate>Sat, 05 Dec 2026 11:00:43 +0000</pubDate>
+<description>欢迎阅读新一期《Endpoints Weekly》！希望你的感恩节假期轻松愉快，正是你所需要的。也祝庆祝光明节的读者节日快乐。</description>
 <category>industry_event</category>
 <source>endpoints</source>
 </item>
 <item>
-<title>Enterprise Therapeutics囊性纤维化药物获欧盟孤儿药资格</title>
-<link>https://pharmafile.com/news/enterprise-therapeutics-wins-eu-orphan-designation-for-cystic-fibrosis-drug</link>
-<guid isPermaLink="true">https://pharmafile.com/news/enterprise-therapeutics-wins-eu-orphan-designation-for-cystic-fibrosis-drug</guid>
-<pubDate>Tue, 01 Dec 2026 09:00:00 +0000</pubDate>
-<description>Enterprise Therapeutics用于治疗囊性纤维化的在研药物ETD001获得欧盟孤儿药资格。</description>
-<category>industry_event</category>
+<title>跨知识语境的人工智能癌症药物再利用</title>
+<link>https://pubmed.ncbi.nlm.nih.gov/43142449</link>
+<guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43142449</guid>
+<pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+<description>癌症药物再利用可降低成本并加快肿瘤药物发现，但癌症的复杂性和异质性超出传统计算与实验方法的能力。人工智能（AI）</description>
+<category>other</category>
+<source>pubmed_jcim</source>
+</item>
+<item>
+<title>百岁老人共有一种意想不到的肠道细菌特征</title>
+<link>https://www.sciencedaily.com/releases/2026/12/261202080902.htm</link>
+<guid isPermaLink="true">https://www.sciencedaily.com/releases/2026/12/261202080902.htm</guid>
+<pubDate>Sat, 05 Dec 2026 20:51:29 +0000</pubDate>
+<description>科学家发现，与人类超长寿相关的肠道细菌具有潜在保护作用。利用工程化细菌增强这种活性后，改善了 m</description>
+<category>research_paper</category>
+<source>sciencedaily_pharm</source>
+</item>
+<item>
+<title>筛选出潜在双靶点天然产物以对抗铜绿假单胞菌</title>
+<link>https://www.nature.com/articles/s41598-026-83231-w</link>
+<guid isPermaLink="true">https://www.nature.com/articles/s41598-026-83231-w</guid>
+<pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+<description>虚拟筛选结合分子动力学，发现一种潜在靶向LasR和PqsR的天然产物。</description>
+<category>research_paper</category>
+<source>nature_drugdisc_aidd</source>
+</item>
+<item>
+<title>利用深度集成挖掘人类抗菌加密肽，用于抗感染治疗</title>
+<link>https://www.nature.com/articles/s42003-026-11508-x</link>
+<guid isPermaLink="true">https://www.nature.com/articles/s42003-026-11508-x</guid>
+<pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+<description></description>
+<category>other</category>
+<source>nature_drugdisc_aidd</source>
+</item>
+<item>
+<title>创新如何应对TBI继发性损伤这一隐性风险</title>
+<link>https://pharmafile.com/features/how-innovation-is-tackling-the-hidden-risk-of-secondary-damage-from-tbi</link>
+<guid isPermaLink="true">https://pharmafile.com/features/how-innovation-is-tackling-the-hidden-risk-of-secondary-damage-from-tbi</guid>
+<pubDate>Sat, 05 Dec 2026 10:04:00 +0000</pubDate>
+<description>作者：Fiona Schaefer。英国1至40岁人群中，头部损伤是死亡和残疾最常见的原因；令人意外的是，20%</description>
+<category>tutorial_explainer</category>
 <source>pharmafile</source>
-</item>
-<item>
-<title>两党议员反对削减Medicare医生报酬</title>
-<link>https://www.statnews.com/2026/12/02/health-news-bipartisan-lawmakers-oppose-medicare-pay-cut-for-doctors</link>
-<guid isPermaLink="true">https://www.statnews.com/2026/12/02/health-news-bipartisan-lawmakers-oppose-medicare-pay-cut-for-doctors</guid>
-<pubDate>Wed, 02 Dec 2026 12:55:43 +0000</pubDate>
-<description>据STAT查阅的一封信函草案，一批两党参议员正推动阻止原定实施的Medicare医生报酬削减。</description>
-<category>industry_event</category>
-<source>stat</source>
-</item>
-<item>
-<title>STAT+：Shaq的公司如何搭上价值1600万美元的Medicaid合同</title>
-<link>https://www.statnews.com/2026/12/02/how-states-use-piggyback-contracts-medicaid-work-rules</link>
-<guid isPermaLink="true">https://www.statnews.com/2026/12/02/how-states-use-piggyback-contracts-medicaid-work-rules</guid>
-<pubDate>Wed, 02 Dec 2026 09:30:00 +0000</pubDate>
-<description>各州为加快开发Medicaid新合规系统，绕过常规招标流程，采用跟随式合同。</description>
-<category>industry_event</category>
-<source>stat</source>
-</item>
-<item>
-<title>观点：医疗AI基准测试一团乱象，亟待改变</title>
-<link>https://www.statnews.com/2026/12/02/medical-ai-benchmarks-taxonomy-stanford-medhelm-consortium</link>
-<guid isPermaLink="true">https://www.statnews.com/2026/12/02/medical-ai-benchmarks-taxonomy-stanford-medhelm-consortium</guid>
-<pubDate>Wed, 02 Dec 2026 09:30:00 +0000</pubDate>
-<description>Simar Bajaj和Nigam Shah写道：“缺乏明确标准，医疗AI领域充斥着庞杂且不连贯的评分体系。”</description>
-<category>opinion_analysis</category>
-<source>stat</source>
-</item>
-<item>
-<title>观点：白宫在改革美国科学体系上做对了什么</title>
-<link>https://www.statnews.com/2026/12/02/white-house-science-report-training-scientists-phds-incentives</link>
-<guid isPermaLink="true">https://www.statnews.com/2026/12/02/white-house-science-report-training-scientists-phds-incentives</guid>
-<pubDate>Wed, 02 Dec 2026 09:30:00 +0000</pubDate>
-<description>三位博士写道：“我们没有被赋予重塑科学体系的权力，而是被教导要忍受它。”</description>
-<category>opinion_analysis</category>
-<source>stat</source>
-</item>
-<item>
-<title>收紧疫苗豁免是应对麻疹激增的明智之举，还是会引发反弹？</title>
-<link>https://www.statnews.com/2026/12/02/measles-elimination-status-school-vaccine-exemptions</link>
-<guid isPermaLink="true">https://www.statnews.com/2026/12/02/measles-elimination-status-school-vaccine-exemptions</guid>
-<pubDate>Wed, 02 Dec 2026 09:30:00 +0000</pubDate>
-<description>推动更严格的疫苗接种要求可能加深不信任，并为反疫苗运动提供招募机会。</description>
-<category>opinion_analysis</category>
-<source>stat</source>
-</item>
-<item>
-<title>ProtoSynNet：基于LLM增强的原型元学习预测数据稀缺细胞系的药物协同</title>
-<link>https://pubmed.ncbi.nlm.nih.gov/43123747</link>
-<guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43123747</guid>
-<pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-<description>联合用药可降低个体化肿瘤治疗中的耐药性和毒性。现有预测方法多依赖大型数据集，泛化能力有限。</description>
-<category>research_paper</category>
-<source>pubmed_aidd_llm</source>
-</item>
-<item>
-<title>AIBC2027预告｜人工智能与生物医药生态大会（第七届）将于2027年6月在上海举办！ - 智源社区</title>
-<link>https://news.google.com/rss/articles/CBMiSEFVX3lxTE1EMkJibEtkTUVXRWRrbDJLd0Jiel9DYTh5aWNvRW5XVXo1ak51TlNfWjVycVZRSjNaSk1ZZWZHTFY0RzljVmh3dg?oc=5</link>
-<guid isPermaLink="true">https://news.google.com/rss/articles/CBMiSEFVX3lxTE1EMkJibEtkTUVXRWRrbDJLd0Jiel9DYTh5aWNvRW5XVXo1ak51TlNfWjVycVZRSjNaSk1ZZWZHTFY0RzljVmh3dg?oc=5</guid>
-<pubDate>Thu, 03 Dec 2026 04:30:00 +0000</pubDate>
-<description>AIBC2027预告｜人工智能与生物医药生态大会（第七届）将于2027年6月在上海举办！ 智源社区</description>
-<category>industry_event</category>
-<source>gn_aidd_rd</source>
-</item>
-<item>
-<title>英矽智能CEO亲身上阵参加AI设计止痛药人体试验！ - 中国医药创新促进会</title>
-<link>https://news.google.com/rss/articles/CBMiekFVX3lxTE1FV1gtODdBT3E2SEpWOXVBZklFTDdLcjJCSGF6YkZxaUNlN0gxdmIzYW9NaVB6VDFHa0s1a2pRVWFZdmhpQTFJQi1ab0tIMFlpZ2lrR1lZNzk1MVNobGxVeVprRjFhRU9IMF9jdGNYcDlWMHhkZWI2RGZR?oc=5</link>
-<guid isPermaLink="true">https://news.google.com/rss/articles/CBMiekFVX3lxTE1FV1gtODdBT3E2SEpWOXVBZklFTDdLcjJCSGF6YkZxaUNlN0gxdmIzYW9NaVB6VDFHa0s1a2pRVWFZdmhpQTFJQi1ab0tIMFlpZ2lrR1lZNzk1MVNobGxVeVprRjFhRU9IMF9jdGNYcDlWMHhkZWI2RGZR?oc=5</guid>
-<pubDate>Wed, 02 Dec 2026 19:10:26 +0000</pubDate>
-<description>英矽智能CEO亲身上阵参加AI设计止痛药人体试验！ 中国医药创新促进会</description>
-<category>industry_event</category>
-<source>gn_aidd_discover</source>
-</item>
-<item>
-<title>Argenx 凭借新数据开辟第二大药物业务</title>
-<link>https://www.biopharmadive.com/news/argenx-empasiprubart-multifocal-motor-neuropathy-study-results/876123</link>
-<guid isPermaLink="true">https://www.biopharmadive.com/news/argenx-empasiprubart-multifocal-motor-neuropathy-study-results/876123</guid>
-<pubDate>Wed, 02 Dec 2026 15:42:00 +0000</pubDate>
-<description>三期试验结果超出华尔街预期，显示 Argenx 的疗法 empasiprubart 有望成为一种罕见肌肉衰弱疾病的新治疗标准。</description>
-<category>research_paper</category>
-<source>biopharmadive</source>
-</item>
-<item>
-<title>接触意味着什么？有限接触时间如何改变网络中的疫情</title>
-<link>https://arxiv.org/abs/2612.00120</link>
-<guid isPermaLink="true">https://arxiv.org/abs/2612.00120</guid>
-<pubDate>Wed, 02 Dec 2026 05:00:00 +0000</pubDate>
-<description>网络疫情模型通常假设总接触时间与节点度成正比。研究者分析社交和性接触数据，发现……</description>
-<category>research_paper</category>
-<source>arxiv_qbio</source>
-</item>
-<item>
-<title>PathoInvariant-PD：机制引导的域不变学习，用于血液转录组早期检测帕金森病</title>
-<link>https://arxiv.org/abs/2612.00417</link>
-<guid isPermaLink="true">https://arxiv.org/abs/2612.00417</guid>
-<pubDate>Wed, 02 Dec 2026 05:00:00 +0000</pubDate>
-<description>帕金森病的血液基因表达特征很少能在不同实验室中复现，原因包括效应较小、批次差异……</description>
-<category>research_paper</category>
-<source>arxiv_qbio</source>
-</item>
-<item>
-<title>识别预测性认知地图中的方向与时间加权</title>
-<link>https://arxiv.org/abs/2612.00566</link>
-<guid isPermaLink="true">https://arxiv.org/abs/2612.00566</guid>
-<pubDate>Wed, 02 Dec 2026 05:00:00 +0000</pubDate>
-<description>后继表示（SR）通过对未来状态的折扣占据情况来描述当前状态。对神经数据的解读……</description>
-<category>research_paper</category>
-<source>arxiv_qbio</source>
-</item>
-<item>
-<title>1,135人中，HAP成分的屏状核身份定义分子模板与个体MRI脑连接组相吻合</title>
-<link>https://arxiv.org/abs/2612.00570</link>
-<guid isPermaLink="true">https://arxiv.org/abs/2612.00570</guid>
-<pubDate>Wed, 02 Dec 2026 05:00:00 +0000</pubDate>
-<description>识别与人类脑连接相关的分子过程，有助于将宏观影像表型与作用机制联系起来……</description>
-<category>research_paper</category>
-<source>arxiv_qbio</source>
 </item>
 </channel>
 </rss>

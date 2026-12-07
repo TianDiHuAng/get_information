@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Z-Bit · tutorial_explainer</title>
+<link>http://10.4.2.231:8124/</link>
+<description>按结构化分类过滤：tutorial_explainer</description>
+<language>zh-CN</language>
+<lastBuildDate>Mon, 07 Dec 2026 04:22:16 +0000</lastBuildDate>
+<atom:link href="http://10.4.2.231:8124/feed/category/tutorial_explainer.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>自动向 SEO 目录提交网页</title>
+<link>https://agentusecases.ai/use-case/submit-a-web-page-to-seo-directories-automatically</link>
+<guid isPermaLink="true">https://agentusecases.ai/use-case/submit-a-web-page-to-seo-directories-automatically</guid>
+<pubDate>Sun, 06 Dec 2026 09:00:00 +0000</pubDate>
+<description>测试人员用 ChatGPT Agent 筛选目录、通过验证码并填写表单提交网页，耗时约一小时，生成了 Excel 和 Google Sheets 链接清单。</description>
+<category>tutorial_explainer</category>
+<source>agentcases</source>
+</item>
+</channel>
+</rss>

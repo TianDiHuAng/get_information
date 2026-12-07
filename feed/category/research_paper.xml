@@ -5,25 +5,16 @@
 <link>http://10.4.2.231:8124/</link>
 <description>按结构化分类过滤：research_paper</description>
 <language>zh-CN</language>
-<lastBuildDate>Thu, 03 Dec 2026 04:52:46 +0000</lastBuildDate>
+<lastBuildDate>Mon, 07 Dec 2026 04:22:16 +0000</lastBuildDate>
 <atom:link href="http://10.4.2.231:8124/feed/category/research_paper.xml" rel="self" type="application/rss+xml"/>
 <item>
-<title>Neso 通过强化学习高效赋予大语言模型机器人操作能力</title>
-<link>https://huggingface.co/papers/2612.02557</link>
-<guid isPermaLink="true">https://huggingface.co/papers/2612.02557</guid>
-<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-<description>Neso 是开放权重的机器人操作智能体系列，有 40 亿和 270 亿参数两个版本，均可根据任务指令和视觉观测直接发出末端执行器指令，执行闭环操作。</description>
+<title>自主智能体通向不可逆失控的路径</title>
+<link>https://www.cnas.org/publications/reports/sovereign-agents</link>
+<guid isPermaLink="true">https://www.cnas.org/publications/reports/sovereign-agents</guid>
+<pubDate>Mon, 07 Dec 2026 03:10:45 +0000</pubDate>
+<description>11 条评论</description>
 <category>research_paper</category>
-<source>hf_papers</source>
-</item>
-<item>
-<title>Beers 让预训练视觉语言模型实现像素空间生成</title>
-<link>https://huggingface.co/papers/2612.03216</link>
-<guid isPermaLink="true">https://huggingface.co/papers/2612.03216</guid>
-<pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-<description>Beers 是端到端统一多模态模型，保留预训练视觉语言模型的视觉编码器和语言骨干网络，让理解、生成和编辑任务共享计算。</description>
-<category>research_paper</category>
-<source>hf_papers</source>
+<source>hackernews</source>
 </item>
 </channel>
 </rss>

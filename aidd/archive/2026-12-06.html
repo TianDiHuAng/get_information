@@ -1,0 +1,1305 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Z-Bit · 2026-12-06T09:27</title>
+<meta property="og:type" content="website">
+<meta property="og:title" content="Z-Bit · 2026-12-06">
+<meta property="og:description" content="利用深度集成挖掘人类抗菌加密肽，用于抗感染治疗">
+<meta property="og:image" content="http://10.4.2.231:8124/og.png">
+<meta property="og:url" content="http://10.4.2.231:8124/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Z-Bit · 2026-12-06">
+<meta name="twitter:image" content="http://10.4.2.231:8124/og.png">
+<link rel="alternate" type="application/rss+xml" title="Z-Bit · 今日要闻" href="/get_information/aidd/feed.xml">
+<link rel="alternate" type="application/rss+xml" title="Z-Bit · 全部动态" href="/get_information/aidd/feed-all.xml">
+<link rel="alternate" type="application/json" title="结构化数据" href="/get_information/aidd/api/v1/latest.json">
+<style>
+  :root { color-scheme: dark; }
+  /* 全站导航条：与 collector/site.py 生成的页面保持一致 */
+  .nav { display:flex; flex-wrap:wrap; gap:14px; align-items:center;
+          padding:11px 20px; border-bottom:1px solid #1f2a37;
+          background:#0d131bf2; position:sticky; top:0; z-index:10; }
+  .nav .brand { font-weight:700; color:#e6edf3; margin-right:8px; }
+  .nav a { font-size:13px; color:#9fb0c0; text-decoration:none; }
+  .nav a:hover { color:#7dd3fc; }
+  .nav a.on { color:#7dd3fc; font-weight:600; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:#0b0f14; color:#e6edf3;
+         font:15px/1.6 -apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif; }
+  .wrap { max-width:1180px; margin:0 auto; padding:40px 20px 80px; }
+  header h1 { font-size:30px; margin:0 0 6px; letter-spacing:-.5px; }
+  header .sub { color:#8b98a5; font-size:13px; }
+  .stats { display:flex; gap:26px; margin:24px 0 8px; flex-wrap:wrap; }
+  .stat b { display:block; font-size:24px; font-weight:650; }
+  .stat span { color:#8b98a5; font-size:12px; }
+  .coverage { display:flex; gap:8px; flex-wrap:wrap; margin:18px 0 26px; }
+  .charts { display:grid; grid-template-columns:repeat(auto-fit,minmax(255px,1fr)); gap:14px;
+             margin:26px 0 22px; }
+  .panel { background:#0f151d; border:1px solid #1a2331; border-radius:12px; padding:14px 16px 10px; }
+  .panel h2 { font-size:13px; color:#7d8b99; font-weight:600; letter-spacing:.08em; margin:0 0 6px; }
+  .panel svg { display:block; width:100%; height:auto; }
+  .panel svg text { font-family:inherit; }
+  .lmx { margin:0 0 22px; }
+  .lmx table { width:100%; border-collapse:collapse; font-size:13px; }
+  .lmx th { text-align:left; color:#5f6b78; font-weight:500; font-size:11px;
+             padding:4px 10px; border-bottom:1px solid #1a2331; }
+  .lmx th.s { text-align:right; }
+  .lmx td { padding:7px 10px; border-bottom:1px solid #141d29; }
+  .lmx td.r { color:#8b98a5; width:60px; font-variant-numeric:tabular-nums; }
+  .lmx td.c { width:70px; font-variant-numeric:tabular-nums; }
+  .lmx td.m { font-weight:600; }
+  .lmx td.o { color:#8b98a5; }
+  .lmx td.s { color:#e6edf3; font-variant-numeric:tabular-nums; text-align:right; width:90px; }
+  .chip { font-size:12px; padding:5px 10px; border-radius:999px; border:1px solid #1f2937;
+           background:#111823; color:#9aa7b4; display:inline-flex; gap:6px; align-items:center; }
+  .chip b { font-weight:500; color:#5f6b78; font-size:11px; }
+  .chip.on { border-color:#1d4d3a; background:#0d1f19; color:#a7f3d0; }
+  .chip.on b { color:#34d399; }
+  .chip.off { opacity:.55; }
+  .filters { display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px; }
+  .f { cursor:pointer; border:1px solid #1f2937; background:#0f151d; color:#9aa7b4;
+        padding:6px 14px; border-radius:8px; font-size:13px; }
+  .f:hover { border-color:#374151; color:#e6edf3; }
+  .f.active { background:#e6edf3; color:#0b0f14; border-color:#e6edf3; font-weight:600; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(340px,1fr)); gap:14px; }
+  .zone { margin-bottom:8px; }
+  .zone h2 { font-size:17px; margin:30px 0 2px; display:flex; align-items:baseline; gap:10px; }
+  .zone h2 span { font-size:12px; color:#6b7785; font-weight:400; }
+  .zone-sub { margin:0 0 14px; color:#5f6b78; font-size:12px; }
+  .card { position:relative; display:flex; background:#0f151d; border:1px solid #1a2331;
+           border-radius:12px; overflow:hidden; text-decoration:none; color:inherit;
+           transition:border-color .15s, transform .15s; }
+  .card:hover { border-color:#2f3d50; transform:translateY(-2px); }
+  .bar { width:3px; flex:0 0 3px; }
+  .body { padding:14px 16px; display:flex; flex-direction:column; gap:8px; min-width:0; }
+  .meta { display:flex; gap:8px; align-items:center; flex-wrap:wrap; font-size:11px; }
+  .badge { border:1px solid; padding:1px 7px; border-radius:6px; }  .tag { color:#6b7785; }
+  .time { margin-left:auto; color:#6b7785; }
+  h3 { margin:0; font-size:15px; line-height:1.45; font-weight:600; }
+  p { margin:0; color:#8b98a5; font-size:12.5px; display:-webkit-box; -webkit-line-clamp:2;
+       -webkit-box-orient:vertical; overflow:hidden; }
+  .foot { display:flex; gap:12px; align-items:center; font-size:11px; color:#6b7785; margin-top:auto; }
+  .score { margin-left:auto; }
+  /* 反馈按钮：点一下就记，不用登录也不用刷新 */
+  .fb { cursor:pointer; opacity:.35; font-size:13px; line-height:1; padding:2px 4px; border-radius:5px;
+         user-select:none; transition:opacity .15s, background .15s; }
+  .fb:hover { opacity:.9; background:#ffffff14; }
+  .fb.on { opacity:1; background:#22c55e26; }
+  .hero { background:linear-gradient(135deg,#101a26,#0d141d); border:1px solid #1d2a3a;
+           border-radius:14px; padding:6px 18px; margin-bottom:22px; }
+  .hero h2 { font-size:13px; color:#7d8b99; font-weight:600; letter-spacing:.08em; margin:14px 0 6px; }
+  .hero-item { display:flex; gap:12px; align-items:baseline; padding:9px 0; text-decoration:none;
+                color:inherit; border-bottom:1px solid #16202c; }
+  .hero-item:last-child { border-bottom:0; }
+  .hero-item:hover .ht { color:#7dd3fc; }
+  .num { color:#3b4b5e; font-variant-numeric:tabular-nums; font-size:12px; }
+  .ht { font-size:14.5px; font-weight:600; flex:1; }
+  .hs { color:#5f6b78; font-size:11px; white-space:nowrap; }
+  .chip.bad { border-color:#5c1f1f; background:#1d0f0f; color:#fca5a5; }
+  .chip.bad b { color:#ef4444; }
+  .chip.warn { border-color:#5c441f; background:#1d160f; color:#fcd34d; }
+  .chip.warn b { color:#f59e0b; }
+  footer { margin-top:40px; color:#4b5563; font-size:12px; }
+  @media (max-width:520px) { .grid { grid-template-columns:1fr; } }
+</style>
+<style>
+:root{color-scheme:light;
+ --bg:#faf9f6;--bg-sunk:#f3f3ef;--bg-muted:#e9ede9;--well:#f3f3ef;
+ --surface:#fff;--surface-2:#fdfdfb;--raised:#fff;--sidebar:#fdfdfb;--daybar:#f0f2ee;
+ --ink:#202a30;--ink-2:#303c42;--ink-3:#59656b;--ink-4:#657176;
+ --line:#dfe4e1;--line-strong:#d1d9d5;--line-soft:#e9ede9;
+ --accent:#176b75;--accent-ink:#145f68;--accent-soft:rgba(23,107,117,.08);
+ --accent-softer:rgba(23,107,117,.05);--note:#526f72;--hot:#b3402a;--hot-soft:rgba(179,64,42,.08);
+ --ok:#2f7d5c;--rank-1:#b3402a;--rank-2:#a3642f;--rank-3:#96702e;--rank-rest:#6b7684;
+ --r-mark:5px;--r-control:8px;--r-tile:10px;--r-card:12px;--r-panel:14px;
+ --font-sans:system-ui,-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+ --font-mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+[data-theme="dark"]{color-scheme:dark;
+ --bg:#13191c;--bg-sunk:#182024;--bg-muted:#202a2f;--well:rgba(32,42,47,.6);
+ --surface:#1a2226;--surface-2:#1d272b;--raised:#202a2f;--sidebar:#161e21;--daybar:#182024;
+ --ink:#e7eceb;--ink-2:#d2dada;--ink-3:#a5b0b3;--ink-4:#89979d;
+ --line:rgba(255,255,255,.08);--line-strong:rgba(255,255,255,.12);--line-soft:rgba(255,255,255,.06);
+ --accent:#12ccd8;--accent-ink:#2ce2e8;--accent-soft:rgba(18,204,216,.12);
+ --accent-softer:rgba(18,204,216,.06);--note:#8fb8a8;--hot:#d86a52;--hot-soft:rgba(216,106,82,.12);
+ --ok:#5fc79a;--rank-1:#d86a52;--rank-2:#d18a5e;--rank-3:#d3b26a;--rank-rest:#7b869a}
+body{background:var(--bg) !important;color:var(--ink) !important;
+     font-family:var(--font-sans) !important;
+     /* 老页面没有 .shell 外壳：让 body 自己充当 flex 容器，侧栏和内容并排 */
+     display:flex !important;min-height:100dvh}
+.wrap{flex:1;min-width:0;max-width:max(1200px,calc(270dvh - 236px)) !important;
+      margin:0 auto !important;padding:0 0 72px !important}
+@media(min-width:700px){.wrap{padding:24px 20px 72px !important}}
+@media(min-width:941px){.wrap{padding:24px 28px 72px !important}}
+h1,h2,h3{color:var(--ink) !important;font-family:var(--font-sans) !important}
+a{color:var(--accent) !important}
+.card,.tile{background:var(--surface) !important;border-color:var(--line) !important;
+            color:var(--ink) !important}
+.muted,.sub,.k,.h,.bn,.bl{color:var(--ink-3) !important}
+footer{color:var(--ink-4) !important}
+table th{color:var(--ink-4) !important;border-color:var(--line) !important}
+table td{border-color:var(--line-soft) !important}
+</style>
+</head>
+<body>
+<aside class="side"><a class="brand" href="@@ROOT@@/" aria-label="Z-Bit AIDD 首页"><img class="brand-mark" src="@@ROOT@@/get_information/aidd/logo-mark.png" alt="Z-Bit AIDD"><img class="brand-full brand-light" src="@@ROOT@@/get_information/aidd/logo-text-aidd.png" alt="Z-Bit AIDD"><img class="brand-full brand-dark" src="@@ROOT@@/get_information/aidd/logo-text-aidd-dark.png" alt="Z-Bit AIDD"></a><div class="grp"><div class="sec-title">内容</div><a class="item on" href="/get_information/aidd/"><span class="ico"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4.5 13.5H11l-1 8.5 8.5-11.5H12l1-8.5Z"/></svg></span><span class="lbl">精选</span></a><a class="item" href="/get_information/aidd/all.html"><span class="ico"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></svg></span><span class="lbl">全部动态</span></a><a class="item" href="/get_information/aidd/hot.html"><span class="ico"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2c1 4-2 5-2 8a2 2 0 0 0 4 0c0-1-.5-2-.5-2S17 11 17 15a5 5 0 0 1-10 0c0-5 5-6 5-13Z"/></svg></span><span class="lbl">热点榜</span></a><a class="item" href="/get_information/aidd/daily.html"><span class="ico"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6M9 13h6M9 17h4"/></svg></span><span class="lbl">日报</span></a><a class="item" href="/get_information/aidd/topics.html"><span class="ico"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg></span><span class="lbl">主题</span></a><a class="item" href="/get_information/aidd/starred.html"><span class="ico"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21 12 16 5 21V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2Z"/></svg></span><span class="lbl">收藏</span></a></div><div class="grp"><div class="sec-title">模型</div><a class="item" href="/get_information/aidd/monthly.html"><span class="ico"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6M9 13h6M9 17h4"/></svg></span><span class="lbl">月报</span></a><a class="item" href="/get_information/aidd/timeline.html"><span class="ico"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><span class="lbl">时间线</span></a><a class="item" href="/get_information/aidd/leaderboard.html"><span class="ico"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="M7 15l4-5 3 3 5-7"/></svg></span><span class="lbl">模型榜</span></a></div><div class="grp"><div class="sec-title">更多</div><a class="item" href="/get_information/aidd/agent.html"><span class="ico"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22v-5"/><path d="M9 8V2M15 8V2"/><path d="M6 8h12v3a6 6 0 0 1-12 0Z"/></svg></span><span class="lbl">Agent 接入</span></a><a class="item" href="/get_information/aidd/about.html"><span class="ico"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 5.6a5 5 0 0 0-7.1 0L12 7.3l-1.7-1.7a5 5 0 1 0-7.1 7.1L12 21.5l8.8-8.8a5 5 0 0 0 0-7.1Z"/></svg></span><span class="lbl">关于</span></a><a class="item" href="/get_information/aidd/changelog.html"><span class="ico"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/><path d="M12 8v5l4 2"/></svg></span><span class="lbl">更新日志</span></a><a class="item" href="/get_information/aidd/feedback.html"><span class="ico"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H8l-5 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2Z"/></svg></span><span class="lbl">反馈</span></a><a class="item" href="/get_information/aidd/board.html"><span class="ico"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg></span><span class="lbl">运行看板</span></a><a class="item" href="/get_information/aidd/about.html"><span class="ico"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg></span><span class="lbl">说明</span></a></div><div class="foot"><a class="gh" href="https://github.com/TianDiHuAng/get_information" target="_blank" rel="noopener"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg> GitHub 开源</a><button class="themebtn" type="button" id="themebtn">◐ 跟随系统</button></div></aside><div class="bnav"><a href="/get_information/aidd/" class="on"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4.5 13.5H11l-1 8.5 8.5-11.5H12l1-8.5Z"/></svg>精选</a><a href="/get_information/aidd/hot.html"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2c1 4-2 5-2 8a2 2 0 0 0 4 0c0-1-.5-2-.5-2S17 11 17 15a5 5 0 0 1-10 0c0-5 5-6 5-13Z"/></svg>热点</a><a href="/get_information/aidd/daily.html"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6M9 13h6M9 17h4"/></svg>日报</a><a href="/get_information/aidd/more.html"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21v-1a7 7 0 0 1 14 0v1"/></svg>我的</a></div>
+<div class="wrap">
+  <header>
+    <h1>Z-Bit</h1>
+    <div class="sub">生成于 2026-12-06 09:27:25 · 每 78 个源中已启用 55 个 · 代理 可用</div>
+    <div class="stats">
+      <div class="stat"><b>65</b><span>去重后条目</span></div>
+      <div class="stat"><b>64</b><span>国外</span></div>
+      <div class="stat"><b>1</b><span>国内</span></div>
+      <div class="stat"><b>20</b><span>本次可用源</span></div>
+      <div class="stat"><b>3</b><span>失败源</span></div>
+    </div>
+    <div class="coverage"><span class="chip off" title="直连 · ok">smol.ai AINews<b>ok</b></span><span class="chip off" title="直连 · ok">The Batch<b>ok</b></span><span class="chip off" title="代理 · ok">HF Daily Papers<b>ok</b></span><span class="chip on" title="代理 · ok">OpenRouter 免费模型<b>ok</b></span><span class="chip bad" title="直连 · 连续失败 17 次">XFeed AI 创作者<b>连续失败 17 次</b></span><span class="chip off" title="直连 · ok">Hacker News<b>ok</b></span><span class="chip off" title="直连 · ok">GitHub 新项目<b>ok</b></span><span class="chip off" title="直连 · ok">B站科技区<b>ok</b></span><span class="chip off" title="直连 · ok">头条热榜<b>ok</b></span><span class="chip off" title="直连 · ok">arXiv cs.AI/CL<b>ok</b></span><span class="chip off" title="直连 · ok">36氪<b>ok</b></span><span class="chip off" title="直连 · ok">少数派<b>ok</b></span><span class="chip off" title="代理 · ok">Google News 搜索<b>ok</b></span><span class="chip off" title="代理 · ok">羊毛情报<b>ok</b></span><span class="chip off" title="代理 · ok">AI Agent 用例<b>ok</b></span><span class="chip off" title="参考页 · 无公开 API">alphaXiv<b>无公开 API</b></span><span class="chip off" title="参考页 · 403 受限">LMArena<b>403 受限</b></span><span class="chip off" title="参考页 · 无公开 API">Artificial Analysis<b>无公开 API</b></span><span class="chip off" title="Cookie · 需 Cookie">微博热搜<b>需 Cookie</b></span><span class="chip off" title="Cookie · 需 Cookie">知乎热榜<b>需 Cookie</b></span><span class="chip off" title="fxtwitter · ok">X / Twitter<b>ok</b></span><span class="chip off" title="代理 · ok">Telegram 频道<b>ok</b></span><span class="chip off" title="代理 · 403 受限">Reddit<b>403 受限</b></span><span class="chip off" title="代理 · 429 限流">GDELT 全球新闻<b>429 限流</b></span><span class="chip off" title="直连 · 不可达">V2EX<b>不可达</b></span><span class="chip on" title="代理 · ok">Endpoints News<b>ok</b></span><span class="chip on" title="代理 · ok">STAT<b>ok</b></span><span class="chip on" title="代理 · ok">GEN<b>ok</b></span><span class="chip on" title="代理 · ok">BioPharma Dive<b>ok</b></span><span class="chip on" title="代理 · ok">Labiotech<b>ok</b></span><span class="chip on" title="代理 · ok">Nature Biotechnology<b>ok</b></span><span class="chip on" title="代理 · ok">Nature Reviews Drug Discovery<b>ok</b></span><span class="chip on" title="代理 · ok">arXiv q-bio<b>ok</b></span><span class="chip on" title="代理 · ok">bioRxiv<b>ok</b></span><span class="chip on" title="代理 · ok">ScienceDaily 药学<b>ok</b></span><span class="chip on" title="代理 · ok">腾讯 智慧医疗（Google 新闻）<b>ok</b></span><span class="chip on" title="代理 · ok">AI 制药（Google 新闻）<b>ok</b></span><span class="chip on" title="代理 · ok">AI 药物发现（Google 新闻）<b>ok</b></span><span class="chip on" title="代理 · ok">医疗 AI 大模型（Google 新闻）<b>ok</b></span><span class="chip on" title="直连 · ok">AI 药物发现（PubMed）<b>ok</b></span><span class="chip on" title="直连 · ok">LLM × 生物医药（PubMed）<b>ok</b></span><span class="chip on" title="直连 · ok">生成式分子/蛋白设计（PubMed）<b>ok</b></span><span class="chip on" title="代理 · ok">medRxiv 预印本<b>ok</b></span><span class="chip on" title="代理 · ok">Nature Machine Intelligence<b>ok</b></span><span class="chip on" title="代理 · ok">Nature Chemical Biology<b>ok</b></span><span class="chip on" title="代理 · ok">Nature Communications<b>ok</b></span><span class="chip bad" title="代理 · 连续失败 9 次">Reddit r/drugdiscovery<b>连续失败 9 次</b></span><span class="chip bad" title="代理 · 连续失败 9 次">Reddit r/bioinformatics<b>连续失败 9 次</b></span><span class="chip on" title="代理 · ok">BioTechniques<b>ok</b></span><span class="chip on" title="直连 · ok">药渡头条<b>ok</b></span><span class="chip on" title="代理 · ok">JCIM 计算药物化学（PubMed）<b>ok</b></span><span class="chip on" title="代理 · ok">J. Med. Chem.（PubMed）<b>ok</b></span><span class="chip on" title="代理 · ok">Nature Methods<b>ok</b></span><span class="chip on" title="代理 · ok">npj Drug Discovery<b>ok</b></span><span class="chip on" title="代理 · ok">Nature<b>ok</b></span><span class="chip on" title="代理 · ok">Science News<b>ok</b></span><span class="chip on" title="代理 · ok">Chan Zuckerberg Biohub<b>ok</b></span><span class="chip on" title="代理 · ok">Google DeepMind<b>ok</b></span><span class="chip on" title="代理 · ok">NVIDIA 生成式 AI 博客<b>ok</b></span><span class="chip on" title="代理 · ok">PharmaVoice<b>ok</b></span><span class="chip on" title="代理 · ok">MIT News · AI<b>ok</b></span><span class="chip on" title="代理 · ok">npj Digital Medicine<b>ok</b></span><span class="chip on" title="代理 · ok">Microsoft Research 博客<b>ok</b></span><span class="chip on" title="代理 · ok">Owl Posting<b>ok</b></span><span class="chip on" title="直连 · ok">晶泰科技<b>ok</b></span><span class="chip on" title="代理 · ok">GEN<b>ok</b></span><span class="chip on" title="代理 · ok">PharmaTimes<b>ok</b></span><span class="chip on" title="代理 · ok">Nature · 计算生物学<b>ok</b></span><span class="chip on" title="代理 · ok">Nature · 机器学习<b>ok</b></span><span class="chip on" title="代理 · ok">Nature · 药物发现<b>ok</b></span><span class="chip on" title="代理 · ok">Cradle 博客<b>ok</b></span><span class="chip on" title="代理 · ok">bioRxiv 药理与毒理<b>ok</b></span><span class="chip on" title="代理 · ok">Nature Computational Science<b>ok</b></span><span class="chip on" title="代理 · ok">Google Research 博客<b>ok</b></span><span class="chip on" title="代理 · ok">PharmaFile<b>ok</b></span><span class="chip on" title="代理 · ok">Manufacturing Chemist<b>ok</b></span><span class="chip on" title="代理 · ok">PLOS Computational Biology<b>ok</b></span><span class="chip on" title="代理 · ok">PLOS Digital Health<b>ok</b></span></div>
+  </header>
+  <section class="charts"><div class="panel"><h2>条目层级分布</h2><svg viewBox="0 0 320 220" xmlns="http://www.w3.org/2000/svg" role="img" preserveAspectRatio="xMidYMid meet"><circle cx="82" cy="110.0" r="68" fill="none" stroke="#f472b6" stroke-width="16" stroke-dasharray="308.94 118.32" stroke-dashoffset="-0.00" transform="rotate(-90 82 110.0)" /><circle cx="82" cy="110.0" r="68" fill="none" stroke="#f59e0b" stroke-width="16" stroke-dasharray="6.57 420.68" stroke-dashoffset="-308.94" transform="rotate(-90 82 110.0)" /><circle cx="82" cy="110.0" r="68" fill="none" stroke="#38bdf8" stroke-width="16" stroke-dasharray="105.17 322.09" stroke-dashoffset="-315.51" transform="rotate(-90 82 110.0)" /><circle cx="82" cy="110.0" r="68" fill="none" stroke="#a78bfa" stroke-width="16" stroke-dasharray="6.57 420.68" stroke-dashoffset="-420.68" transform="rotate(-90 82 110.0)" /><text x="82" y="111.0" text-anchor="middle" fill="#e6edf3" font-size="24" font-weight="650">65</text><text x="82" y="131.0" text-anchor="middle" fill="#f472b6" font-size="10">AI 相关 7</text><rect x="172" y="63.0" width="10" height="10" rx="3" fill="#f472b6" /><text x="188" y="71.0" fill="#8b98a5" font-size="11">一手 47</text><rect x="172" y="89.0" width="10" height="10" rx="3" fill="#f59e0b" /><text x="188" y="97.0" fill="#8b98a5" font-size="11">榜单 1</text><rect x="172" y="115.0" width="10" height="10" rx="3" fill="#38bdf8" /><text x="188" y="123.0" fill="#8b98a5" font-size="11">广谱 16</text><rect x="172" y="141.0" width="10" height="10" rx="3" fill="#a78bfa" /><text x="188" y="149.0" fill="#8b98a5" font-size="11">搜索 1</text></svg></div><div class="panel"><h2>各源条目数</h2><svg viewBox="0 0 320 220" xmlns="http://www.w3.org/2000/svg" role="img" preserveAspectRatio="xMidYMid meet"><text x="82" y="21" text-anchor="end" fill="#8b98a5" font-size="11">endpoints</text><rect x="92" y="12" width="192" height="11" rx="3" fill="#131c27" /><rect x="92" y="12" width="192.0" height="11" rx="3" fill="#f472b6" /><text x="316" y="21" text-anchor="end" fill="#6b7785" font-size="10">12</text><text x="82" y="40" text-anchor="end" fill="#8b98a5" font-size="11">pubmed_jcim</text><rect x="92" y="31" width="192" height="11" rx="3" fill="#131c27" /><rect x="92" y="31" width="192.0" height="11" rx="3" fill="#f472b6" /><text x="316" y="40" text-anchor="end" fill="#6b7785" font-size="10">12</text><text x="82" y="59" text-anchor="end" fill="#8b98a5" font-size="11">pubmed_aidd_dl</text><rect x="92" y="50" width="192" height="11" rx="3" fill="#131c27" /><rect x="92" y="50" width="192.0" height="11" rx="3" fill="#f472b6" /><text x="316" y="59" text-anchor="end" fill="#6b7785" font-size="10">12</text><text x="82" y="78" text-anchor="end" fill="#8b98a5" font-size="11">stat</text><rect x="92" y="69" width="192" height="11" rx="3" fill="#131c27" /><rect x="92" y="69" width="192.0" height="11" rx="3" fill="#f472b6" /><text x="316" y="78" text-anchor="end" fill="#6b7785" font-size="10">12</text><text x="82" y="97" text-anchor="end" fill="#8b98a5" font-size="11">pubmed_jmedchem</text><rect x="92" y="88" width="192" height="11" rx="3" fill="#131c27" /><rect x="92" y="88" width="192.0" height="11" rx="3" fill="#f472b6" /><text x="316" y="97" text-anchor="end" fill="#6b7785" font-size="10">12</text><text x="82" y="116" text-anchor="end" fill="#8b98a5" font-size="11">pubmed_aidd_llm</text><rect x="92" y="107" width="192" height="11" rx="3" fill="#131c27" /><rect x="92" y="107" width="192.0" height="11" rx="3" fill="#f472b6" /><text x="316" y="116" text-anchor="end" fill="#6b7785" font-size="10">12</text><text x="82" y="135" text-anchor="end" fill="#8b98a5" font-size="11">pubmed_aidd_design</text><rect x="92" y="126" width="192" height="11" rx="3" fill="#131c27" /><rect x="92" y="126" width="192.0" height="11" rx="3" fill="#f472b6" /><text x="316" y="135" text-anchor="end" fill="#6b7785" font-size="10">12</text><text x="82" y="154" text-anchor="end" fill="#8b98a5" font-size="11">gn_tencent_med2</text><rect x="92" y="145" width="192" height="11" rx="3" fill="#131c27" /><rect x="92" y="145" width="192.0" height="11" rx="3" fill="#a78bfa" /><text x="316" y="154" text-anchor="end" fill="#6b7785" font-size="10">12</text><text x="82" y="173" text-anchor="end" fill="#8b98a5" font-size="11">gn_aidd_rd</text><rect x="92" y="164" width="192" height="11" rx="3" fill="#131c27" /><rect x="92" y="164" width="192.0" height="11" rx="3" fill="#a78bfa" /><text x="316" y="173" text-anchor="end" fill="#6b7785" font-size="10">12</text><text x="82" y="192" text-anchor="end" fill="#8b98a5" font-size="11">gn_aidd_discover</text><rect x="92" y="183" width="192" height="11" rx="3" fill="#131c27" /><rect x="92" y="183" width="192.0" height="11" rx="3" fill="#a78bfa" /><text x="316" y="192" text-anchor="end" fill="#6b7785" font-size="10">12</text><text x="82" y="211" text-anchor="end" fill="#8b98a5" font-size="11">biorxiv</text><rect x="92" y="202" width="192" height="11" rx="3" fill="#131c27" /><rect x="92" y="202" width="192.0" height="11" rx="3" fill="#f472b6" /><text x="316" y="211" text-anchor="end" fill="#6b7785" font-size="10">12</text></svg></div><div class="panel"><h2>近 72h 发布节奏</h2><svg viewBox="0 0 320 220" xmlns="http://www.w3.org/2000/svg" role="img" preserveAspectRatio="xMidYMid meet"><line x1="8" y1="200" x2="312" y2="200" stroke="#1a2331" /><rect x="58.7" y="191.9" width="19.3" height="8.1" rx="3" fill="#38bdf8" opacity="0.85" /><text x="68.3" y="187.9" text-anchor="middle" fill="#8b98a5" font-size="9">1</text><rect x="84.0" y="102.9" width="19.3" height="97.1" rx="3" fill="#38bdf8" opacity="0.85" /><text x="93.7" y="98.9" text-anchor="middle" fill="#8b98a5" font-size="9">12</text><rect x="109.3" y="183.8" width="19.3" height="16.2" rx="3" fill="#38bdf8" opacity="0.85" /><text x="119.0" y="179.8" text-anchor="middle" fill="#8b98a5" font-size="9">2</text><rect x="134.7" y="86.7" width="19.3" height="113.3" rx="3" fill="#38bdf8" opacity="0.85" /><text x="144.3" y="82.7" text-anchor="middle" fill="#8b98a5" font-size="9">14</text><rect x="160.0" y="30.0" width="19.3" height="170.0" rx="3" fill="#38bdf8" opacity="0.85" /><text x="169.7" y="26.0" text-anchor="middle" fill="#8b98a5" font-size="9">21</text><rect x="185.3" y="119.0" width="19.3" height="81.0" rx="3" fill="#38bdf8" opacity="0.85" /><text x="195.0" y="115.0" text-anchor="middle" fill="#8b98a5" font-size="9">10</text><rect x="236.0" y="167.6" width="19.3" height="32.4" rx="3" fill="#38bdf8" opacity="0.85" /><text x="245.7" y="163.6" text-anchor="middle" fill="#8b98a5" font-size="9">4</text><rect x="261.3" y="191.9" width="19.3" height="8.1" rx="3" fill="#38bdf8" opacity="0.85" /><text x="271.0" y="187.9" text-anchor="middle" fill="#8b98a5" font-size="9">1</text><text x="17.7" y="216" text-anchor="middle" fill="#6b7785" font-size="10">-72h</text><text x="119.0" y="216" text-anchor="middle" fill="#6b7785" font-size="10">-48h</text><text x="220.3" y="216" text-anchor="middle" fill="#6b7785" font-size="10">-24h</text><text x="296.3" y="216" text-anchor="middle" fill="#6b7785" font-size="10">现在</text></svg></div><div class="panel"><h2>近 7 天趋势</h2><svg viewBox="0 0 320 220" xmlns="http://www.w3.org/2000/svg" role="img" preserveAspectRatio="xMidYMid meet"><line x1="8" y1="200" x2="312" y2="200" stroke="#1a2331" /><polyline points="8.0,168.9 58.7,135.1 109.3,32.0 160.0,101.3 210.7,113.0 261.3,128.1 312.0,160.1" fill="none" stroke="#38bdf8" stroke-width="2" /><circle cx="8.0" cy="168.9" r="3" fill="#38bdf8" /><circle cx="58.7" cy="135.1" r="3" fill="#38bdf8" /><circle cx="109.3" cy="32.0" r="3" fill="#38bdf8" /><circle cx="160.0" cy="101.3" r="3" fill="#38bdf8" /><circle cx="210.7" cy="113.0" r="3" fill="#38bdf8" /><circle cx="261.3" cy="128.1" r="3" fill="#38bdf8" /><circle cx="312.0" cy="160.1" r="3" fill="#38bdf8" /><text x="304.0" y="152.1" text-anchor="middle" fill="#38bdf8" font-size="10" font-weight="600">65</text><polyline points="8.0,143.9 58.7,115.0 109.3,32.0 160.0,97.0 210.7,93.3 261.3,100.6 312.0,125.8" fill="none" stroke="#34d399" stroke-width="2" /><circle cx="8.0" cy="143.9" r="3" fill="#34d399" /><circle cx="58.7" cy="115.0" r="3" fill="#34d399" /><circle cx="109.3" cy="32.0" r="3" fill="#34d399" /><circle cx="160.0" cy="97.0" r="3" fill="#34d399" /><circle cx="210.7" cy="93.3" r="3" fill="#34d399" /><circle cx="261.3" cy="100.6" r="3" fill="#34d399" /><circle cx="312.0" cy="125.8" r="3" fill="#34d399" /><text x="304.0" y="117.8" text-anchor="middle" fill="#34d399" font-size="10" font-weight="600">20</text><text x="8.0" y="216" text-anchor="middle" fill="#6b7785" font-size="9">11-23</text><text x="58.7" y="216" text-anchor="middle" fill="#6b7785" font-size="9">11-24</text><text x="109.3" y="216" text-anchor="middle" fill="#6b7785" font-size="9">12-02</text><text x="160.0" y="216" text-anchor="middle" fill="#6b7785" font-size="9">12-03</text><text x="210.7" y="216" text-anchor="middle" fill="#6b7785" font-size="9">12-04</text><text x="261.3" y="216" text-anchor="middle" fill="#6b7785" font-size="9">12-05</text><text x="312.0" y="216" text-anchor="middle" fill="#6b7785" font-size="9">12-06</text><circle cx="14" cy="10" r="3.5" fill="#38bdf8" /><text x="22" y="14" fill="#8b98a5" font-size="10">条目</text><circle cx="64" cy="10" r="3.5" fill="#34d399" /><text x="72" y="14" fill="#8b98a5" font-size="10">可用源</text></svg></div></section>
+  <section class="panel lmx"><h2>LMArena 总榜 Top 10 · 数据 2026-11-22</h2><table><thead><tr><th>排名</th><th>变化</th><th>模型</th><th>组织</th><th class="s">评分</th></tr></thead><tbody><tr><td class="r">1</td><td class="c" style="color:#38bdf8">新</td><td class="m">Gemini 4 Carbon (High)</td><td class="o">google</td><td class="s">1538.9</td></tr><tr><td class="r">2</td><td class="c" style="color:#38bdf8">新</td><td class="m">Gemini 4 Argon (High)</td><td class="o">google</td><td class="s">1527.7</td></tr><tr><td class="r">3</td><td class="c" style="color:#38bdf8">新</td><td class="m">Gemini 4 Neon (High)</td><td class="o">google</td><td class="s">1522.9</td></tr><tr><td class="r">4</td><td class="c" style="color:#38bdf8">新</td><td class="m">Claude Opus 5.5 (High)</td><td class="o">anthropic</td><td class="s">1514.1</td></tr><tr><td class="r">5</td><td class="c" style="color:#38bdf8">新</td><td class="m">Claude Fable 5.1 (Max)</td><td class="o">anthropic</td><td class="s">1511.8</td></tr><tr><td class="r">6</td><td class="c" style="color:#38bdf8">新</td><td class="m">Claude Opus 5 (Max)</td><td class="o">anthropic</td><td class="s">1506.2</td></tr><tr><td class="r">7</td><td class="c" style="color:#38bdf8">新</td><td class="m">Muse Wonder (Max)</td><td class="o">meta</td><td class="s">1503.7</td></tr><tr><td class="r">8</td><td class="c" style="color:#38bdf8">新</td><td class="m">Claude Opus 5 (High)</td><td class="o">anthropic</td><td class="s">1502.2</td></tr><tr><td class="r">9</td><td class="c" style="color:#38bdf8">新</td><td class="m">Gemini 4 Hydrogen (High)</td><td class="o">google</td><td class="s">1502.1</td></tr><tr><td class="r">10</td><td class="c" style="color:#38bdf8">新</td><td class="m">Claude Opus 4.6 (High)</td><td class="o">anthropic</td><td class="s">1501.5</td></tr></tbody></table></section>
+  
+  <section class="hero">
+    <h2>今日必看</h2>
+    <a class="hero-item" href="/get_information/aidd/items/415.html" target="_blank" rel="noopener"><span class="num">01</span><span class="ht">STAT+：Roche的Gazyva获批治疗最常见类型的狼疮</span><span class="hs">stat</span></a><a class="hero-item" href="/get_information/aidd/items/414.html" target="_blank" rel="noopener"><span class="num">02</span><span class="ht">STAT+：FDA批准首款中枢神经系统淋巴瘤药物</span><span class="hs">stat</span></a><a class="hero-item" href="/get_information/aidd/items/413.html" target="_blank" rel="noopener"><span class="num">03</span><span class="ht">FDA拟重新审视mRNA疫苗监管与标准</span><span class="hs">endpoints</span></a><a class="hero-item" href="/get_information/aidd/items/416.html" target="_blank" rel="noopener"><span class="num">04</span><span class="ht">STAT+：Roche疑遭网络攻击，FDA审查mRNA疫苗</span><span class="hs">stat</span></a><a class="hero-item" href="/get_information/aidd/items/417.html" target="_blank" rel="noopener"><span class="num">05</span><span class="ht">为FDA首批致幻药物获批做准备</span><span class="hs">stat</span></a>
+  </section>
+  <div class="filters"><button class="f active" data-f="all">全部 65</button><button class="f" data-f="topic" style="--c:#f472b6">AI 相关 7</button><button class="f" data-f="overseas">国外 64</button><button class="f" data-f="domestic">国内 1</button><button class="f" data-f="primary" style="--c:#f472b6">一手 47</button><button class="f" data-f="rank" style="--c:#f59e0b">榜单 1</button><button class="f" data-f="search" style="--c:#a78bfa">搜索 1</button><button class="f" data-f="broad" style="--c:#38bdf8">广谱 16</button></div>
+  
+  <section class="zone" data-zone="overseas"><h2>国外 · 一手与社区<span>64 条</span></h2><p class="zone-sub">Horizon 式渠道：论文 / HN / GitHub / X / 长文分析</p><div class="grid">
+      <a class="card" data-region="overseas" data-deal="0" data-layer="primary" data-topic="1" data-source="endpoints" href="/get_information/aidd/items/413.html" target="_blank" rel="noopener" title="FDA plans to revisit oversight, standards for mRNA vaccines">
+        <div class="bar" style="background:#f472b6"></div>
+        <div class="body">
+          <div class="meta">
+            <span class="badge" style="color:#f472b6;border-color:#f472b633;background:#f472b614">一手</span>
+            <span class="tag">endpoints</span>
+            <span class="badge" style="color:#f472b6;border-color:#f472b633;background:#f472b614">AI</span>
+            
+            <span class="time">1 天前</span>
+          </div>
+          <h3>FDA拟重新审视mRNA疫苗监管与标准</h3>
+          <p>FDA在声明中表示，计划加强对mRNA疫苗及其他新技术的监管，并收紧质量控制标准。</p>
+          <div class="foot"><span class="score">权重 50.5</span><span class="fb" data-kind="up" data-url="https://endpoints.news/fda-plans-to-revisit-oversight-standards-for-mrna-vaccines" title="有用：以后多推这类">👍</span><span class="fb" data-kind="down" data-url="https://endpoints.news/fda-plans-to-revisit-oversight-standards-for-mrna-vaccines" title="没用：以后少推这类">👎</span></div>
+        </div>
+      </a>
+      <a class="card" data-region="overseas" data-deal="0" data-layer="primary" data-topic="1" data-source="stat" href="/get_information/aidd/items/414.html" target="_blank" rel="noopener" title="STAT+: FDA approves first drug for CNS lymphoma">
+        <div class="bar" style="background:#f472b6"></div>
+        <div class="body">
+          <div class="meta">
+            <span class="badge" style="color:#f472b6;border-color:#f472b633;background:#f472b614">一手</span>
+            <span class="tag">stat</span>
+            <span class="badge" style="color:#f472b6;border-color:#f472b633;background:#f472b614">AI</span>
+            
+            <span class="time">1 天前</span>
+          </div>
+          <h3>STAT+：FDA批准首款中枢神经系统淋巴瘤药物</h3>
+          <p>FDA批准了首款专门治疗原发性中枢神经系统淋巴瘤的药物。该病是一种罕见的侵袭性癌症。</p>
+          <div class="foot"><span class="score">权重 67.2</span><span class="fb" data-kind="up" data-url="https://www.statnews.com/2026/12/04/biotech-news-fda-approves-first-drug-for-cns-lymphoma" title="有用：以后多推这类">👍</span><span class="fb" data-kind="down" data-url="https://www.statnews.com/2026/12/04/biotech-news-fda-approves-first-drug-for-cns-lymphoma" title="没用：以后少推这类">👎</span></div>
+        </div>
+      </a>
+      <a class="card" data-region="overseas" data-deal="0" data-layer="primary" data-topic="1" data-source="stat" href="/get_information/aidd/items/415.html" target="_blank" rel="noopener" title="STAT+: Roche wins FDA approval for Gazyva to treat the most common form of lupus">
+        <div class="bar" style="background:#f472b6"></div>
+        <div class="body">
+          <div class="meta">
+            <span class="badge" style="color:#f472b6;border-color:#f472b633;background:#f472b614">一手</span>
+            <span class="tag">stat</span>
+            <span class="badge" style="color:#f472b6;border-color:#f472b633;background:#f472b614">AI</span>
+            
+            <span class="time">1 天前</span>
+          </div>
+          <h3>STAT+：Roche的Gazyva获批治疗最常见类型的狼疮</h3>
+          <p>FDA批准Roche的Gazyva用于治疗最常见类型的狼疮，多家大型制药公司也在开发针对这一类型的疗法。</p>
+          <div class="foot"><span class="score">权重 72.0</span><span class="fb" data-kind="up" data-url="https://www.statnews.com/2026/12/04/fda-approval-roche-gazyva-new-treatment-lupus-sle" title="有用：以后多推这类">👍</span><span class="fb" data-kind="down" data-url="https://www.statnews.com/2026/12/04/fda-approval-roche-gazyva-new-treatment-lupus-sle" title="没用：以后少推这类">👎</span></div>
+        </div>
+      </a>
+      <a class="card" data-region="overseas" data-deal="0" data-layer="primary" data-topic="1" data-source="stat" href="/get_information/aidd/items/416.html" target="_blank" rel="noopener" title="STAT+: Pharmalittle: We’re reading about a cyberattack at Roche, FDA scrutiny of mRNA vaccines, and more">
+        <div class="bar" style="background:#f472b6"></div>
+        <div class="body">
+          <div class="meta">
+            <span class="badge" style="color:#f472b6;border-color:#f472b633;background:#f472b614">一手</span>
+            <span class="tag">stat</span>
+            <span class="badge" style="color:#f472b6;border-color:#f472b633;background:#f472b614">AI</span>
+            
+            <span class="time">1 天前</span>
+          </div>
+          <h3>STAT+：Roche疑遭网络攻击，FDA审查mRNA疫苗</h3>
+          <p>Roche疑似遭遇网络攻击，已启动事件响应程序。</p>
+          <div class="foot"><span class="score">权重 44.6</span><span class="fb" data-kind="up" data-url="https://www.statnews.com/pharmalot/2026/12/04/roche-cyberattack-fda-scrutiny-of-mrna-vaccines" title="有用：以后多推这类">👍</span><span class="fb" data-kind="down" data-url="https://www.statnews.com/pharmalot/2026/12/04/roche-cyberattack-fda-scrutiny-of-mrna-vaccines" title="没用：以后少推这类">👎</span></div>
+        </div>
+      </a>
+      <a class="card" data-region="overseas" data-deal="0" data-layer="primary" data-topic="1" data-source="stat" href="/get_information/aidd/items/417.html" target="_blank" rel="noopener" title="Gearing up for the first FDA-approved psychedelics">
+        <div class="bar" style="background:#f472b6"></div>
+        <div class="body">
+          <div class="meta">
+            <span class="badge" style="color:#f472b6;border-color:#f472b633;background:#f472b614">一手</span>
+            <span class="tag">stat</span>
+            <span class="badge" style="color:#f472b6;border-color:#f472b633;background:#f472b614">AI</span>
+            
+            <span class="time">1 天前</span>
+          </div>
+          <h3>为FDA首批致幻药物获批做准备</h3>
+          <p>本周《The Readout LOUD》讨论FDA最快何时可能批准首批致幻药物，以及患者能否方便地获得这些药物。</p>
+          <div class="foot"><span class="score">权重 34.2</span><span class="fb" data-kind="up" data-url="https://www.statnews.com/2026/12/04/readout-loud-podcast-psychedelics-infrastructure-fda-sanofi-biogen" title="有用：以后多推这类">👍</span><span class="fb" data-kind="down" data-url="https://www.statnews.com/2026/12/04/readout-loud-podcast-psychedelics-infrastructure-fda-sanofi-biogen" title="没用：以后少推这类">👎</span></div>
+        </div>
+      </a>
+      <a class="card" data-region="overseas" data-deal="0" data-layer="primary" data-topic="0" data-source="endpoints" href="/get_information/aidd/items/484.html" target="_blank" rel="noopener" title="Roche’s big Alzheimer’s bet; Drug pricing protections in licensing deals; and more">
+        <div class="bar" style="background:#f472b6"></div>
+        <div class="body">
+          <div class="meta">
+            <span class="badge" style="color:#f472b6;border-color:#f472b633;background:#f472b614">一手</span>
+            <span class="tag">endpoints</span>
+            
+            
+            <span class="time">14 小时前</span>
+          </div>
+          <h3>Roche押注阿尔茨海默病；许可协议中的药品定价保护等</h3>
+          <p>欢迎阅读新一期《Endpoints Weekly》！希望你的感恩节假期轻松愉快，正是你所需要的。也祝庆祝光明节的读者节日快乐。</p>
+          <div class="foot"><span class="score">权重 32.8</span><span class="fb" data-kind="up" data-url="https://endpoints.news/roches-big-alzheimers-bet-drug-pricing-protections-in-licensing-deals-and-more" title="有用：以后多推这类">👍</span><span class="fb" data-kind="down" data-url="https://endpoints.news/roches-big-alzheimers-bet-drug-pricing-protections-in-licensing-deals-and-more" title="没用：以后少推这类">👎</span></div>
+        </div>
+      </a>
+      <a class="card" data-region="overseas" data-deal="0" data-layer="primary" data-topic="1" data-source="nature_methods" href="/get_information/aidd/items/418.html" target="_blank" rel="noopener" title="Behavioral analysis with foundation models">
+        <div class="bar" style="background:#f472b6"></div>
+        <div class="body">
+          <div class="meta">
+            <span class="badge" style="color:#f472b6;border-color:#f472b633;background:#f472b614">一手</span>
+            <span class="tag">nature_methods</span>
+            <span class="badge" style="color:#f472b6;border-color:#f472b633;background:#f472b614">AI</span>
+            
+            <span class="time">2 天前</span>
+          </div>
+          <h3>利用基础模型进行行为分析</h3>
+          <p></p>
+          <div class="foot"><span class="score">权重 26.8</span><span class="fb" data-kind="up" data-url="https://www.nature.com/articles/s41592-026-03402-5" title="有用：以后多推这类">👍</span><span class="fb" data-kind="down" data-url="https://www.nature.com/articles/s41592-026-03402-5" title="没用：以后少推这类">👎</span></div>
+        </div>
+      </a>
+      <a class="card" data-region="overseas" data-deal="0" data-layer="primary" data-topic="0" data-source="nature_compbio" href="/get_information/aidd/items/485.html" target="_blank" rel="noopener" title="Deep ensemble-driven mining of human antimicrobial encrypted peptides for anti-infective therapy">
+        <div class="bar" style="background:#f472b6"></div>
+        <div class="body">
+          <div class="meta">
+            <span class="badge" style="color:#f472b6;border-color:#f472b633;background:#f472b614">一手</span>
+            <span class="tag">nature_compbio</span><span class="tag">+nature_drugdisc_aidd</span>
+            
+            
+            <span class="time">1 天前</span>
+          </div>
+          <h3>利用深度集成挖掘人类抗菌加密肽，用于抗感染治疗</h3>
+          <p></p>
+          <div class="foot"><span class="score">权重 64.3</span><span class="fb" data-kind="up" data-url="https://www.nature.com/articles/s42003-026-11508-x" title="有用：以后多推这类">👍</span><span class="fb" data-kind="down" data-url="https://www.nature.com/articles/s42003-026-11508-x" title="没用：以后少推这类">👎</span></div>
+        </div>
+      </a>
+      <a class="card" data-region="overseas" data-deal="0" data-layer="primary" data-topic="0" data-source="nature_compbio" href="/get_information/aidd/items/486.html" target="_blank" rel="noopener" title="A coarse-to-fine approach to reducing label evaluations in multiclass conformal prediction">
+        <div class="bar" style="background:#f472b6"></div>
+        <div class="body">
+          <div class="meta">
+            <span class="badge" style="color:#f472b6;border-color:#f472b633;background:#f472b614">一手</span>
+            <span class="tag">nature_compbio</span>
+            
+            
+            <span class="time">1 天前</span>
+          </div>
+          <h3>通过由粗到细的方法减少多分类保形预测中的标签评估次数</h3>
+          <p></p>
+          <div class="foot"><span class="score">权重 34.6</span><span class="fb" data-kind="up" data-url="https://www.nature.com/articles/s41598-026-83445-y" title="有用：以后多推这类">👍</span><span class="fb" data-kind="down" data-url="https://www.nature.com/articles/s41598-026-83445-y" title="没用：以后少推这类">👎</span></div>
+        </div>
+      </a>
+      <a class="card" data-region="overseas" data-deal="0" data-layer="primary" data-topic="0" data-source="nature_compbio" href="/get_information/aidd/items/487.html" target="_blank" rel="noopener" title="A multi-layered lncRNA–miRNA–microprotein network drives halophyte salt resilience">
+        <div class="bar" style="background:#f472b6"></div>
+        <div class="body">
+          <div class="meta">
+            <span class="badge" style="color:#f472b6;border-color:#f472b633;background:#f472b614">一手</span>
+            <span class="tag">nature_compbio</span>
+            
+            
+            <span class="time">1 天前</span>
+          </div>
+          <h3>多层lncRNA–miRNA–微蛋白网络增强盐生植物的耐盐性</h3>
+          <p></p>
+          <div class="foot"><span class="score">权重 34.6</span><span class="fb" data-kind="up" data-url="https://www.nature.com/articles/s41598-026-83496-1" title="有用：以后多推这类">👍</span><span class="fb" data-kind="down" data-url="https://www.nature.com/articles/s41598-026-83496-1" title="没用：以后少推这类">👎</span></div>
+        </div>
+      </a>
+      <a class="card" data-region="overseas" data-deal="0" data-layer="primary" data-topic="0" data-source="nature_compbio" href="/get_information/aidd/items/488.html" target="_blank" rel="noopener" title="Benchmarking hybrid quantum-classical convolutional neural networks for multiclass brain tumour MRI classification">
+        <div class="bar" style="background:#f472b6"></div>
+        <div class="body">
+          <div class="meta">
+            <span class="badge" style="color:#f472b6;border-color:#f472b633;background:#f472b614">一手</span>
+            <span class="tag">nature_compbio</span>
+            
+            
+            <span class="time">1 天前</span>
+          </div>
+          <h3>混合量子经典卷积神经网络在多分类脑肿瘤MRI分类中的基准评测</h3>
+          <p></p>
+          <div class="foot"><span class="score">权重 34.6</span><span class="fb" data-kind="up" data-url="https://www.nature.com/articles/s41598-026-82918-4" title="有用：以后多推这类">👍</span><span class="fb" data-kind="down" data-url="https://www.nature.com/articles/s41598-026-82918-4" title="没用：以后少推这类">👎</span></div>
+        </div>
+      </a>
+      <a class="card" data-region="overseas" data-deal="0" data-layer="primary" data-topic="0" data-source="nature_compbio" href="/get_information/aidd/items/489.html" target="_blank" rel="noopener" title="Axonal biomechanics regulates interstitial fluid and solute transport in brain white matter">
+        <div class="bar" style="background:#f472b6"></div>
+        <div class="body">
+          <div class="meta">
+            <span class="badge" style="color:#f472b6;border-color:#f472b633;background:#f472b614">一手</span>
+            <span class="tag">nature_compbio</span>
+            
+            
+            <span class="time">1 天前</span>
+          </div>
+          <h3>轴突生物力学调控脑白质中的间质液与溶质运输</h3>
+          <p></p>
+          <div class="foot"><span class="score">权重 57.9</span><span class="fb" data-kind="up" data-url="https://www.nature.com/articles/s41467-026-78737-w" title="有用：以后多推这类">👍</span><span class="fb" data-kind="down" data-url="https://www.nature.com/articles/s41467-026-78737-w" title="没用：以后少推这类">👎</span></div>
+        </div>
+      </a>
+      <a class="card" data-region="overseas" data-deal="0" data-layer="primary" data-topic="0" data-source="nature_compbio" href="/get_information/aidd/items/490.html" target="_blank" rel="noopener" title="Multi-parametric MRI dataset construction and comparative evaluation of deep learning models for early endometrial cancer staging">
+        <div class="bar" style="background:#f472b6"></div>
+        <div class="body">
+          <div class="meta">
+            <span class="badge" style="color:#f472b6;border-color:#f472b633;background:#f472b614">一手</span>
+            <span class="tag">nature_compbio</span>
+            
+            
+            <span class="time">1 天前</span>
+          </div>
+          <h3>用于早期子宫内膜癌分期的多参数MRI数据集构建与深度学习模型比较</h3>
+          <p></p>
+          <div class="foot"><span class="score">权重 34.6</span><span class="fb" data-kind="up" data-url="https://www.nature.com/articles/s41598-026-77086-4" title="有用：以后多推这类">👍</span><span class="fb" data-kind="down" data-url="https://www.nature.com/articles/s41598-026-77086-4" title="没用：以后少推这类">👎</span></div>
+        </div>
+      </a>
+      <a class="card" data-region="overseas" data-deal="0" data-layer="primary" data-topic="0" data-source="nature_compbio" href="/get_information/aidd/items/491.html" target="_blank" rel="noopener" title="Amyloid Explorer: an interactive thermodynamic atlas of amyloid fibril fold space">
+        <div class="bar" style="background:#f472b6"></div>
+        <div class="body">
+          <div class="meta">
+            <span class="badge" style="color:#f472b6;border-color:#f472b633;background:#f472b614">一手</span>
+            <span class="tag">nature_compbio</span>
+            
+            
+            <span class="time">1 天前</span>
+          </div>
+          <h3>Amyloid Explorer：淀粉样纤维折叠空间交互式热力学图谱</h3>
+          <p></p>
+          <div class="foot"><span class="score">权重 59.5</span><span class="fb" data-kind="up" data-url="https://www.nature.com/articles/s41467-026-79829-3" title="有用：以后多推这类">👍</span><span class="fb" data-kind="down" data-url="https://www.nature.com/articles/s41467-026-79829-3" title="没用：以后少推这类">👎</span></div>
+        </div>
+      </a>
+      <a class="card" data-region="overseas" data-deal="0" data-layer="primary" data-topic="0" data-source="nature_compbio" href="/get_information/aidd/items/492.html" target="_blank" rel="noopener" title="Deep learning framework for kinematic event detection and stimulation decoding in primate reaching behavior">
+        <div class="bar" style="background:#f472b6"></div>
+        <div class="body">
+          <div class="meta">
+            <span class="badge" style="color:#f472b6;border-color:#f472b633;background:#f472b614">一手</span>
+            <span class="tag">nature_compbio</span>
+            
+            
+            <span class="time">1 天前</span>
+          </div>
+          <h3>用于灵长类动物伸手行为运动学事件检测与刺激解码的深度学习框架</h3>
+          <p></p>
+          <div class="foot"><span class="score">权重 34.6</span><span class="fb" data-kind="up" data-url="https://www.nature.com/articles/s41598-026-83129-7" title="有用：以后多推这类">👍</span><span class="fb" data-kind="down" data-url="https://www.nature.com/articles/s41598-026-83129-7" title="没用：以后少推这类">👎</span></div>
+        </div>
+      </a>
+      <a class="card" data-region="overseas" data-deal="0" data-layer="primary" data-topic="0" data-source="nature_compbio" href="/get_information/aidd/items/493.html" target="_blank" rel="noopener" title="The self-sufficient Aspergillus fumigatus Δ9-fatty acid desaturase SdeA requires a fused cytochrome b5 domain and hinge-dependent self-association for virulence">
+        <div class="bar" style="background:#f472b6"></div>
+        <div class="body">
+          <div class="meta">
+            <span class="badge" style="color:#f472b6;border-color:#f472b633;background:#f472b614">一手</span>
+            <span class="tag">nature_compbio</span>
+            
+            
+            <span class="time">1 天前</span>
+          </div>
+          <h3>烟曲霉自给型Δ9脂肪酸去饱和酶SdeA的毒力依赖于融合细胞色素b5结构域和铰链介导的自我缔合</h3>
+          <p></p>
+          <div class="foot"><span class="score">权重 56.3</span><span class="fb" data-kind="up" data-url="https://www.nature.com/articles/s41598-026-80835-0" title="有用：以后多推这类">👍</span><span class="fb" data-kind="down" data-url="https://www.nature.com/articles/s41598-026-80835-0" title="没用：以后少推这类">👎</span></div>
+        </div>
+      </a>
+      <a class="card" data-region="overseas" data-deal="0" data-layer="primary" data-topic="0" data-source="stat" href="/get_information/aidd/items/419.html" target="_blank" rel="noopener" title="Hypermobile Ehlers-Danlos is getting a new name, and patients are furious">
+        <div class="bar" style="background:#f472b6"></div>
+        <div class="body">
+          <div class="meta">
+            <span class="badge" style="color:#f472b6;border-color:#f472b633;background:#f472b614">一手</span>
+            <span class="tag">stat</span>
+            
+            
+            <span class="time">1 天前</span>
+          </div>
+          <h3>活动过度型埃勒斯-当洛斯综合征将更名，患者愤怒</h3>
+          <p>患者担心，某类埃勒斯-当洛斯综合征的新分类会让更多人遭到质疑或被忽视。</p>
+          <div class="foot"><span class="score">权重 34.1</span><span class="fb" data-kind="up" data-url="https://www.statnews.com/2026/12/04/hypermobile-ehlers-danlos-syndrome-patients-upset-name-change-heds-hsd" title="有用：以后多推这类">👍</span><span class="fb" data-kind="down" data-url="https://www.statnews.com/2026/12/04/hypermobile-ehlers-danlos-syndrome-patients-upset-name-change-heds-hsd" title="没用：以后少推这类">👎</span></div>
+        </div>
+      </a>
+      <a class="card" data-region="overseas" data-deal="0" data-layer="primary" data-topic="0" data-source="stat" href="/get_information/aidd/items/420.html" target="_blank" rel="noopener" title="Supreme Court rejects emergency appeal for religious exemption to Maine school vaccine requirements">
+        <div class="bar" style="background:#f472b6"></div>
+        <div class="body">
+          <div class="meta">
+            <span class="badge" style="color:#f472b6;border-color:#f472b633;background:#f472b614">一手</span>
+            <span class="tag">stat</span>
+            
+            
+            <span class="time">1 天前</span>
+          </div>
+          <h3>最高法院驳回缅因州学童疫苗要求宗教豁免的紧急上诉</h3>
+          <p>最高法院拒绝为缅因州家长提供入学疫苗要求豁免；这些家长称接种规定违背其宗教信仰。</p>
+          <div class="foot"><span class="score">权重 34.0</span><span class="fb" data-kind="up" data-url="https://www.statnews.com/2026/12/04/school-vaccine-exemptions-supreme-court-rejects-vaccine-mandate-challenge" title="有用：以后多推这类">👍</span><span class="fb" data-kind="down" data-url="https://www.statnews.com/2026/12/04/school-vaccine-exemptions-supreme-court-rejects-vaccine-mandate-challenge" title="没用：以后少推这类">👎</span></div>
+        </div>
+      </a>
+      <a class="card" data-region="overseas" data-deal="0" data-layer="primary" data-topic="0" data-source="endpoints" href="/get_information/aidd/items/423.html" target="_blank" rel="noopener" title="Jazz says epilepsy drug achieved &#x27;profound&#x27; reduction in seizures in early study">
+        <div class="bar" style="background:#f472b6"></div>
+        <div class="body">
+          <div class="meta">
+            <span class="badge" style="color:#f472b6;border-color:#f472b633;background:#f472b614">一手</span>
+            <span class="tag">endpoints</span>
+            
+            
+            <span class="time">1 天前</span>
+          </div>
+          <h3>Jazz称癫痫药物早期研究显著减少发作</h3>
+          <p>Jazz Pharmaceuticals表示，其试验药物JZP6979使一小组罕见遗传性癫痫患者的发作频率至少降低50%。结果……</p>
+          <div class="foot"><span class="score">权重 51.1</span><span class="fb" data-kind="up" data-url="https://endpoints.news/jazz-says-epilepsy-drug-achieved-profound-reduction-in-seizures-in-early-study" title="有用：以后多推这类">👍</span><span class="fb" data-kind="down" data-url="https://endpoints.news/jazz-says-epilepsy-drug-achieved-profound-reduction-in-seizures-in-early-study" title="没用：以后少推这类">👎</span></div>
+        </div>
+      </a>
+      <a class="card" data-region="overseas" data-deal="0" data-layer="primary" data-topic="0" data-source="stat" href="/get_information/aidd/items/422.html" target="_blank" rel="noopener" title="STAT+: Jazz reports promising data from $820 million rare epilepsy drug">
+        <div class="bar" style="background:#f472b6"></div>
+        <div class="body">
+          <div class="meta">
+            <span class="badge" style="color:#f472b6;border-color:#f472b633;background:#f472b614">一手</span>
+            <span class="tag">stat</span>
+            
+            
+            <span class="time">1 天前</span>
+          </div>
+          <h3>STAT+：Jazz公布价值8.2亿美元的罕见癫痫药积极数据</h3>
+          <p>在一项针对严重儿童癫痫的小型试验中，每位患者的癫痫发作频率都至少降低了50%。</p>
+          <div class="foot"><span class="score">权重 65.5</span><span class="fb" data-kind="up" data-url="https://www.statnews.com/2026/12/04/jazz-pharmaceuticals-kcnt1-epilepsy-drug-phase-1-trial-results" title="有用：以后多推这类">👍</span><span class="fb" data-kind="down" data-url="https://www.statnews.com/2026/12/04/jazz-pharmaceuticals-kcnt1-epilepsy-drug-phase-1-trial-results" title="没用：以后少推这类">👎</span></div>
+        </div>
+      </a>
+      <a class="card" data-region="overseas" data-deal="0" data-layer="primary" data-topic="0" data-source="google_research" href="/get_information/aidd/items/424.html" target="_blank" rel="noopener" title="Commitment tuning: Training reasoning models without annotated rationales">
+        <div class="bar" style="background:#f472b6"></div>
+        <div class="body">
+          <div class="meta">
+            <span class="badge" style="color:#f472b6;border-color:#f472b633;background:#f472b614">一手</span>
+            <span class="tag">google_research</span>
+            
+            
+            <span class="time">1 天前</span>
+          </div>
+          <h3>承诺调优：无需标注推理过程训练推理模型</h3>
+          <p>综合科学</p>
+          <div class="foot"><span class="score">权重 33.7</span><span class="fb" data-kind="up" data-url="https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales" title="有用：以后多推这类">👍</span><span class="fb" data-kind="down" data-url="https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales" title="没用：以后少推这类">👎</span></div>
+        </div>
+      </a>
+      <a class="card" data-region="overseas" data-deal="0" data-layer="primary" data-topic="0" data-source="endpoints" href="/get_information/aidd/items/426.html" target="_blank" rel="noopener" title="Details about gene therapy death raise questions about brain-targeting approach">
+        <div class="bar" style="background:#f472b6"></div>
+        <div class="body">
+          <div class="meta">
+            <span class="badge" style="color:#f472b6;border-color:#f472b633;background:#f472b614">一手</span>
+            <span class="tag">endpoints</span>
+            
+            
+            <span class="time">1 天前</span>
+          </div>
+          <h3>基因治疗死亡细节引发对脑靶向方案的疑问</h3>
+          <p>去年，一名幼童在接受通过输液向大脑递送基因的治疗后死亡。</p>
+          <div class="foot"><span class="score">权重 56.6</span><span class="fb" data-kind="up" data-url="https://endpoints.news/details-about-gene-therapy-death-raise-questions-about-brain-targeting-approach" title="有用：以后多推这类">👍</span><span class="fb" data-kind="down" data-url="https://endpoints.news/details-about-gene-therapy-death-raise-questions-about-brain-targeting-approach" title="没用：以后少推这类">👎</span></div>
+        </div>
+      </a>
+      <a class="card" data-region="overseas" data-deal="0" data-layer="primary" data-topic="0" data-source="endpoints" href="/get_information/aidd/items/427.html" target="_blank" rel="noopener" title="Roche probes &#x27;potential&#x27; cyber incident; Arrowhead provides Ph1/2a obesity data">
+        <div class="bar" style="background:#f472b6"></div>
+        <div class="body">
+          <div class="meta">
+            <span class="badge" style="color:#f472b6;border-color:#f472b633;background:#f472b614">一手</span>
+            <span class="tag">endpoints</span>
+            
+            
+            <span class="time">1 天前</span>
+          </div>
+          <h3>Roche调查潜在网络事件，Arrowhead公布肥胖试验数据</h3>
+          <p>Roche启动了网络安全事件响应流程。Arrowhead公布了肥胖治疗的1/2a期试验数据。</p>
+          <div class="foot"><span class="score">权重 39.8</span><span class="fb" data-kind="up" data-url="https://endpoints.news/roche-probes-potential-cyber-incident-arrowhead-provides-ph1-2a-obesity-data" title="有用：以后多推这类">👍</span><span class="fb" data-kind="down" data-url="https://endpoints.news/roche-probes-potential-cyber-incident-arrowhead-provides-ph1-2a-obesity-data" title="没用：以后少推这类">👎</span></div>
+        </div>
+      </a>
+      <a class="card" data-region="overseas" data-deal="0" data-layer="primary" data-topic="0" data-source="stat" href="/get_information/aidd/items/425.html" target="_blank" rel="noopener" title="STAT+: Up and down the ladder: The latest comings and goings">
+        <div class="bar" style="background:#f472b6"></div>
+        <div class="body">
+          <div class="meta">
+            <span class="badge" style="color:#f472b6;border-color:#f472b633;background:#f472b614">一手</span>
+            <span class="tag">stat</span>
+            
+            
+            <span class="time">1 天前</span>
+          </div>
+          <h3>STAT+：制药行业最新人事变动</h3>
+          <p>从新员工入职、离职到晋升和调岗，以下是制药行业近期的人事变动。</p>
+          <div class="foot"><span class="score">权重 28.6</span><span class="fb" data-kind="up" data-url="https://www.statnews.com/pharmalot/2026/12/04/pharma-biotech-jobs-up-down-ladder-takeda-pfizer-merck-sanofi-bristol" title="有用：以后多推这类">👍</span><span class="fb" data-kind="down" data-url="https://www.statnews.com/pharmalot/2026/12/04/pharma-biotech-jobs-up-down-ladder-takeda-pfizer-merck-sanofi-bristol" title="没用：以后少推这类">👎</span></div>
+        </div>
+      </a>
+      <a class="card" data-region="overseas" data-deal="0" data-layer="primary" data-topic="0" data-source="plos_compbiol" href="/get_information/aidd/items/428.html" target="_blank" rel="noopener" title="HERITAGE: Hierarchical effects regression with interactions for trait analysis in genetics">
+        <div class="bar" style="background:#f472b6"></div>
+        <div class="body">
+          <div class="meta">
+            <span class="badge" style="color:#f472b6;border-color:#f472b633;background:#f472b614">一手</span>
+            <span class="tag">plos_compbiol</span>
+            
+            
+            <span class="time">1 天前</span>
+          </div>
+          <h3>HERITAGE：用于遗传性状分析的含交互项分层效应回归</h3>
+          <p>标准全基因组关联研究的边际模型无法捕捉来自亲属的间接遗传效应。</p>
+          <div class="foot"><span class="score">权重 33.5</span><span class="fb" data-kind="up" data-url="https://journals.plos.org/ploscompbiol/article/asset?id=10.1371%2Fjournal.pcbi.1015006.XML" title="有用：以后多推这类">👍</span><span class="fb" data-kind="down" data-url="https://journals.plos.org/ploscompbiol/article/asset?id=10.1371%2Fjournal.pcbi.1015006.XML" title="没用：以后少推这类">👎</span></div>
+        </div>
+      </a>
+      <a class="card" data-region="overseas" data-deal="0" data-layer="primary" data-topic="0" data-source="plos_compbiol" href="/get_information/aidd/items/429.html" target="_blank" rel="noopener" title="Season-specific influenza transmission dynamics before and after the COVID-19 pandemic in the Republic of Korea: An ensemble Kalman filter approach">
+        <div class="bar" style="background:#f472b6"></div>
+        <div class="body">
+          <div class="meta">
+            <span class="badge" style="color:#f472b6;border-color:#f472b633;background:#f472b614">一手</span>
+            <span class="tag">plos_compbiol</span>
+            
+            
+            <span class="time">1 天前</span>
+          </div>
+          <h3>韩国新冠疫情前后的流感季节性传播：集合卡尔曼滤波分析</h3>
+          <p>流感传播动态因流行季而异。研究采用集合卡尔曼滤波分析韩国新冠疫情前后的流感传播。</p>
+          <div class="foot"><span class="score">权重 33.5</span><span class="fb" data-kind="up" data-url="https://journals.plos.org/ploscompbiol/article/asset?id=10.1371%2Fjournal.pcbi.1014992.XML" title="有用：以后多推这类">👍</span><span class="fb" data-kind="down" data-url="https://journals.plos.org/ploscompbiol/article/asset?id=10.1371%2Fjournal.pcbi.1014992.XML" title="没用：以后少推这类">👎</span></div>
+        </div>
+      </a>
+      <a class="card" data-region="overseas" data-deal="0" data-layer="primary" data-topic="0" data-source="plos_digitalhealth" href="/get_information/aidd/items/430.html" target="_blank" rel="noopener" title="Before and after harm involving AI: Closing the disclosure loop">
+        <div class="bar" style="background:#f472b6"></div>
+        <div class="body">
+          <div class="meta">
+            <span class="badge" style="color:#f472b6;border-color:#f472b633;background:#f472b614">一手</span>
+            <span class="tag">plos_digitalhealth</span>
+            
+            
+            <span class="time">1 天前</span>
+          </div>
+          <h3>人工智能相关伤害发生前后：完善信息披露流程</h3>
+          <p>文章探讨人工智能相关伤害发生前后的信息披露，并指出事件发生后首要关注的是患者受到的伤害。</p>
+          <div class="foot"><span class="score">权重 33.5</span><span class="fb" data-kind="up" data-url="https://journals.plos.org/digitalhealth/article/asset?id=10.1371%2Fjournal.pdig.0001876.XML" title="有用：以后多推这类">👍</span><span class="fb" data-kind="down" data-url="https://journals.plos.org/digitalhealth/article/asset?id=10.1371%2Fjournal.pdig.0001876.XML" title="没用：以后少推这类">👎</span></div>
+        </div>
+      </a>
+      <a class="card" data-region="overseas" data-deal="0" data-layer="primary" data-topic="0" data-source="plos_digitalhealth" href="/get_information/aidd/items/431.html" target="_blank" rel="noopener" title="Bots, bad actors, and best practices: A case study in community-driven online survey fraud detection">
+        <div class="bar" style="background:#f472b6"></div>
+        <div class="body">
+          <div class="meta">
+            <span class="badge" style="color:#f472b6;border-color:#f472b633;background:#f472b614">一手</span>
+            <span class="tag">plos_digitalhealth</span>
+            
+            
+            <span class="time">1 天前</span>
+          </div>
+          <h3>机器人与恶意参与者：社区主导的在线调查反欺诈案例</h3>
+          <p>案例研究探讨社区如何识别在线调查中的机器人和恶意参与者，并总结欺诈检测实践。</p>
+          <div class="foot"><span class="score">权重 33.5</span><span class="fb" data-kind="up" data-url="https://journals.plos.org/digitalhealth/article/asset?id=10.1371%2Fjournal.pdig.0001875.XML" title="有用：以后多推这类">👍</span><span class="fb" data-kind="down" data-url="https://journals.plos.org/digitalhealth/article/asset?id=10.1371%2Fjournal.pdig.0001875.XML" title="没用：以后少推这类">👎</span></div>
+        </div>
+      </a>
+      <a class="card" data-region="overseas" data-deal="0" data-layer="primary" data-topic="0" data-source="plos_digitalhealth" href="/get_information/aidd/items/432.html" target="_blank" rel="noopener" title="Capturing clinical heterogeneity: Towards rigorous, transparent, and equitable clustering in real-world healthcare data">
+        <div class="bar" style="background:#f472b6"></div>
+        <div class="body">
+          <div class="meta">
+            <span class="badge" style="color:#f472b6;border-color:#f472b633;background:#f472b614">一手</span>
+            <span class="tag">plos_digitalhealth</span>
+            
+            
+            <span class="time">1 天前</span>
+          </div>
+          <h3>刻画临床异质性：让真实世界医疗数据聚类更严谨、透明和公平</h3>
+          <p>人工智能与真实世界数据的快速发展，为患者个体化医疗带来新机会。</p>
+          <div class="foot"><span class="score">权重 29.4</span><span class="fb" data-kind="up" data-url="https://journals.plos.org/digitalhealth/article/asset?id=10.1371%2Fjournal.pdig.0001871.XML" title="有用：以后多推这类">👍</span><span class="fb" data-kind="down" data-url="https://journals.plos.org/digitalhealth/article/asset?id=10.1371%2Fjournal.pdig.0001871.XML" title="没用：以后少推这类">👎</span></div>
+        </div>
+      </a>
+      <a class="card" data-region="overseas" data-deal="0" data-layer="primary" data-topic="0" data-source="stat" href="/get_information/aidd/items/433.html" target="_blank" rel="noopener" title="New NIH proposal would get research in public much earlier">
+        <div class="bar" style="background:#f472b6"></div>
+        <div class="body">
+          <div class="meta">
+            <span class="badge" style="color:#f472b6;border-color:#f472b633;background:#f472b614">一手</span>
+            <span class="tag">stat</span>
+            
+            
+            <span class="time">1 天前</span>
+          </div>
+          <h3>NIH拟议新规将推动研究成果更早公开</h3>
+          <p>NIH负责人Jay Bhattacharya宣布，该机构拟要求所有获资助者在免费预印本平台上公开研究结果。</p>
+          <div class="foot"><span class="score">权重 44.6</span><span class="fb" data-kind="up" data-url="https://www.statnews.com/2026/12/04/health-news-nih-proposal-would-get-research-in-public-much-earlier" title="有用：以后多推这类">👍</span><span class="fb" data-kind="down" data-url="https://www.statnews.com/2026/12/04/health-news-nih-proposal-would-get-research-in-public-much-earlier" title="没用：以后少推这类">👎</span></div>
+        </div>
+      </a>
+      <a class="card" data-region="overseas" data-deal="0" data-layer="broad" data-topic="0" data-source="sciencedaily_pharm" href="/get_information/aidd/items/494.html" target="_blank" rel="noopener" title="Nearly 10,000 patients reveal what really works for knee arthritis pain">
+        <div class="bar" style="background:#38bdf8"></div>
+        <div class="body">
+          <div class="meta">
+            <span class="badge" style="color:#38bdf8;border-color:#38bdf833;background:#38bdf814">广谱</span>
+            <span class="tag">sciencedaily_pharm</span>
+            
+            
+            <span class="time">7 小时前</span>
+          </div>
+          <h3>近万名患者揭示膝关节炎疼痛的有效疗法</h3>
+          <p>一项纳入近万人的139项临床试验分析发现，膝关节支具、水疗和运动是最有希望的非药物膝骨关节炎治疗方法。</p>
+          <div class="foot"><span class="score">权重 33.4</span><span class="fb" data-kind="up" data-url="https://www.sciencedaily.com/releases/2026/12/261202040559.htm" title="有用：以后多推这类">👍</span><span class="fb" data-kind="down" data-url="https://www.sciencedaily.com/releases/2026/12/261202040559.htm" title="没用：以后少推这类">👎</span></div>
+        </div>
+      </a>
+      <a class="card" data-region="overseas" data-deal="0" data-layer="primary" data-topic="0" data-source="gen" href="/get_information/aidd/items/434.html" target="_blank" rel="noopener" title="AI Combines Histology and Transcriptomics to Uncover Hidden Tumor Features">
+        <div class="bar" style="background:#f472b6"></div>
+        <div class="body">
+          <div class="meta">
+            <span class="badge" style="color:#f472b6;border-color:#f472b633;background:#f472b614">一手</span>
+            <span class="tag">gen</span><span class="tag">+gen_aidd</span>
+            
+            
+            <span class="time">1 天前</span>
+          </div>
+          <h3>AI结合组织学和转录组学揭示隐匿的肿瘤特征</h3>
+          <p>DiSCoTME将组织学图像与空间转录组学数据结合，用于研究肿瘤微环境。</p>
+          <div class="foot"><span class="score">权重 62.9</span><span class="fb" data-kind="up" data-url="https://www.genengnews.com/topics/cancer/ai-combines-histology-and-transcriptomics-to-uncover-hidden-tumor-features" title="有用：以后多推这类">👍</span><span class="fb" data-kind="down" data-url="https://www.genengnews.com/topics/cancer/ai-combines-histology-and-transcriptomics-to-uncover-hidden-tumor-features" title="没用：以后少推这类">👎</span></div>
+        </div>
+      </a>
+      <a class="card" data-region="overseas" data-deal="0" data-layer="primary" data-topic="0" data-source="endpoints" href="/get_information/aidd/items/435.html" target="_blank" rel="noopener" title="Biogen exec to lead commercial team at Alnylam; Bristol Myers CFO is leaving for Coca-Cola">
+        <div class="bar" style="background:#f472b6"></div>
+        <div class="body">
+          <div class="meta">
+            <span class="badge" style="color:#f472b6;border-color:#f472b633;background:#f472b614">一手</span>
+            <span class="tag">endpoints</span>
+            
+            
+            <span class="time">1 天前</span>
+          </div>
+          <h3>Biogen高管将执掌Alnylam商业团队，Bristol Myers财务长将转投Coca-Cola</h3>
+          <p>Alnylam周四宣布任命Alisha Alaimo为首席商业官，招聘过程历时不到一个月。</p>
+          <div class="foot"><span class="score">权重 33.2</span><span class="fb" data-kind="up" data-url="https://endpoints.news/biogen-exec-to-lead-commercial-team-at-alnylam-bristol-myers-cfo-is-leaving-for-coca-cola" title="有用：以后多推这类">👍</span><span class="fb" data-kind="down" data-url="https://endpoints.news/biogen-exec-to-lead-commercial-team-at-alnylam-bristol-myers-cfo-is-leaving-for-coca-cola" title="没用：以后少推这类">👎</span></div>
+        </div>
+      </a>
+      <a class="card" data-region="overseas" data-deal="0" data-layer="primary" data-topic="0" data-source="stat" href="/get_information/aidd/items/436.html" target="_blank" rel="noopener" title="STAT+: Science advocates step up efforts to halt rule giving White House more say over research grants">
+        <div class="bar" style="background:#f472b6"></div>
+        <div class="body">
+          <div class="meta">
+            <span class="badge" style="color:#f472b6;border-color:#f472b633;background:#f472b614">一手</span>
+            <span class="tag">stat</span>
+            
+            
+            <span class="time">1 天前</span>
+          </div>
+          <h3>STAT+：科学界加紧阻止白宫扩大科研拨款控制权</h3>
+          <p>科学倡议人士敦促议员永久阻止白宫加强对科研拨款及其他联邦合同控制的提案。</p>
+          <div class="foot"><span class="score">权重 52.4</span><span class="fb" data-kind="up" data-url="https://www.statnews.com/2026/12/04/omb-uniform-guidance-science-advocates-lobby-against-political-control" title="有用：以后多推这类">👍</span><span class="fb" data-kind="down" data-url="https://www.statnews.com/2026/12/04/omb-uniform-guidance-science-advocates-lobby-against-political-control" title="没用：以后少推这类">👎</span></div>
+        </div>
+      </a>
+      <a class="card" data-region="overseas" data-deal="0" data-layer="primary" data-topic="0" data-source="stat" href="/get_information/aidd/items/437.html" target="_blank" rel="noopener" title="Opinion: Congress could make it easier for physicians to work with tribal patients — then cut funding">
+        <div class="bar" style="background:#f472b6"></div>
+        <div class="body">
+          <div class="meta">
+            <span class="badge" style="color:#f472b6;border-color:#f472b633;background:#f472b614">一手</span>
+            <span class="tag">stat</span>
+            
+            
+            <span class="time">1 天前</span>
+          </div>
+          <h3>观点：国会或先便利医生诊治部落患者，再削减经费</h3>
+          <p>医生Adriann Begay和Sriram Shamasunder指出，联邦政府尚未履行对部落的信托与条约义务，呼吁国会弥补缺口。</p>
+          <div class="foot"><span class="score">权重 33.0</span><span class="fb" data-kind="up" data-url="https://www.statnews.com/2026/12/04/indian-health-service-tribal-patients-doctors" title="有用：以后多推这类">👍</span><span class="fb" data-kind="down" data-url="https://www.statnews.com/2026/12/04/indian-health-service-tribal-patients-doctors" title="没用：以后少推这类">👎</span></div>
+        </div>
+      </a>
+      <a class="card" data-region="overseas" data-deal="0" data-layer="primary" data-topic="0" data-source="stat" href="/get_information/aidd/items/438.html" target="_blank" rel="noopener" title="Opinion: I’m an ICU physician. This flu season is particularly devastating">
+        <div class="bar" style="background:#f472b6"></div>
+        <div class="body">
+          <div class="meta">
+            <span class="badge" style="color:#f472b6;border-color:#f472b633;background:#f472b614">一手</span>
+            <span class="tag">stat</span>
+            
+            
+            <span class="time">1 天前</span>
+          </div>
+          <h3>观点：一名重症监护医生眼中的严峻流感季</h3>
+          <p>一名重症监护医生在评论中写道：“她给他做了晚饭。两天后的夜里，她去世了。”</p>
+          <div class="foot"><span class="score">权重 33.0</span><span class="fb" data-kind="up" data-url="https://www.statnews.com/2026/12/04/flu-season-influenza-a-h1n1-vaccination-icu-doctor" title="有用：以后多推这类">👍</span><span class="fb" data-kind="down" data-url="https://www.statnews.com/2026/12/04/flu-season-influenza-a-h1n1-vaccination-icu-doctor" title="没用：以后少推这类">👎</span></div>
+        </div>
+      </a>
+      <a class="card" data-region="overseas" data-deal="0" data-layer="primary" data-topic="0" data-source="pubmed_aidd_dl" href="/get_information/aidd/items/472.html" target="_blank" rel="noopener" title="Hit identification and optimization in the era of AI/ML-powered drug discovery.">
+        <div class="bar" style="background:#f472b6"></div>
+        <div class="body">
+          <div class="meta">
+            <span class="badge" style="color:#f472b6;border-color:#f472b633;background:#f472b614">一手</span>
+            <span class="tag">pubmed_aidd_dl</span>
+            
+            
+            <span class="time">2 天前</span>
+          </div>
+          <h3>AI与机器学习驱动的药物发现中的命中化合物识别与优化</h3>
+          <p>药物发现与开发耗时长、成本高，且候选药物淘汰率高，许多医疗需求仍未得到满足。</p>
+          <div class="foot"><span class="score">权重 35.3</span><span class="fb" data-kind="up" data-url="https://pubmed.ncbi.nlm.nih.gov/43134081" title="有用：以后多推这类">👍</span><span class="fb" data-kind="down" data-url="https://pubmed.ncbi.nlm.nih.gov/43134081" title="没用：以后少推这类">👎</span></div>
+        </div>
+      </a>
+      <a class="card" data-region="overseas" data-deal="0" data-layer="primary" data-topic="0" data-source="nature_ml" href="/get_information/aidd/items/459.html" target="_blank" rel="noopener" title="Simulating the cell: from prediction to planning">
+        <div class="bar" style="background:#f472b6"></div>
+        <div class="body">
+          <div class="meta">
+            <span class="badge" style="color:#f472b6;border-color:#f472b633;background:#f472b614">一手</span>
+            <span class="tag">nature_ml</span>
+            
+            
+            <span class="time">2 天前</span>
+          </div>
+          <h3>细胞模拟：从预测到规划</h3>
+          <p></p>
+          <div class="foot"><span class="score">权重 27.2</span><span class="fb" data-kind="up" data-url="https://www.nature.com/articles/s41592-026-03359-5" title="有用：以后多推这类">👍</span><span class="fb" data-kind="down" data-url="https://www.nature.com/articles/s41592-026-03359-5" title="没用：以后少推这类">👎</span></div>
+        </div>
+      </a>
+      <a class="card" data-region="overseas" data-deal="0" data-layer="primary" data-topic="0" data-source="nature_ml" href="/get_information/aidd/items/454.html" target="_blank" rel="noopener" title="Every architecture is an assumption about the world">
+        <div class="bar" style="background:#f472b6"></div>
+        <div class="body">
+          <div class="meta">
+            <span class="badge" style="color:#f472b6;border-color:#f472b633;background:#f472b614">一手</span>
+            <span class="tag">nature_ml</span>
+            
+            
+            <span class="time">2 天前</span>
+          </div>
+          <h3>每种架构都隐含着对世界的假设</h3>
+          <p></p>
+          <div class="foot"><span class="score">权重 32.0</span><span class="fb" data-kind="up" data-url="https://www.nature.com/articles/s41592-026-03372-8" title="有用：以后多推这类">👍</span><span class="fb" data-kind="down" data-url="https://www.nature.com/articles/s41592-026-03372-8" title="没用：以后少推这类">👎</span></div>
+        </div>
+      </a>
+      <a class="card" data-region="overseas" data-deal="0" data-layer="primary" data-topic="0" data-source="nature_drugdisc_aidd" href="/get_information/aidd/items/460.html" target="_blank" rel="noopener" title="Statistical evaluation of degree-based topological indices for ranking fibromyalgia drugs using multi-criteria decision-making">
+        <div class="bar" style="background:#f472b6"></div>
+        <div class="body">
+          <div class="meta">
+            <span class="badge" style="color:#f472b6;border-color:#f472b633;background:#f472b614">一手</span>
+            <span class="tag">nature_drugdisc_aidd</span>
+            
+            
+            <span class="time">2 天前</span>
+          </div>
+          <h3>纤维肌痛药物多准则排序中基于度的拓扑指数的统计评估</h3>
+          <p></p>
+          <div class="foot"><span class="score">权重 23.2</span><span class="fb" data-kind="up" data-url="https://www.nature.com/articles/s41598-026-83034-z" title="有用：以后多推这类">👍</span><span class="fb" data-kind="down" data-url="https://www.nature.com/articles/s41598-026-83034-z" title="没用：以后少推这类">👎</span></div>
+        </div>
+      </a>
+      <a class="card" data-region="overseas" data-deal="0" data-layer="primary" data-topic="0" data-source="nature_drugdisc_aidd" href="/get_information/aidd/items/461.html" target="_blank" rel="noopener" title="Ergosterol ameliorates hypoxic-ischemic encephalopathy in mice via Akt/GSK-3β pathway activation">
+        <div class="bar" style="background:#f472b6"></div>
+        <div class="body">
+          <div class="meta">
+            <span class="badge" style="color:#f472b6;border-color:#f472b633;background:#f472b614">一手</span>
+            <span class="tag">nature_drugdisc_aidd</span>
+            
+            
+            <span class="time">2 天前</span>
+          </div>
+          <h3>麦角固醇激活Akt/GSK-3β通路缓解小鼠缺氧缺血性脑病</h3>
+          <p></p>
+          <div class="foot"><span class="score">权重 28.0</span><span class="fb" data-kind="up" data-url="https://www.nature.com/articles/s41598-026-83262-3" title="有用：以后多推这类">👍</span><span class="fb" data-kind="down" data-url="https://www.nature.com/articles/s41598-026-83262-3" title="没用：以后少推这类">👎</span></div>
+        </div>
+      </a>
+      <a class="card" data-region="overseas" data-deal="0" data-layer="primary" data-topic="0" data-source="nature_drugdisc_aidd" href="/get_information/aidd/items/462.html" target="_blank" rel="noopener" title="Synergistic inhibition of PI3K and HSP90 enhanced antitumorigenic efficacy in adrenocortical carcinoma">
+        <div class="bar" style="background:#f472b6"></div>
+        <div class="body">
+          <div class="meta">
+            <span class="badge" style="color:#f472b6;border-color:#f472b633;background:#f472b614">一手</span>
+            <span class="tag">nature_drugdisc_aidd</span>
+            
+            
+            <span class="time">2 天前</span>
+          </div>
+          <h3>协同抑制PI3K和HSP90增强对肾上腺皮质癌的抗肿瘤作用</h3>
+          <p></p>
+          <div class="foot"><span class="score">权重 26.4</span><span class="fb" data-kind="up" data-url="https://www.nature.com/articles/s41698-026-01775-6" title="有用：以后多推这类">👍</span><span class="fb" data-kind="down" data-url="https://www.nature.com/articles/s41698-026-01775-6" title="没用：以后少推这类">👎</span></div>
+        </div>
+      </a>
+      <a class="card" data-region="overseas" data-deal="0" data-layer="primary" data-topic="0" data-source="nature_drugdisc_aidd" href="/get_information/aidd/items/463.html" target="_blank" rel="noopener" title="Integrated bioinformatics and experimental validation of ferroptosis-related hub genes and exploratory compounds in polycystic ovary syndrome">
+        <div class="bar" style="background:#f472b6"></div>
+        <div class="body">
+          <div class="meta">
+            <span class="badge" style="color:#f472b6;border-color:#f472b633;background:#f472b614">一手</span>
+            <span class="tag">nature_drugdisc_aidd</span>
+            
+            
+            <span class="time">2 天前</span>
+          </div>
+          <h3>多囊卵巢综合征铁死亡枢纽基因与候选化合物的生信分析和实验验证</h3>
+          <p></p>
+          <div class="foot"><span class="score">权重 26.4</span><span class="fb" data-kind="up" data-url="https://www.nature.com/articles/s41598-026-82068-7" title="有用：以后多推这类">👍</span><span class="fb" data-kind="down" data-url="https://www.nature.com/articles/s41598-026-82068-7" title="没用：以后少推这类">👎</span></div>
+        </div>
+      </a>
+      <a class="card" data-region="overseas" data-deal="0" data-layer="primary" data-topic="0" data-source="nature_drugdisc_aidd" href="/get_information/aidd/items/464.html" target="_blank" rel="noopener" title="Natural killer cell-derived exosomal and liposomal CB1R agonist-driven ACPA delivery platforms target non-small cell lung cancer">
+        <div class="bar" style="background:#f472b6"></div>
+        <div class="body">
+          <div class="meta">
+            <span class="badge" style="color:#f472b6;border-color:#f472b633;background:#f472b614">一手</span>
+            <span class="tag">nature_drugdisc_aidd</span>
+            
+            
+            <span class="time">2 天前</span>
+          </div>
+          <h3>靶向非小细胞肺癌的自然杀伤细胞外泌体与脂质体ACPA递送平台</h3>
+          <p></p>
+          <div class="foot"><span class="score">权重 25.6</span><span class="fb" data-kind="up" data-url="https://www.nature.com/articles/s41598-026-80323-5" title="有用：以后多推这类">👍</span><span class="fb" data-kind="down" data-url="https://www.nature.com/articles/s41598-026-80323-5" title="没用：以后少推这类">👎</span></div>
+        </div>
+      </a>
+      <a class="card" data-region="overseas" data-deal="0" data-layer="primary" data-topic="0" data-source="nature_drugdisc_aidd" href="/get_information/aidd/items/465.html" target="_blank" rel="noopener" title="Development and characterization of honey and nanohydroxyapatite-incorporated composite hydrogels for burn wound healing">
+        <div class="bar" style="background:#f472b6"></div>
+        <div class="body">
+          <div class="meta">
+            <span class="badge" style="color:#f472b6;border-color:#f472b633;background:#f472b614">一手</span>
+            <span class="tag">nature_drugdisc_aidd</span>
+            
+            
+            <span class="time">2 天前</span>
+          </div>
+          <h3>用于烧伤创面愈合的蜂蜜与纳米羟基磷灰石复合水凝胶的制备与表征</h3>
+          <p></p>
+          <div class="foot"><span class="score">权重 27.2</span><span class="fb" data-kind="up" data-url="https://www.nature.com/articles/s41598-026-81921-z" title="有用：以后多推这类">👍</span><span class="fb" data-kind="down" data-url="https://www.nature.com/articles/s41598-026-81921-z" title="没用：以后少推这类">👎</span></div>
+        </div>
+      </a>
+      <a class="card" data-region="overseas" data-deal="0" data-layer="primary" data-topic="0" data-source="nature_drugdisc_aidd" href="/get_information/aidd/items/466.html" target="_blank" rel="noopener" title="Anticancer activity of auranofin in drug-resistant acidic environments">
+        <div class="bar" style="background:#f472b6"></div>
+        <div class="body">
+          <div class="meta">
+            <span class="badge" style="color:#f472b6;border-color:#f472b633;background:#f472b614">一手</span>
+            <span class="tag">nature_drugdisc_aidd</span>
+            
+            
+            <span class="time">2 天前</span>
+          </div>
+          <h3>金诺芬在耐药性酸性环境中的抗癌活性</h3>
+          <p></p>
+          <div class="foot"><span class="score">权重 36.8</span><span class="fb" data-kind="up" data-url="https://www.nature.com/articles/s41598-026-81156-y" title="有用：以后多推这类">👍</span><span class="fb" data-kind="down" data-url="https://www.nature.com/articles/s41598-026-81156-y" title="没用：以后少推这类">👎</span></div>
+        </div>
+      </a>
+      <a class="card" data-region="overseas" data-deal="0" data-layer="primary" data-topic="0" data-source="nature_drugdisc_aidd" href="/get_information/aidd/items/467.html" target="_blank" rel="noopener" title="The protective effect of Jiawei-WuBei-San on alcohol-induced gastric ulcers in mice and its antioxidant stress mechanism">
+        <div class="bar" style="background:#f472b6"></div>
+        <div class="body">
+          <div class="meta">
+            <span class="badge" style="color:#f472b6;border-color:#f472b633;background:#f472b614">一手</span>
+            <span class="tag">nature_drugdisc_aidd</span>
+            
+            
+            <span class="time">2 天前</span>
+          </div>
+          <h3>加味乌贝散对小鼠酒精性胃溃疡的保护作用及抗氧化应激机制</h3>
+          <p></p>
+          <div class="foot"><span class="score">权重 28.8</span><span class="fb" data-kind="up" data-url="https://www.nature.com/articles/s41598-026-82788-w" title="有用：以后多推这类">👍</span><span class="fb" data-kind="down" data-url="https://www.nature.com/articles/s41598-026-82788-w" title="没用：以后少推这类">👎</span></div>
+        </div>
+      </a>
+      <a class="card" data-region="overseas" data-deal="0" data-layer="primary" data-topic="0" data-source="nature_drugdisc_aidd" href="/get_information/aidd/items/468.html" target="_blank" rel="noopener" title="An efficient novel one-pot synthesis of 2-acetamido-2-ylidene-4-thiazolidinones multicomponent and ultrasound-assisted green synthesis, molecular docking and insecticidal screening">
+        <div class="bar" style="background:#f472b6"></div>
+        <div class="body">
+          <div class="meta">
+            <span class="badge" style="color:#f472b6;border-color:#f472b633;background:#f472b614">一手</span>
+            <span class="tag">nature_drugdisc_aidd</span>
+            
+            
+            <span class="time">2 天前</span>
+          </div>
+          <h3>2-乙酰氨基-2-亚基-4-噻唑烷酮的一锅合成、分子对接与杀虫活性筛选</h3>
+          <p></p>
+          <div class="foot"><span class="score">权重 32.0</span><span class="fb" data-kind="up" data-url="https://www.nature.com/articles/s41598-026-54654-2" title="有用：以后多推这类">👍</span><span class="fb" data-kind="down" data-url="https://www.nature.com/articles/s41598-026-54654-2" title="没用：以后少推这类">👎</span></div>
+        </div>
+      </a>
+      <a class="card" data-region="overseas" data-deal="0" data-layer="broad" data-topic="0" data-source="pharmafile" href="/get_information/aidd/items/495.html" target="_blank" rel="noopener" title="How innovation is tackling the hidden risk of secondary damage from TBI">
+        <div class="bar" style="background:#38bdf8"></div>
+        <div class="body">
+          <div class="meta">
+            <span class="badge" style="color:#38bdf8;border-color:#38bdf833;background:#38bdf814">广谱</span>
+            <span class="tag">pharmafile</span>
+            
+            
+            <span class="time">15 小时前</span>
+          </div>
+          <h3>创新如何应对TBI继发性损伤这一隐性风险</h3>
+          <p>作者：Fiona Schaefer。英国1至40岁人群中，头部损伤是死亡和残疾最常见的原因；令人意外的是，20%</p>
+          <div class="foot"><span class="score">权重 24.6</span><span class="fb" data-kind="up" data-url="https://pharmafile.com/features/how-innovation-is-tackling-the-hidden-risk-of-secondary-damage-from-tbi" title="有用：以后多推这类">👍</span><span class="fb" data-kind="down" data-url="https://pharmafile.com/features/how-innovation-is-tackling-the-hidden-risk-of-secondary-damage-from-tbi" title="没用：以后少推这类">👎</span></div>
+        </div>
+      </a>
+      <a class="card" data-region="overseas" data-deal="0" data-layer="broad" data-topic="0" data-source="pharmafile" href="/get_information/aidd/items/496.html" target="_blank" rel="noopener" title="Five Facts about Traumatic Brain Injury">
+        <div class="bar" style="background:#38bdf8"></div>
+        <div class="body">
+          <div class="meta">
+            <span class="badge" style="color:#38bdf8;border-color:#38bdf833;background:#38bdf814">广谱</span>
+            <span class="tag">pharmafile</span>
+            
+            
+            <span class="time">15 小时前</span>
+          </div>
+          <h3>关于创伤性脑损伤的五项事实</h3>
+          <p>2021年全球估计新增创伤性脑损伤病例2080万例，约3790万人仍承受其影响。创伤性脑损伤是导致死亡和残疾的主要原因。</p>
+          <div class="foot"><span class="score">权重 31.4</span><span class="fb" data-kind="up" data-url="https://pharmafile.com/features/five-facts-about-traumatic-brain-injury" title="有用：以后多推这类">👍</span><span class="fb" data-kind="down" data-url="https://pharmafile.com/features/five-facts-about-traumatic-brain-injury" title="没用：以后少推这类">👎</span></div>
+        </div>
+      </a>
+      <a class="card" data-region="overseas" data-deal="0" data-layer="broad" data-topic="0" data-source="pharmafile" href="/get_information/aidd/items/497.html" target="_blank" rel="noopener" title="Patient retention starts before the first clinical trial visit">
+        <div class="bar" style="background:#38bdf8"></div>
+        <div class="body">
+          <div class="meta">
+            <span class="badge" style="color:#38bdf8;border-color:#38bdf833;background:#38bdf814">广谱</span>
+            <span class="tag">pharmafile</span>
+            
+            
+            <span class="time">16 小时前</span>
+          </div>
+          <h3>患者留存工作始于首次临床试验访视前</h3>
+          <p>Suvoda礼宾服务副总裁Trish Maguire结合十年临床试验经验，通过Suvoda旗下Greenphire Travel统筹患者出行支持。</p>
+          <div class="foot"><span class="score">权重 31.2</span><span class="fb" data-kind="up" data-url="https://pharmafile.com/features/patient-retention-starts-before-the-first-clinical-trial-visit" title="有用：以后多推这类">👍</span><span class="fb" data-kind="down" data-url="https://pharmafile.com/features/patient-retention-starts-before-the-first-clinical-trial-visit" title="没用：以后少推这类">👎</span></div>
+        </div>
+      </a>
+      <a class="card" data-region="overseas" data-deal="0" data-layer="broad" data-topic="1" data-source="biopharmadive" href="/get_information/aidd/items/421.html" target="_blank" rel="noopener" title="The week in charts: the FDA’s revolving door">
+        <div class="bar" style="background:#38bdf8"></div>
+        <div class="body">
+          <div class="meta">
+            <span class="badge" style="color:#38bdf8;border-color:#38bdf833;background:#38bdf814">广谱</span>
+            <span class="tag">biopharmadive</span>
+            <span class="badge" style="color:#f472b6;border-color:#f472b633;background:#f472b614">AI</span>
+            
+            <span class="time">1 天前</span>
+          </div>
+          <h3>图表看一周：FDA高层人事更迭</h3>
+          <p>BioPharma Dive最新一期以可视化为主的系列报道，审视FDA最高层前所未有的人事更迭。</p>
+          <div class="foot"><span class="score">权重 31.7</span><span class="fb" data-kind="up" data-url="https://www.biopharmadive.com/news/biotech-charts-fda-leadership-changes-pd1-vegf-stocks/876410" title="有用：以后多推这类">👍</span><span class="fb" data-kind="down" data-url="https://www.biopharmadive.com/news/biotech-charts-fda-leadership-changes-pd1-vegf-stocks/876410" title="没用：以后少推这类">👎</span></div>
+        </div>
+      </a>
+      <a class="card" data-region="overseas" data-deal="0" data-layer="broad" data-topic="0" data-source="pharmavoice" href="/get_information/aidd/items/469.html" target="_blank" rel="noopener" title="J&amp;J invests $850M to expand manufacturing in California, Puerto Rico">
+        <div class="bar" style="background:#38bdf8"></div>
+        <div class="body">
+          <div class="meta">
+            <span class="badge" style="color:#38bdf8;border-color:#38bdf833;background:#38bdf814">广谱</span>
+            <span class="tag">pharmavoice</span>
+            
+            
+            <span class="time">1 天前</span>
+          </div>
+          <h3>J&amp;J投资8.5亿美元扩建加州和波多黎各的生产设施</h3>
+          <p>这些设施属于Johnson &amp; Johnson在美国投入550亿美元用于制造、研发及技术的整体计划。</p>
+          <div class="foot"><span class="score">权重 35.8</span><span class="fb" data-kind="up" data-url="https://www.pharmavoice.com/news/jj-invests-850m-to-expand-manufacturing-in-california-puerto-rico/876411" title="有用：以后多推这类">👍</span><span class="fb" data-kind="down" data-url="https://www.pharmavoice.com/news/jj-invests-850m-to-expand-manufacturing-in-california-puerto-rico/876411" title="没用：以后少推这类">👎</span></div>
+        </div>
+      </a>
+      <a class="card" data-region="overseas" data-deal="0" data-layer="broad" data-topic="0" data-source="biopharmadive" href="/get_information/aidd/items/470.html" target="_blank" rel="noopener" title="Google deepens clinical AI push with new open model for developers">
+        <div class="bar" style="background:#38bdf8"></div>
+        <div class="body">
+          <div class="meta">
+            <span class="badge" style="color:#38bdf8;border-color:#38bdf833;background:#38bdf814">广谱</span>
+            <span class="tag">biopharmadive</span>
+            
+            
+            <span class="time">1 天前</span>
+          </div>
+          <h3>Google面向开发者发布开放式临床AI模型</h3>
+          <p>Google推出开放式医疗AI模型MedGemma 2。该模型经过训练，可解析电子健康记录和医学文献，供开发者构建临床工具。</p>
+          <div class="foot"><span class="score">权重 27.5</span><span class="fb" data-kind="up" data-url="https://www.biopharmadive.com/news/google-deepens-clinical-ai-push-with-new-open-model-for-developers/876399" title="有用：以后多推这类">👍</span><span class="fb" data-kind="down" data-url="https://www.biopharmadive.com/news/google-deepens-clinical-ai-push-with-new-open-model-for-developers/876399" title="没用：以后少推这类">👎</span></div>
+        </div>
+      </a>
+      <a class="card" data-region="overseas" data-deal="0" data-layer="broad" data-topic="0" data-source="labiotech" href="/get_information/aidd/items/471.html" target="_blank" rel="noopener" title="Top biotech deals in November 2026">
+        <div class="bar" style="background:#38bdf8"></div>
+        <div class="body">
+          <div class="meta">
+            <span class="badge" style="color:#38bdf8;border-color:#38bdf833;background:#38bdf814">广谱</span>
+            <span class="tag">labiotech</span>
+            
+            
+            <span class="time">1 天前</span>
+          </div>
+          <h3>2026年11月生物技术领域主要交易</h3>
+          <p>11月生物技术领域的交易数量减少。金额最高的医药收购案是Sanofi以410亿美元收购Insmed。</p>
+          <div class="foot"><span class="score">权重 39.8</span><span class="fb" data-kind="up" data-url="https://www.labiotech.eu/trends-news/biotech-deals-november-2026" title="有用：以后多推这类">👍</span><span class="fb" data-kind="down" data-url="https://www.labiotech.eu/trends-news/biotech-deals-november-2026" title="没用：以后少推这类">👎</span></div>
+        </div>
+      </a>
+      <a class="card" data-region="overseas" data-deal="0" data-layer="broad" data-topic="0" data-source="biopharmadive" href="/get_information/aidd/items/475.html" target="_blank" rel="noopener" title="Vaxcyte data sparks investor angst; Ardelyx cuts staff">
+        <div class="bar" style="background:#38bdf8"></div>
+        <div class="body">
+          <div class="meta">
+            <span class="badge" style="color:#38bdf8;border-color:#38bdf833;background:#38bdf814">广谱</span>
+            <span class="tag">biopharmadive</span>
+            
+            
+            <span class="time">1 天前</span>
+          </div>
+          <h3>Vaxcyte数据引发投资者担忧，Ardelyx裁员</h3>
+          <p>新数据显示，Pfizer的新一代肺炎球菌疫苗在婴儿中可能优于Vaxcyte的同类疫苗。Incyte正寻求扩大药品获批适用范围。</p>
+          <div class="foot"><span class="score">权重 34.1</span><span class="fb" data-kind="up" data-url="https://www.biopharmadive.com/news/vaxcyte-infant-ardelyx-layoffs-gsk-shingrix-incyte-ozempic/876220" title="有用：以后多推这类">👍</span><span class="fb" data-kind="down" data-url="https://www.biopharmadive.com/news/vaxcyte-infant-ardelyx-layoffs-gsk-shingrix-incyte-ozempic/876220" title="没用：以后少推这类">👎</span></div>
+        </div>
+      </a>
+      <a class="card" data-region="overseas" data-deal="0" data-layer="broad" data-topic="0" data-source="pharmafile" href="/get_information/aidd/items/476.html" target="_blank" rel="noopener" title="Millions of reminders: where the NHS can free up specialist time now">
+        <div class="bar" style="background:#38bdf8"></div>
+        <div class="body">
+          <div class="meta">
+            <span class="badge" style="color:#38bdf8;border-color:#38bdf833;background:#38bdf814">广谱</span>
+            <span class="tag">pharmafile</span>
+            
+            
+            <span class="time">1 天前</span>
+          </div>
+          <h3>数百万条提醒：NHS眼下可如何腾出专科医生的时间</h3>
+          <p>Kevin Moore教授指出，NHS及其他医疗系统仅靠增聘人员无法消除候诊积压，专科医生用于安抚患者的时间也占用有限的工作时间。</p>
+          <div class="foot"><span class="score">权重 27.1</span><span class="fb" data-kind="up" data-url="https://pharmafile.com/features/millions-of-reminders-where-the-nhs-can-free-up-specialist-time-now" title="有用：以后多推这类">👍</span><span class="fb" data-kind="down" data-url="https://pharmafile.com/features/millions-of-reminders-where-the-nhs-can-free-up-specialist-time-now" title="没用：以后少推这类">👎</span></div>
+        </div>
+      </a>
+      <a class="card" data-region="overseas" data-deal="0" data-layer="broad" data-topic="0" data-source="manufacturingchemist" href="/get_information/aidd/items/477.html" target="_blank" rel="noopener" title="AI in pharma round-up: Palantir, Tecan and Novalix advance industrial applications">
+        <div class="bar" style="background:#38bdf8"></div>
+        <div class="body">
+          <div class="meta">
+            <span class="badge" style="color:#38bdf8;border-color:#38bdf833;background:#38bdf814">广谱</span>
+            <span class="tag">manufacturingchemist</span>
+            
+            
+            <span class="time">1 天前</span>
+          </div>
+          <h3>制药AI动态：Palantir、Tecan和Novalix推进工业应用</h3>
+          <p>近期公布的合作与技术发布显示，人工智能正进入制药生产环节。</p>
+          <div class="foot"><span class="score">权重 30.8</span><span class="fb" data-kind="up" data-url="https://www.manufacturingchemist.com/ai-pharma-manufacturing-palantir-tecan-novalix-nvidia" title="有用：以后多推这类">👍</span><span class="fb" data-kind="down" data-url="https://www.manufacturingchemist.com/ai-pharma-manufacturing-palantir-tecan-novalix-nvidia" title="没用：以后少推这类">👎</span></div>
+        </div>
+      </a>
+      <a class="card" data-region="overseas" data-deal="0" data-layer="broad" data-topic="0" data-source="biotechniques" href="/get_information/aidd/items/230.html" target="_blank" rel="noopener" title="The 12 days of BioTechniques: 2026">
+        <div class="bar" style="background:#38bdf8"></div>
+        <div class="body">
+          <div class="meta">
+            <span class="badge" style="color:#38bdf8;border-color:#38bdf833;background:#38bdf814">广谱</span>
+            <span class="tag">biotechniques</span>
+            
+            
+            <span class="time">1 天前</span>
+          </div>
+          <h3>BioTechniques 2026 年度精选：12 日特辑</h3>
+          <p>假日季到来，BioTechniques 将在为期 12 天的特辑中，逐日介绍过去一年的精选内容。</p>
+          <div class="foot"><span class="score">权重 25.9</span><span class="fb" data-kind="up" data-url="https://www.biotechniques.com/news/the-12-days-of-biotechniques-2026" title="有用：以后多推这类">👍</span><span class="fb" data-kind="down" data-url="https://www.biotechniques.com/news/the-12-days-of-biotechniques-2026" title="没用：以后少推这类">👎</span></div>
+        </div>
+      </a>
+      <a class="card" data-region="overseas" data-deal="0" data-layer="broad" data-topic="0" data-source="labiotech" href="/get_information/aidd/items/478.html" target="_blank" rel="noopener" title="Provirex: The German biotech pursuing a first-in-class HIV cure">
+        <div class="bar" style="background:#38bdf8"></div>
+        <div class="body">
+          <div class="meta">
+            <span class="badge" style="color:#38bdf8;border-color:#38bdf833;background:#38bdf814">广谱</span>
+            <span class="tag">labiotech</span>
+            
+            
+            <span class="time">1 天前</span>
+          </div>
+          <h3>德国生物技术公司Provirex探索同类首创HIV治愈疗法</h3>
+          <p>Provirex首席执行官Jan Claas-von Jachmann博士谈及HIV功能性治愈的含义，以及此类疗法能否惠及最需要的患者。</p>
+          <div class="foot"><span class="score">权重 32.3</span><span class="fb" data-kind="up" data-url="https://www.labiotech.eu/podcast/provirex-the-german-biotech-pursuing-a-first-in-class-hiv-cure" title="有用：以后多推这类">👍</span><span class="fb" data-kind="down" data-url="https://www.labiotech.eu/podcast/provirex-the-german-biotech-pursuing-a-first-in-class-hiv-cure" title="没用：以后少推这类">👎</span></div>
+        </div>
+      </a>
+      <a class="card" data-region="overseas" data-deal="0" data-layer="broad" data-topic="0" data-source="manufacturingchemist" href="/get_information/aidd/items/479.html" target="_blank" rel="noopener" title="Organisations can clarify an observation respectfully">
+        <div class="bar" style="background:#38bdf8"></div>
+        <div class="body">
+          <div class="meta">
+            <span class="badge" style="color:#38bdf8;border-color:#38bdf833;background:#38bdf814">广谱</span>
+            <span class="tag">manufacturingchemist</span>
+            
+            
+            <span class="time">1 天前</span>
+          </div>
+          <h3>机构可礼貌澄清调查意见</h3>
+          <p>公司有时会对部分调查意见持异议，或认为调查人员未能获取所有相关信息。</p>
+          <div class="foot"><span class="score">权重 24.3</span><span class="fb" data-kind="up" data-url="https://www.manufacturingchemist.com/organisations-can-clarify-an-observation-respectfully" title="有用：以后多推这类">👍</span><span class="fb" data-kind="down" data-url="https://www.manufacturingchemist.com/organisations-can-clarify-an-observation-respectfully" title="没用：以后少推这类">👎</span></div>
+        </div>
+      </a>
+      <a class="card" data-region="overseas" data-deal="0" data-layer="broad" data-topic="0" data-source="pharmafile" href="/get_information/aidd/items/480.html" target="_blank" rel="noopener" title="£0.2m project to develop support resources for people with metastatic breast cancer">
+        <div class="bar" style="background:#38bdf8"></div>
+        <div class="body">
+          <div class="meta">
+            <span class="badge" style="color:#38bdf8;border-color:#38bdf833;background:#38bdf814">广谱</span>
+            <span class="tag">pharmafile</span>
+            
+            
+            <span class="time">1 天前</span>
+          </div>
+          <h3>20万英镑项目为转移性乳腺癌患者开发支持资源</h3>
+          <p>Brighton and Sussex Medical School 的研究人员获得195,673英镑资助，将为转移性乳腺癌患者开发新的支持资源。</p>
+          <div class="foot"><span class="score">权重 26.6</span><span class="fb" data-kind="up" data-url="https://pharmafile.com/news/0-2m-project-to-develop-support-resources-for-people-with-metastatic-breast-cancer" title="有用：以后多推这类">👍</span><span class="fb" data-kind="down" data-url="https://pharmafile.com/news/0-2m-project-to-develop-support-resources-for-people-with-metastatic-breast-cancer" title="没用：以后少推这类">👎</span></div>
+        </div>
+      </a>
+      <a class="card" data-region="overseas" data-deal="0" data-layer="broad" data-topic="0" data-source="manufacturingchemist" href="/get_information/aidd/items/481.html" target="_blank" rel="noopener" title="Hansa Biopharma and Insilico Medicine to create novel AI-designed enzymes">
+        <div class="bar" style="background:#38bdf8"></div>
+        <div class="body">
+          <div class="meta">
+            <span class="badge" style="color:#38bdf8;border-color:#38bdf833;background:#38bdf814">广谱</span>
+            <span class="tag">manufacturingchemist</span>
+            
+            
+            <span class="time">1 天前</span>
+          </div>
+          <h3>Hansa Biopharma与Insilico Medicine合作用AI设计新型酶</h3>
+          <p>双方将结合酶研发专长和生成式AI，从头设计用于治疗自身免疫性疾病的新型酶，并优化其效力和稳定性。</p>
+          <div class="foot"><span class="score">权重 36.2</span><span class="fb" data-kind="up" data-url="https://www.manufacturingchemist.com/hansa-biopharma-insilico-medicine-ai-novel-enzymes" title="有用：以后多推这类">👍</span><span class="fb" data-kind="down" data-url="https://www.manufacturingchemist.com/hansa-biopharma-insilico-medicine-ai-novel-enzymes" title="没用：以后少推这类">👎</span></div>
+        </div>
+      </a>
+      <a class="card" data-region="overseas" data-deal="0" data-layer="rank" data-topic="0" data-source="openrouter_free" href="/get_information/aidd/items/482.html" target="_blank" rel="noopener">
+        <div class="bar" style="background:#f59e0b"></div>
+        <div class="body">
+          <div class="meta">
+            <span class="badge" style="color:#f59e0b;border-color:#f59e0b33;background:#f59e0b14">榜单</span>
+            <span class="tag">openrouter_free</span>
+            
+            
+            <span class="time">1 天前</span>
+          </div>
+          <h3>OpenRouter 新免费模型：Tinsel Alpha</h3>
+          <p>1024K 上下文 · Tinsel Alpha is a small model for high-volume coding and tool-use tasks. Use it for focused code edits, tool calls, and pulling key information from documents. In a larger workflow,...</p>
+          <div class="foot"><span class="score">权重 20.3</span><span class="fb" data-kind="up" data-url="https://openrouter.ai/stealth/tinsel-alpha" title="有用：以后多推这类">👍</span><span class="fb" data-kind="down" data-url="https://openrouter.ai/stealth/tinsel-alpha" title="没用：以后少推这类">👎</span></div>
+        </div>
+      </a></div></section>
+  <section class="zone" data-zone="domestic"><h2>国内 · 热榜与媒体<span>1 条</span></h2><p class="zone-sub">TrendRadar 式渠道：热榜与科技媒体</p><div class="grid">
+      <a class="card" data-region="domestic" data-deal="0" data-layer="search" data-topic="0" data-source="gn_aidd_rd" href="/get_information/aidd/items/483.html" target="_blank" rel="noopener">
+        <div class="bar" style="background:#a78bfa"></div>
+        <div class="body">
+          <div class="meta">
+            <span class="badge" style="color:#a78bfa;border-color:#a78bfa33;background:#a78bfa14">搜索</span>
+            <span class="tag">gn_aidd_rd</span>
+            
+            
+            <span class="time">1 天前</span>
+          </div>
+          <h3>欧盟发布近20年来最大规模药品立法修订，确立AI应用与抗菌药研发新机制 - 中国医药创新促进会</h3>
+          <p>欧盟发布近20年来最大规模药品立法修订，确立AI应用与抗菌药研发新机制 中国医药创新促进会</p>
+          <div class="foot"><span class="score">权重 50.3</span><span class="fb" data-kind="up" data-url="https://news.google.com/rss/articles/CBMiekFVX3lxTFB0aW1vY0tKb0J2ckcyM1NhMnZVRldaREZkcE42YlY5eVlRTlo1QjByYUExWi1Kc0M1cmw0OXZleGpmSXhEdkE0dC1YNHphaFp0engwdWFxSFo2UkZseXFQT0JPVUI1Mk1HVFdWMGt1RURKay1aWVlXTnpR?oc=5" title="有用：以后多推这类">👍</span><span class="fb" data-kind="down" data-url="https://news.google.com/rss/articles/CBMiekFVX3lxTFB0aW1vY0tKb0J2ckcyM1NhMnZVRldaREZkcE42YlY5eVlRTlo1QjByYUExWi1Kc0M1cmw0OXZleGpmSXhEdkE0dC1YNHphaFp0engwdWFxSFo2UkZseXFQT0JPVUI1Mk1HVFdWMGt1RURKay1aWVlXTnpR?oc=5" title="没用：以后少推这类">👎</span></div>
+        </div>
+      </a></div></section>
+  <footer>覆盖层级：榜单 = 热度信号 · 广谱 = 稳定订阅 · 搜索 = 长尾兜底 · 社媒 = 人。悬停源标签可看通道与状态 · <a href="/get_information/aidd/topics.html" style="color:#7dd3fc;text-decoration:none;">主题 →</a> · <a href="/get_information/aidd/board.html" style="color:#7dd3fc;text-decoration:none;">运行看板 →</a> · <a href="/get_information/aidd/timeline.html" style="color:#7dd3fc;text-decoration:none;">时间线 →</a> · <a href="/archive/" style="color:#7dd3fc;text-decoration:none;">历史归档 →</a></footer>
+</div>
+<script>
+const cards = [...document.querySelectorAll('.card')];
+const zones = [...document.querySelectorAll('.zone')];
+function apply(f) {
+  cards.forEach(c => {
+    let ok;
+    if (f === 'all') ok = true;
+    else if (f === 'topic') ok = c.dataset.topic === '1';
+    else if (f === 'deal') ok = c.dataset.deal === '1';
+    else if (f === 'overseas' || f === 'domestic') ok = c.dataset.region === f;
+    else ok = c.dataset.layer === f;
+    c.style.display = ok ? '' : 'none';
+  });
+  zones.forEach(z => {
+    const any = [...z.querySelectorAll('.card')].some(c => c.style.display !== 'none');
+    z.style.display = any ? '' : 'none';
+  });
+}
+document.querySelectorAll('.f').forEach(btn => btn.addEventListener('click', () => {
+  document.querySelectorAll('.f').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  apply(btn.dataset.f);
+}));
+// 反馈：卡片是 <a>，必须拦住跳转，否则点一下按钮就打开了原文
+document.addEventListener('click', (e) => {
+  const el = e.target.closest('.fb');
+  if (!el) return;
+  e.preventDefault();
+  e.stopPropagation();
+  const url = el.dataset.url, kind = el.dataset.kind;
+  fetch('/api/feedback', {
+    method: 'POST',
+    headers: { 'content-type': 'application/json' },
+    body: JSON.stringify({ url: url, kind: kind })
+  }).then(r => r.json()).then(j => {
+    if (!j.ok) return;
+    const card = el.closest('.card');
+    card.querySelectorAll('.fb').forEach(b => b.classList.remove('on'));
+    el.classList.add('on');
+  }).catch(() => {});
+});
+</script>
+<script>
+// 双站无刷新切换：AI 主站 ⇄ AIDD 子站
+// 注入到两个站的所有 HTML 页面，拦截 .switcher 里 AI/AIDD 的点击，
+// fetch 目标页并替换 <style> + <body>，用 history.pushState 改地址栏，
+// 从而像本地 serve.py 那样在同一个页面内切换，不整页刷新。
+//
+// 同时负责修正切换器 UI：两站模板不一致（AI 新模板、AIDD 旧模板），
+// 统一由本脚本接管渲染，保证位置与样式一致。
+
+(function () {
+  "use strict";
+
+  var AI_BASE = "/get_information/";
+  var AIDD_BASE = "/get_information/aidd/";
+
+  // 当前是否在 AIDD 视图：以地址栏路径为准
+  function inAidd() {
+    return location.pathname.indexOf("/get_information/aidd") === 0;
+  }
+
+  // 统一渲染切换器：插到 body 顶部，两站长一样
+  function renderSwitcher() {
+    var oldSwitcher = document.querySelector(".switcher");
+    if (oldSwitcher) oldSwitcher.remove();
+
+    var bar = document.createElement("div");
+    bar.className = "switcher zbit-switcher";
+    bar.style.cssText =
+      "position:sticky;top:0;z-index:9999;display:flex;gap:14px;align-items:center;" +
+      "padding:8px 16px;background:rgba(251,250,248,.92);backdrop-filter:blur(8px);" +
+      "border-bottom:1px solid #eeeae2;font-size:13px;line-height:1.4";
+    var cur = inAidd() ? "aidd" : "ai";
+    [
+      ["ai", "AI", AI_BASE],
+      ["aidd", "AIDD", AIDD_BASE],
+    ].forEach(function (item) {
+      var a = document.createElement("a");
+      a.href = item[2];
+      a.textContent = item[1];
+      a.dataset.zbitSwitch = item[0];
+      a.style.cssText =
+        "text-decoration:none;color:" +
+        (item[0] === cur ? "#4a4ac4;font-weight:700" : "#6b665e") +
+        ";cursor:pointer";
+      bar.appendChild(a);
+    });
+    document.body.insertBefore(bar, document.body.firstChild);
+  }
+
+  function swap(url, push) {
+    fetch(url, { credentials: "same-origin" })
+      .then(function (r) {
+        if (!r.ok) throw new Error("HTTP " + r.status);
+        return r.text();
+      })
+      .then(function (html) {
+        var doc = new DOMParser().parseFromString(html, "text/html");
+
+        // 换标题
+        document.title = doc.title;
+
+        // 换样式：两站都是单页内嵌 <style>
+        var oldStyle = document.querySelector("head style");
+        var newStyle = doc.querySelector("head style");
+        if (newStyle) {
+          if (oldStyle) oldStyle.parentNode.replaceChild(newStyle, oldStyle);
+          else document.head.appendChild(newStyle);
+        }
+
+        // 换正文
+        document.body.innerHTML = doc.body.innerHTML;
+
+        // 地址栏（不触发跳转）
+        if (push) history.pushState({ zbit: 1 }, "", url);
+
+        // 重新渲染并绑定切换器
+        renderSwitcher();
+        window.scrollTo(0, 0);
+      })
+      .catch(function (err) {
+        // 拉取失败就退回整页跳转，保证可用
+        console.warn("[zbit-switch] fetch 失败，回退整页跳转", err);
+        location.href = url;
+      });
+  }
+
+  function onClick(e) {
+    var a = e.target.closest("a[data-zbit-switch]");
+    if (!a) return;
+    // 允许新标签页打开
+    if (e.metaKey || e.ctrlKey || e.shiftKey || e.button !== 0) return;
+    e.preventDefault();
+    swap(a.getAttribute("href"), true);
+  }
+
+  // 浏览器前进/后退
+  function onPop() {
+    swap(location.href, false);
+  }
+
+  function init() {
+    renderSwitcher();
+    document.addEventListener("click", onClick);
+    window.addEventListener("popstate", onPop);
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", init);
+  } else {
+    init();
+  }
+})();
+
+</script>
+</body>
+</html>

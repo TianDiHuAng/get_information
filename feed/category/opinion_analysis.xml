@@ -5,41 +5,23 @@
 <link>http://10.4.2.231:8124/</link>
 <description>按结构化分类过滤：opinion_analysis</description>
 <language>zh-CN</language>
-<lastBuildDate>Thu, 03 Dec 2026 04:52:46 +0000</lastBuildDate>
+<lastBuildDate>Mon, 07 Dec 2026 04:22:16 +0000</lastBuildDate>
 <atom:link href="http://10.4.2.231:8124/feed/category/opinion_analysis.xml" rel="self" type="application/rss+xml"/>
 <item>
-<title>社会心理学家弗里德曼：AI 能提升个人效率，却也能拖慢团队协作</title>
-<link>https://www.ithome.com/1/036/219.htm</link>
-<guid isPermaLink="true">https://www.ithome.com/1/036/219.htm</guid>
-<pubDate>Thu, 03 Dec 2026 03:54:43 +0000</pubDate>
-<description>IT之家 12 月 3 日消息，当地时间 12 月 2 日，《哈佛商业评论》发表了社会心理学家罗恩 · 弗里德曼的文章《AI 提升个人速度，但降低团队速度》。 文章指出，AI 能帮员工更快完成手头的任务，却可能让团队花更多时间审阅材料、纠正错误和协调工作。近期研究发现，AI 使每周工作时间增加了 3 小时以上，员工在邮件和其他消息沟通上花费的时间更是增至原来</description>
+<title>用 AI 重写 Kafka 核心客户端，Confluent 踩坑三个月中间被迫推倒重来：单元测试全过、性能却崩了</title>
+<link>https://www.infoq.cn/article/Ju0WeLBphhs1rFGmVscB</link>
+<guid isPermaLink="true">https://www.infoq.cn/article/Ju0WeLBphhs1rFGmVscB</guid>
+<pubDate>Mon, 07 Dec 2026 11:53:25 +0000</pubDate>
+<description>点击查看原文&gt;</description>
 <category>opinion_analysis</category>
-<source>ithome</source>
+<source>infoq_cn</source>
 </item>
 <item>
-<title>后量子 WireGuard、WireGuard v2 与 AI 研究进展</title>
-<link>https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html</link>
-<guid isPermaLink="true">https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html</guid>
-<pubDate>Wed, 02 Dec 2026 21:26:00 +0000</pubDate>
-<description>该讨论有 138 条评论。</description>
-<category>opinion_analysis</category>
-<source>hackernews</source>
-</item>
-<item>
-<title>贵3倍也要上天，国际巨头押注太空算力到底在赌什么？</title>
-<link>https://www.tmtpost.com/8227031.html</link>
-<guid isPermaLink="true">https://www.tmtpost.com/8227031.html</guid>
-<pubDate>Thu, 03 Dec 2026 03:38:11 +0000</pubDate>
-<description>地面数据中心扩张长期受限，而芯片产能继续扩张。那时，太空将成为大规模扩张AI算力的主要出路。</description>
-<category>opinion_analysis</category>
-<source>tmtpost</source>
-</item>
-<item>
-<title>如何看待 NSA 的建议</title>
-<link>https://words.filippo.io/nsa-advisory</link>
-<guid isPermaLink="true">https://words.filippo.io/nsa-advisory</guid>
-<pubDate>Wed, 02 Dec 2026 19:24:41 +0000</pubDate>
-<description>201 条评论</description>
+<title>我花了715美元，尝试用LessWrong语料库赢取Pangram赏金</title>
+<link>https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the</link>
+<guid isPermaLink="true">https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the</guid>
+<pubDate>Mon, 07 Dec 2026 03:19:31 +0000</pubDate>
+<description>0 条评论</description>
 <category>opinion_analysis</category>
 <source>hackernews</source>
 </item>

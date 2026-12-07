@@ -5,34 +5,25 @@
 <link>http://10.4.2.231:8124/</link>
 <description>按结构化分类过滤：model_release</description>
 <language>zh-CN</language>
-<lastBuildDate>Thu, 03 Dec 2026 04:52:46 +0000</lastBuildDate>
+<lastBuildDate>Mon, 07 Dec 2026 04:22:16 +0000</lastBuildDate>
 <atom:link href="http://10.4.2.231:8124/feed/category/model_release.xml" rel="self" type="application/rss+xml"/>
 <item>
-<title>AWS首次支持在本地部署Claude（2 篇报道）</title>
-<link>https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time</link>
-<guid isPermaLink="true">https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time</guid>
-<pubDate>Wed, 02 Dec 2026 14:00:00 +0000</pubDate>
-<description>Claude成为AWS全托管AI Factories基础设施的可选模型，Anthropic由此首次将Claude引入客户的数据中心。</description>
+<title>中国模型的大规模 RL 终于跑通了</title>
+<link>https://www.leiphone.com/category/ai/v8xO6mPq2kFyRJ0N.html</link>
+<guid isPermaLink="true">https://www.leiphone.com/category/ai/v8xO6mPq2kFyRJ0N.html</guid>
+<pubDate>Mon, 07 Dec 2026 01:59:00 +0000</pubDate>
+<description>算力可以被限制，智能的上限不会被锁死。这条路，国模只能自己走通。 作者丨 郑佳美 编辑丨岑 峰 这几年，国产大模型的能力一直在往前走，但与全球前沿模型的差距一直有不同的声音。在高端算力获取受到限制，模型蒸馏面临更多约束，行业最大的问题是如何寻找新的突破口？ 如何用有限的算力把模型训练得更好，成了新的竞争方向。 MiniMax 发布了 MiniMax M4，目</description>
 <category>model_release</category>
-<source>techcrunch_ai</source>
+<source>leiphone</source>
 </item>
 <item>
-<title>亚马逊发布其首个开放权重模型 Ergo（2 篇报道）</title>
-<link>https://www.solidot.org/story?sid=86048</link>
-<guid isPermaLink="true">https://www.solidot.org/story?sid=86048</guid>
-<pubDate>Wed, 02 Dec 2026 07:13:10 +0000</pubDate>
-<description>亚马逊发布其首个开放权重模型 Ergo，拥有 1.1 万亿个参数，专为长时程智能体任务设计。它使用的许可证禁止为绕过拒绝响应机制而修改模型权重。Ergo 针对亚马逊自研芯片及其 AI 系统进行了深度优化。当运行在亚马逊的 Trainium3 芯片以及使用 AWS AI 服务 Amazon Bedrock 时，每秒能输出逾 400 个 token。Ergo 模</description>
+<title>Amazon 发布可通过文本引导的时序模型 Chronos-3</title>
+<link>https://www.marktechpost.com/2026/12/05/amazon-chronos-3-time-series-foundation-model</link>
+<guid isPermaLink="true">https://www.marktechpost.com/2026/12/05/amazon-chronos-3-time-series-foundation-model</guid>
+<pubDate>Sun, 06 Dec 2026 04:15:25 +0000</pubDate>
+<description>Amazon 发布 Chronos-3 时序基础模型系列，参数规模为 2500 万至 15 亿，采用 Apache 2.0 许可证，支持 32K 上下文零样本预测和纯文本引导。</description>
 <category>model_release</category>
-<source>solidot</source>
-</item>
-<item>
-<title>Google 称新款 Gemini 4 语音模型速度更快，还能抢先开口（2 篇报道）</title>
-<link>https://www.theverge.com/tech/1048977/google-gemini-4-live-launch</link>
-<guid isPermaLink="true">https://www.theverge.com/tech/1048977/google-gemini-4-live-launch</guid>
-<pubDate>Wed, 02 Dec 2026 19:01:43 +0000</pubDate>
-<description>Google 将推出 Gemini 4 Live，这是其语音 AI 模型的最新版本。据称响应速度是上一代的三倍。此次更新还包括</description>
-<category>model_release</category>
-<source>verge_ai</source>
+<source>marktechpost</source>
 </item>
 </channel>
 </rss>
