@@ -747,6 +747,7 @@ REGISTRY: list[dict] = [
     {"id": "openrouter_free", "name": "OpenRouter 免费模型", "layer": "rank", "access": "代理", "status": "ok", "enabled": True},
     {"id": "xfeedai", "name": "XFeed AI 创作者", "layer": "rank", "access": "直连", "status": "ok", "enabled": True},
     {"id": "hackernews", "name": "Hacker News", "layer": "rank", "access": "直连", "status": "ok", "enabled": True},
+    {"id": "inbrief", "name": "InBrief 长话短说", "layer": "rank", "access": "API", "status": "ok", "enabled": True},
     {"id": "github", "name": "GitHub 新项目", "layer": "rank", "access": "直连", "status": "ok", "enabled": True},
     {"id": "bilibili", "name": "B站科技区", "layer": "rank", "access": "直连", "status": "ok", "enabled": True},
     {"id": "toutiao", "name": "头条热榜", "layer": "rank", "access": "直连", "status": "ok", "enabled": True},
@@ -765,7 +766,6 @@ REGISTRY: list[dict] = [
     {"id": "telegram", "name": "Telegram 频道", "layer": "social", "access": "代理", "status": "ok" if TG_CHANNELS else "未配置", "enabled": bool(TG_CHANNELS)},
     {"id": "reddit", "name": "Reddit", "layer": "social", "access": "代理", "status": "403 受限", "enabled": False},
     {"id": "gdelt", "name": "GDELT 全球新闻", "layer": "search", "access": "代理", "status": "429 限流", "enabled": False},
-    {"id": "v2ex", "name": "V2EX", "layer": "rank", "access": "直连", "status": "不可达", "enabled": False},
 ]
 
 
@@ -930,6 +930,10 @@ def build_fetchers() -> list[tuple[str, callable]]:
             fetchers.append((sid, hf_papers))
         elif sid == "hackernews":
             fetchers.append((sid, hackernews))
+        elif sid == "inbrief":
+            from . import inbrief as _ib
+
+            fetchers.append((sid, (lambda: _ib.fetch(hours=24, lang="zh", limit=50))))
         elif sid == "github":
             fetchers.append((sid, github_trending))
         elif sid == "bilibili":

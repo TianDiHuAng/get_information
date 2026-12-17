@@ -225,3 +225,36 @@ python run.py --no-mail --dry-push
 | Reddit `r/churning/.rss`（及 /new /top、r/freebies） | 404（直连超时、代理 404） | 端点已不可用，放弃 |
 
 **结论**：Hacker News 项目里已有（`hackernews` 直连 API），无需重复接入。
+
+---
+
+## 六、InBrief（长话短说）—— 2026-12-17
+
+**需求源**：`https://inbrief.info/` 与引擎仓库 `https://github.com/frankzch/ai-news-brief`。
+
+### 结论：走它的公开 Feed API，不自建引擎
+
+`ai-news-brief` 是 inbrief.info 的开源引擎（需 PostgreSQL + pgvector + LLM key +
+Playwright 抓 Reddit/X/YouTube），自建成本高；而它对外提供成品 API，
+直接消费更划算。
+
+### 接口
+
+```
+GET https://inbrief.info/api/feed/?hours=24&lang=zh&limit=50[&api_key=...]
+-> {status, tier, count, articles:[{title, summary, long_summary,
+    category, source, url, published_at, importance_score}]}
+```
+
+- **分层**：guest（无 key）每类 top2；免费登录 top4；会员全部。
+- **限流**：429 = IP 防刷/日配额；代码里失败返回空列表，不阻断整轮。
+- **可选 key**：设环境变量 `INBRIEF_API_KEY` 提升配额（不写进 git）。
+- 已接入为 REGISTRY 里的独立 fetcher `inbrief`（`collector/inbrief.py`），
+  **不走 feeds.yaml**——它是 JSON API 不是 RSS，且返回的是「已筛选/双语摘要/
+  重要性打分/跨源去重」的成品条目，价值在精选而非原文。
+- region 标 `overseas`：它本身已是 AI 精选，不再过国内 AI 词表，避免二次误杀。
+
+### 实测
+
+6 条（tier=guest，分类 news/discussion/opensource），每条带
+`importance_score`（100/99/91/89…）与中文摘要。
