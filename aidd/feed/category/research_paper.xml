@@ -5,59 +5,95 @@
 <link>http://10.4.2.231:8124/</link>
 <description>按结构化分类过滤：research_paper</description>
 <language>zh-CN</language>
-<lastBuildDate>Mon, 07 Dec 2026 01:34:44 +0000</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 01:29:32 +0000</lastBuildDate>
 <atom:link href="http://10.4.2.231:8124/feed/category/research_paper.xml" rel="self" type="application/rss+xml"/>
 <item>
-<title>通过独特数学分析混合动力学与机器学习模型，预测聚合物体系中的药物释放速率</title>
-<link>https://www.nature.com/articles/s41598-026-81774-6</link>
-<guid isPermaLink="true">https://www.nature.com/articles/s41598-026-81774-6</guid>
-<pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+<title>快速制备编码大量新抗原的临床级个体化病毒载体癌症疫苗</title>
+<link>https://www.nature.com/articles/s41541-026-01623-5</link>
+<guid isPermaLink="true">https://www.nature.com/articles/s41541-026-01623-5</guid>
+<pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
 <description></description>
 <category>research_paper</category>
 <source>nature_compbio</source>
 </item>
 <item>
-<title>全蛋白质组筛查发现Skp可抑制p53凝聚体由液态转为固态</title>
-<link>https://www.nature.com/articles/s41598-026-82289-w</link>
-<guid isPermaLink="true">https://www.nature.com/articles/s41598-026-82289-w</guid>
-<pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+<title>#ASH26：Pfizer凭III期Elrexfio疗效进展，追赶J&amp;J布局多发性骨髓瘤早期治疗</title>
+<link>https://endpoints.news/ash26-pfizer-chases-jj-with-phase-3-elrexfio-wins-in-earlier-line-multiple-myeloma</link>
+<guid isPermaLink="true">https://endpoints.news/ash26-pfizer-chases-jj-with-phase-3-elrexfio-wins-in-earlier-line-multiple-myeloma</guid>
+<pubDate>Sun, 13 Dec 2026 17:40:09 +0000</pubDate>
+<description>新奥尔良讯——Pfizer正为Elrexfio用于多发性骨髓瘤较早治疗线做准备；同机制的Johnson &amp; Johnson旗下Tecvayli似乎……</description>
+<category>research_paper</category>
+<source>endpoints</source>
+</item>
+<item>
+<title>定量表征并预测 β-内酰胺处理后的细胞死亡与细胞群恢复</title>
+<link>https://www.nature.com/articles/s41467-026-79548-9</link>
+<guid isPermaLink="true">https://www.nature.com/articles/s41467-026-79548-9</guid>
+<pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
 <description></description>
 <category>research_paper</category>
 <source>nature_compbio</source>
 </item>
 <item>
-<title>AKT信号状态影响前列腺细胞中ERG功能的调控</title>
-<link>https://www.nature.com/articles/s41388-026-04035-w</link>
-<guid isPermaLink="true">https://www.nature.com/articles/s41388-026-04035-w</guid>
-<pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-<description>前列腺细胞中的ERG功能受不同正反馈环路调控，具体环路取决于AKT信号状态。</description>
-<category>research_paper</category>
-<source>nature_drugdisc_aidd</source>
-</item>
-<item>
-<title>利用蛋白质语言模型驱动的方法评估突变引起的蛋白质相互作用变化趋势</title>
-<link>https://www.nature.com/articles/s41467-026-80260-x</link>
-<guid isPermaLink="true">https://www.nature.com/articles/s41467-026-80260-x</guid>
-<pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+<title>通过成本感知排序学习高效发现抗癌肽</title>
+<link>https://www.nature.com/articles/s41467-026-80345-7</link>
+<guid isPermaLink="true">https://www.nature.com/articles/s41467-026-80345-7</guid>
+<pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
 <description></description>
 <category>research_paper</category>
 <source>nature_ml</source>
 </item>
 <item>
-<title>Oenocarpus bataua的抗糖尿病和抗氧化潜力</title>
-<link>https://www.nature.com/articles/s41538-026-01279-4</link>
-<guid isPermaLink="true">https://www.nature.com/articles/s41538-026-01279-4</guid>
-<pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-<description>通过代谢组学和计算机模拟研究Oenocarpus bataua的抗糖尿病和抗氧化潜力。</description>
+<title>STAT+：粪便微生物胶囊或可降低血癌治疗并发症风险</title>
+<link>https://www.statnews.com/2026/12/13/blood-cancer-fecal-microbiota-capsules-graft-v-host-ash-meeting</link>
+<guid isPermaLink="true">https://www.statnews.com/2026/12/13/blood-cancer-fecal-microbiota-capsules-graft-v-host-ash-meeting</guid>
+<pubDate>Sun, 13 Dec 2026 12:00:00 +0000</pubDate>
+<description>ASH公布的数据显示，接受血细胞移植的患者连续一周服用粪便微生物胶囊后，重度移植物抗宿主病病例减少。</description>
+<category>research_paper</category>
+<source>stat</source>
+</item>
+<item>
+<title>一种经验证的分析方法：同时测定二甲双胍和尼洛替尼，用于符合可持续发展目标的潜在协同抗白血病策略</title>
+<link>https://www.nature.com/articles/s41598-026-77486-6</link>
+<guid isPermaLink="true">https://www.nature.com/articles/s41598-026-77486-6</guid>
+<pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+<description></description>
 <category>research_paper</category>
 <source>nature_drugdisc_aidd</source>
 </item>
 <item>
-<title>百岁老人共有一种意想不到的肠道细菌特征</title>
-<link>https://www.sciencedaily.com/releases/2026/12/261202080902.htm</link>
-<guid isPermaLink="true">https://www.sciencedaily.com/releases/2026/12/261202080902.htm</guid>
-<pubDate>Sat, 05 Dec 2026 20:51:29 +0000</pubDate>
-<description>科学家发现，与人类超长寿相关的肠道细菌具有潜在保护作用。利用工程化细菌增强这种活性后，改善了 m</description>
+<title>药物研发中的人工智能与机器学习：不完美的AI优于动物模型吗？</title>
+<link>https://pubmed.ncbi.nlm.nih.gov/43177802</link>
+<guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43177802</guid>
+<pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+<description>文章探讨了人工智能和机器学习在药物及化学品安全评估中的应用，以及毒理学数据可用性的扩大。</description>
+<category>research_paper</category>
+<source>pubmed_aidd_dl</source>
+</item>
+<item>
+<title>优化甜罗勒抗毒力代谢物：组织培养与整合代谢组学</title>
+<link>https://www.nature.com/articles/s41598-026-75964-5</link>
+<guid isPermaLink="true">https://www.nature.com/articles/s41598-026-75964-5</guid>
+<pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+<description></description>
+<category>research_paper</category>
+<source>nature_drugdisc_aidd</source>
+</item>
+<item>
+<title>STAT+：ASH看点：Incyte的‘989显现潜力，粪菌移植带来惊喜</title>
+<link>https://www.statnews.com/2026/12/13/ash-myelofibrosis-incyte-989-jakafi-francis-collins-research-funding</link>
+<guid isPermaLink="true">https://www.statnews.com/2026/12/13/ash-myelofibrosis-incyte-989-jakafi-francis-collins-research-funding</guid>
+<pubDate>Sun, 13 Dec 2026 22:03:48 +0000</pubDate>
+<description>血液学会议看点包括Incyte的‘989治疗骨髓纤维化数据、粪菌移植的益处，以及对研究经费的担忧。</description>
+<category>research_paper</category>
+<source>stat</source>
+</item>
+<item>
+<title>热门减重药物可能存在用户未察觉的健康风险</title>
+<link>https://www.sciencedaily.com/releases/2026/12/261213004700.htm</link>
+<guid isPermaLink="true">https://www.sciencedaily.com/releases/2026/12/261213004700.htm</guid>
+<pubDate>Sun, 13 Dec 2026 13:25:51 +0000</pubDate>
+<description>Wegovy和Mounjaro等减重药物可能有一项易被忽视的缺点：部分用户在不知情的情况下，摄入的热量和必需营养素极低。</description>
 <category>research_paper</category>
 <source>sciencedaily_pharm</source>
 </item>

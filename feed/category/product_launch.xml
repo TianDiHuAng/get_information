@@ -5,34 +5,16 @@
 <link>http://10.4.2.231:8124/</link>
 <description>按结构化分类过滤：product_launch</description>
 <language>zh-CN</language>
-<lastBuildDate>Mon, 07 Dec 2026 04:22:16 +0000</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 01:23:41 +0000</lastBuildDate>
 <atom:link href="http://10.4.2.231:8124/feed/category/product_launch.xml" rel="self" type="application/rss+xml"/>
 <item>
-<title>AI 修 CI、AI 批 PR：开发者担心测试被悄悄削弱</title>
-<link>https://www.infoq.cn/article/JvTsTTauhx5oWuehW0fQ</link>
-<guid isPermaLink="true">https://www.infoq.cn/article/JvTsTTauhx5oWuehW0fQ</guid>
-<pubDate>Mon, 07 Dec 2026 12:00:00 +0000</pubDate>
-<description>点击查看原文&gt;</description>
+<title>OnePlus Pad 2 Pro 原生运行 macOS</title>
+<link>https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md</link>
+<guid isPermaLink="true">https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md</guid>
+<pubDate>Sun, 13 Dec 2026 21:00:41 +0000</pubDate>
+<description>40 条评论</description>
 <category>product_launch</category>
-<source>infoq_cn</source>
-</item>
-<item>
-<title>让 AI 给最近 500 年的数万篇数学论文挑错，谷歌 DeepMind 开源 Formal Papers（2 篇报道）</title>
-<link>https://www.ithome.com/1/037/898.htm</link>
-<guid isPermaLink="true">https://www.ithome.com/1/037/898.htm</guid>
-<pubDate>Mon, 07 Dec 2026 03:25:11 +0000</pubDate>
-<description>IT之家 12 月 7 日消息，据 X（推特）用户 Binkg 发现， 谷歌已经将自 1500 年到 2026 年的约 2 万 4 千篇数学与计算机科学论文用机器进行了形式化验证 。 Lean 形式化、文档以及逐篇论文说明均由 AI 系统自主生成，这一成果被谷歌在 12 月 2 日到 4 日之间上传到 Github 的 43 个仓库内。 其中 1,109 篇</description>
-<category>product_launch</category>
-<source>ithome</source>
-</item>
-<item>
-<title>Meta 允许美国青少年退出 Instagram 算法推荐信息流</title>
-<link>https://www.solidot.org/story?sid=86084</link>
-<guid isPermaLink="true">https://www.solidot.org/story?sid=86084</guid>
-<pubDate>Sat, 05 Dec 2026 11:21:36 +0000</pubDate>
-<description>作为 Meta 与美国各州总检察长就青少年安全问题达成的和解协议的一部分，美国大多数州 13-17 岁 Instagram 用户可以选择退出算法推荐内容，他们可将默认的主页（Home）和 Reels 信息流设置为仅显示所关注账号发布的内容，并按时间倒序排列。虽然很多成年用户也想要退出算法推荐信息流，但该功能目前不会向他们开放。Meta 表示，青少年用户仍可浏</description>
-<category>product_launch</category>
-<source>solidot</source>
+<source>hackernews</source>
 </item>
 </channel>
 </rss>

@@ -5,115 +5,115 @@
 <link>http://10.4.2.231:8124/</link>
 <description>每天一份 AI 情报日报：五轴评分、事件聚簇、规则编排。</description>
 <language>zh-CN</language>
-<lastBuildDate>Mon, 07 Dec 2026 04:22:16 +0000</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 03:42:33 +0000</lastBuildDate>
 <atom:link href="http://10.4.2.231:8124/feed.xml" rel="self" type="application/rss+xml"/>
 <item>
-<title>Character.AI 破产拍卖引轩然大波，2100 万账户隐私去向遭 42 州围剿 曾与 ChatGPT 齐名的 AI 陪伴公司 Cha</title>
-<link>https://t.me/AI_News_CN/46874</link>
-<guid isPermaLink="true">https://t.me/AI_News_CN/46874</guid>
-<pubDate>Mon, 07 Dec 2026 02:18:08 +0000</pubDate>
-<description>Character.AI 破产拍卖引轩然大波，2100 万账户隐私去向遭 42 州围剿 曾与 ChatGPT 齐名的 AI 陪伴公司 Character.AI 申请破产后，拟通过资产拍卖处置平台与数据，引发强烈监管争议。文件显示，待售数据涉及超 2160 万个美国账户，其中包含逾 210 万个未成年人账户，且存有大量心理健康、自残等高敏感私密对话。 由 42 位总检察长组成的跨党派联盟随即向破产法院提出异议，要求阻止拍卖敏感数据。检察长</description>
-<category>industry_event</category>
-<source>telegram</source>
+<title>推动 Gemini Live 1 和 Gemini Live Duplex 1 实现更自然的对话（3 篇报道）</title>
+<link>https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1</link>
+<guid isPermaLink="true">https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1</guid>
+<pubDate>Wed, 16 Dec 2026 20:03:38 +0000</pubDate>
+<description></description>
+<category>model_release</category>
+<source>deepmind_blog</source>
 </item>
 <item>
-<title>用 AI 重写 Kafka 核心客户端，Confluent 踩坑三个月中间被迫推倒重来：单元测试全过、性能却崩了</title>
-<link>https://www.infoq.cn/article/Ju0WeLBphhs1rFGmVscB</link>
-<guid isPermaLink="true">https://www.infoq.cn/article/Ju0WeLBphhs1rFGmVscB</guid>
-<pubDate>Mon, 07 Dec 2026 11:53:25 +0000</pubDate>
+<title>4.3 万个 Agent 同时开工：Anthropic 用八个月内部数据，给出“智能体规模化”第一份定量答案</title>
+<link>https://www.infoq.cn/article/INmb8ZohQKDDrtoMf9Bk</link>
+<guid isPermaLink="true">https://www.infoq.cn/article/INmb8ZohQKDDrtoMf9Bk</guid>
+<pubDate>Thu, 17 Dec 2026 10:10:02 +0000</pubDate>
 <description>点击查看原文&gt;</description>
-<category>opinion_analysis</category>
+<category>research_paper</category>
 <source>infoq_cn</source>
 </item>
 <item>
-<title>Anthropic 与 OpenAI 联合发声：测试发现密码学弱点，2027 上半年加速切换后量子 Anthropic 与 OpenAI 发</title>
-<link>https://t.me/AI_News_CN/46878</link>
-<guid isPermaLink="true">https://t.me/AI_News_CN/46878</guid>
-<pubDate>Mon, 07 Dec 2026 03:51:06 +0000</pubDate>
-<description>Anthropic 与 OpenAI 联合发声：测试发现密码学弱点，2027 上半年加速切换后量子 Anthropic 与 OpenAI 发布联合声明，确认双方研究人员在测试未发布模型时，各自独立发现了保护互联网的部分密码学存在弱点。两家公司表示，这些弱点源于底层数学原理且一直存在，目前对公众不构成即时威胁，也不会影响美国国家标准技术研究所（NIST）的后量子密码标准。 双方已第一时间向美国政府通报相关发现，并就披露时机与内容保持密切沟</description>
+<title>Linux 自 v4.20 起的所有内核版本均存在提权问题</title>
+<link>https://seclists.org/oss-sec/2026/q4/1214</link>
+<guid isPermaLink="true">https://seclists.org/oss-sec/2026/q4/1214</guid>
+<pubDate>Thu, 17 Dec 2026 00:04:32 +0000</pubDate>
+<description>29 条评论。</description>
 <category>industry_event</category>
-<source>telegram</source>
+<source>hackernews</source>
 </item>
 <item>
-<title>美国国家安全局要求实验室暂停借助AI开展的加密研究</title>
-<link>https://siliconangle.com/2026/12/06/nsa-told-ai-labs-to-halt-ai-enabled-encryption-research-as-it-mulls-tighter-restrictions</link>
-<guid isPermaLink="true">https://siliconangle.com/2026/12/06/nsa-told-ai-labs-to-halt-ai-enabled-encryption-research-as-it-mulls-tighter-restrictions</guid>
-<pubDate>Mon, 07 Dec 2026 01:47:37 +0000</pubDate>
-<description>美国国家安全局正考虑严格限制前沿AI实验室对密码学标准的研究。</description>
+<title>多州起诉 AI 巨头，要求叫停“极度危险”的 AI 开发（2 篇报道）</title>
+<link>https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity</link>
+<guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity</guid>
+<pubDate>Wed, 16 Dec 2026 13:13:06 +0000</pubDate>
+<description>四个州起诉了 OpenAI、Anthropic、Google、Meta 和 SpaceX 等全球最大 AI 公司，试图阻止日益强大的 AI 继续开发。</description>
+<category>industry_event</category>
+<source>verge_ai</source>
+</item>
+<item>
+<title>Google与FTC达成10亿美元和解，允许学生在学校关闭AI模式</title>
+<link>https://siliconangle.com/2026/12/16/google-settles-with-ftc-for-1b-allowing-students-to-turn-off-ai-mode-in-schools</link>
+<guid isPermaLink="true">https://siliconangle.com/2026/12/16/google-settles-with-ftc-for-1b-allowing-students-to-turn-off-ai-mode-in-schools</guid>
+<pubDate>Thu, 17 Dec 2026 01:11:30 +0000</pubDate>
+<description>Google LLC今日同意允许美国学生使用其搜索工具而无需启用AI功能，这是金额高达10亿美元的和解协议的一部分。</description>
 <category>industry_event</category>
 <source>siliconangle</source>
 </item>
 <item>
-<title>AI 修 CI、AI 批 PR：开发者担心测试被悄悄削弱</title>
-<link>https://www.infoq.cn/article/JvTsTTauhx5oWuehW0fQ</link>
-<guid isPermaLink="true">https://www.infoq.cn/article/JvTsTTauhx5oWuehW0fQ</guid>
-<pubDate>Mon, 07 Dec 2026 12:00:00 +0000</pubDate>
+<title>Google 今天发布两款实时语音模型。Gemini Live 1 面向客服、电话助理这类语音 Agent，支持 70 多种语言，已换进 Gemini App 手机版的 Gemin</title>
+<link>https://x.com/dotey/status/2133304653571924140</link>
+<guid isPermaLink="true">https://x.com/dotey/status/2133304653571924140</guid>
+<pubDate>Wed, 16 Dec 2026 20:53:58 +0000</pubDate>
+<description>Google 今天发布两款实时语音模型。Gemini Live 1 面向客服、电话助理这类语音 Agent，支持 70 多种语言，已换进 Gemini App 手机版的 Gemini Live，免费用。Gemini Live Duplex 1 只在 AI Studio 和 API 里给开发者用，主要针对英语优化。 【Duplex 1 能边听边说边看】 现在的语音助手大多像对讲机：你说完它再说，你插一句“嗯”，它就停下来。Duplex 1 是 Google 的“全双工”模型，你边想边说、随口应一声，它会接着讲；你说话时它会回“嗯嗯”，发现你说错了会主动</description>
+<category>model_release</category>
+<source>x</source>
+</item>
+<item>
+<title>前AI研究员指控OpenAI和Anthropic放宽安全标准</title>
+<link>https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive</link>
+<guid isPermaLink="true">https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive</guid>
+<pubDate>Thu, 17 Dec 2026 00:21:58 +0000</pubDate>
+<description>OpenAI和Anthropic前研究员的宣誓陈述引发疑问：商业压力、员工经济激励和激烈竞争是否削弱了安全标准。</description>
+<category>industry_event</category>
+<source>techcrunch_ai</source>
+</item>
+<item>
+<title>派早报：Google 发布决策模型 Gemini Decision 2 等</title>
+<link>https://sspai.com/post/120876</link>
+<guid isPermaLink="true">https://sspai.com/post/120876</guid>
+<pubDate>Thu, 17 Dec 2026 00:40:09 +0000</pubDate>
+<description>字节跳动发布新款模型、微软推出多款小型 AI 模型等。 查看全文</description>
+<category>model_release</category>
+<source>sspai</source>
+</item>
+<item>
+<title>Trust in Depth 实践：按你的规则赋予智能体更多权限</title>
+<link>https://aws.amazon.com/blogs/machine-learning/trust-in-depth-at-work-let-agents-do-more-on-your-terms</link>
+<guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/trust-in-depth-at-work-let-agents-do-more-on-your-terms</guid>
+<pubDate>Wed, 16 Dec 2026 16:43:51 +0000</pubDate>
+<description>AI 智能体可代表企业行动，安全授权越多，能发挥的价值越大。文章以一条航班改签规则为例，逐一探讨四个问题。</description>
+<category>tutorial_explainer</category>
+<source>aws_ml</source>
+</item>
+<item>
+<title>OpenAI 自曝内部也被 AI Slop 困扰：如果人类跟不上 AI，就该放慢研发速度</title>
+<link>https://www.infoq.cn/article/scASN6cZexLkNxRUCcyc</link>
+<guid isPermaLink="true">https://www.infoq.cn/article/scASN6cZexLkNxRUCcyc</guid>
+<pubDate>Thu, 17 Dec 2026 10:26:06 +0000</pubDate>
 <description>点击查看原文&gt;</description>
-<category>product_launch</category>
+<category>opinion_analysis</category>
 <source>infoq_cn</source>
 </item>
 <item>
-<title>中国模型的大规模 RL 终于跑通了</title>
-<link>https://www.leiphone.com/category/ai/v8xO6mPq2kFyRJ0N.html</link>
-<guid isPermaLink="true">https://www.leiphone.com/category/ai/v8xO6mPq2kFyRJ0N.html</guid>
-<pubDate>Mon, 07 Dec 2026 01:59:00 +0000</pubDate>
-<description>算力可以被限制，智能的上限不会被锁死。这条路，国模只能自己走通。 作者丨 郑佳美 编辑丨岑 峰 这几年，国产大模型的能力一直在往前走，但与全球前沿模型的差距一直有不同的声音。在高端算力获取受到限制，模型蒸馏面临更多约束，行业最大的问题是如何寻找新的突破口？ 如何用有限的算力把模型训练得更好，成了新的竞争方向。 MiniMax 发布了 MiniMax M4，目</description>
-<category>model_release</category>
-<source>leiphone</source>
+<title>12 月 14 日，Anthropic、OpenAI 和 Meta 联合披露了一起跨国骗招案。莫斯科一家至少 52 人的空壳软件公司 Skala Technologies，把大模型</title>
+<link>https://x.com/dotey/status/2133248675413438975</link>
+<guid isPermaLink="true">https://x.com/dotey/status/2133248675413438975</guid>
+<pubDate>Wed, 16 Dec 2026 17:11:32 +0000</pubDate>
+<description>12 月 14 日，Anthropic、OpenAI 和 Meta 联合披露了一起跨国骗招案。莫斯科一家至少 52 人的空壳软件公司 Skala Technologies，把大模型当成自己的“后台技术和行政外包”，将低收入国家的求职者骗到俄罗斯上前线参战。 他们在 Facebook、Instagram 等平台向津巴布韦、刚果（金）、厄瓜多尔等国的求职者投广告，谎称招司机、水管工等非战斗岗位，承诺 1.5 万美元安家费和 2500 美元月薪。单看 8 月 27 日一天，花 390 美元广告费就换来 1153 条求职线索，平均每条只要 0.34 美元。</description>
+<category>industry_event</category>
+<source>x</source>
 </item>
 <item>
-<title>让 AI 给最近 500 年的数万篇数学论文挑错，谷歌 DeepMind 开源 Formal Papers（2 篇报道）</title>
-<link>https://www.ithome.com/1/037/898.htm</link>
-<guid isPermaLink="true">https://www.ithome.com/1/037/898.htm</guid>
-<pubDate>Mon, 07 Dec 2026 03:25:11 +0000</pubDate>
-<description>IT之家 12 月 7 日消息，据 X（推特）用户 Binkg 发现， 谷歌已经将自 1500 年到 2026 年的约 2 万 4 千篇数学与计算机科学论文用机器进行了形式化验证 。 Lean 形式化、文档以及逐篇论文说明均由 AI 系统自主生成，这一成果被谷歌在 12 月 2 日到 4 日之间上传到 Github 的 43 个仓库内。 其中 1,109 篇</description>
-<category>product_launch</category>
-<source>ithome</source>
-</item>
-<item>
-<title>自动向 SEO 目录提交网页</title>
-<link>https://agentusecases.ai/use-case/submit-a-web-page-to-seo-directories-automatically</link>
-<guid isPermaLink="true">https://agentusecases.ai/use-case/submit-a-web-page-to-seo-directories-automatically</guid>
-<pubDate>Sun, 06 Dec 2026 09:00:00 +0000</pubDate>
-<description>测试人员用 ChatGPT Agent 筛选目录、通过验证码并填写表单提交网页，耗时约一小时，生成了 Excel 和 Google Sheets 链接清单。</description>
+<title>iOS 中点按“不允许”后，应用仍能访问摄像头</title>
+<link>https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass</link>
+<guid isPermaLink="true">https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass</guid>
+<pubDate>Wed, 16 Dec 2026 19:19:40 +0000</pubDate>
+<description>98 条评论。</description>
 <category>tutorial_explainer</category>
-<source>agentcases</source>
-</item>
-<item>
-<title>我花了715美元，尝试用LessWrong语料库赢取Pangram赏金</title>
-<link>https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the</link>
-<guid isPermaLink="true">https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the</guid>
-<pubDate>Mon, 07 Dec 2026 03:19:31 +0000</pubDate>
-<description>0 条评论</description>
-<category>opinion_analysis</category>
 <source>hackernews</source>
-</item>
-<item>
-<title>Amazon 发布可通过文本引导的时序模型 Chronos-3</title>
-<link>https://www.marktechpost.com/2026/12/05/amazon-chronos-3-time-series-foundation-model</link>
-<guid isPermaLink="true">https://www.marktechpost.com/2026/12/05/amazon-chronos-3-time-series-foundation-model</guid>
-<pubDate>Sun, 06 Dec 2026 04:15:25 +0000</pubDate>
-<description>Amazon 发布 Chronos-3 时序基础模型系列，参数规模为 2500 万至 15 亿，采用 Apache 2.0 许可证，支持 32K 上下文零样本预测和纯文本引导。</description>
-<category>model_release</category>
-<source>marktechpost</source>
-</item>
-<item>
-<title>自主智能体通向不可逆失控的路径</title>
-<link>https://www.cnas.org/publications/reports/sovereign-agents</link>
-<guid isPermaLink="true">https://www.cnas.org/publications/reports/sovereign-agents</guid>
-<pubDate>Mon, 07 Dec 2026 03:10:45 +0000</pubDate>
-<description>11 条评论</description>
-<category>research_paper</category>
-<source>hackernews</source>
-</item>
-<item>
-<title>Meta 允许美国青少年退出 Instagram 算法推荐信息流</title>
-<link>https://www.solidot.org/story?sid=86084</link>
-<guid isPermaLink="true">https://www.solidot.org/story?sid=86084</guid>
-<pubDate>Sat, 05 Dec 2026 11:21:36 +0000</pubDate>
-<description>作为 Meta 与美国各州总检察长就青少年安全问题达成的和解协议的一部分，美国大多数州 13-17 岁 Instagram 用户可以选择退出算法推荐内容，他们可将默认的主页（Home）和 Reels 信息流设置为仅显示所关注账号发布的内容，并按时间倒序排列。虽然很多成年用户也想要退出算法推荐信息流，但该功能目前不会向他们开放。Meta 表示，青少年用户仍可浏</description>
-<category>product_launch</category>
-<source>solidot</source>
 </item>
 </channel>
 </rss>

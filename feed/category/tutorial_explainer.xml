@@ -5,16 +5,25 @@
 <link>http://10.4.2.231:8124/</link>
 <description>按结构化分类过滤：tutorial_explainer</description>
 <language>zh-CN</language>
-<lastBuildDate>Mon, 07 Dec 2026 04:22:16 +0000</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 03:42:33 +0000</lastBuildDate>
 <atom:link href="http://10.4.2.231:8124/feed/category/tutorial_explainer.xml" rel="self" type="application/rss+xml"/>
 <item>
-<title>自动向 SEO 目录提交网页</title>
-<link>https://agentusecases.ai/use-case/submit-a-web-page-to-seo-directories-automatically</link>
-<guid isPermaLink="true">https://agentusecases.ai/use-case/submit-a-web-page-to-seo-directories-automatically</guid>
-<pubDate>Sun, 06 Dec 2026 09:00:00 +0000</pubDate>
-<description>测试人员用 ChatGPT Agent 筛选目录、通过验证码并填写表单提交网页，耗时约一小时，生成了 Excel 和 Google Sheets 链接清单。</description>
+<title>Trust in Depth 实践：按你的规则赋予智能体更多权限</title>
+<link>https://aws.amazon.com/blogs/machine-learning/trust-in-depth-at-work-let-agents-do-more-on-your-terms</link>
+<guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/trust-in-depth-at-work-let-agents-do-more-on-your-terms</guid>
+<pubDate>Wed, 16 Dec 2026 16:43:51 +0000</pubDate>
+<description>AI 智能体可代表企业行动，安全授权越多，能发挥的价值越大。文章以一条航班改签规则为例，逐一探讨四个问题。</description>
 <category>tutorial_explainer</category>
-<source>agentcases</source>
+<source>aws_ml</source>
+</item>
+<item>
+<title>iOS 中点按“不允许”后，应用仍能访问摄像头</title>
+<link>https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass</link>
+<guid isPermaLink="true">https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass</guid>
+<pubDate>Wed, 16 Dec 2026 19:19:40 +0000</pubDate>
+<description>98 条评论。</description>
+<category>tutorial_explainer</category>
+<source>hackernews</source>
 </item>
 </channel>
 </rss>

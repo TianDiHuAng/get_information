@@ -5,16 +5,16 @@
 <link>http://10.4.2.231:8124/</link>
 <description>按结构化分类过滤：tool_or_prompt</description>
 <language>zh-CN</language>
-<lastBuildDate>Sat, 05 Dec 2026 01:28:48 +0000</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 01:23:41 +0000</lastBuildDate>
 <atom:link href="http://10.4.2.231:8124/feed/category/tool_or_prompt.xml" rel="self" type="application/rss+xml"/>
 <item>
-<title>CleanYourTV：移除 Android TV 和 Google TV 的广告与臃肿内容</title>
-<link>https://cleanyour.tv</link>
-<guid isPermaLink="true">https://cleanyour.tv</guid>
-<pubDate>Fri, 04 Dec 2026 15:44:29 +0000</pubDate>
-<description>147 条评论</description>
+<title>shot-scraper video：帮助智能体录制工作过程（Datasette Advent 第 13 天）</title>
+<link>https://simonwillison.net/2026/Dec/13/shot-scraper-video</link>
+<guid isPermaLink="true">https://simonwillison.net/2026/Dec/13/shot-scraper-video</guid>
+<pubDate>Sun, 13 Dec 2026 23:45:15 +0000</pubDate>
+<description>今年早些时候，我为 shot-scraper 命令行工具添加了 shot-scraper video 命令，帮助智能体录制工作过程。</description>
 <category>tool_or_prompt</category>
-<source>hackernews</source>
+<source>simonw</source>
 </item>
 </channel>
 </rss>

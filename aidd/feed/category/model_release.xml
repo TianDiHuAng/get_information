@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Z-Bit · model_release</title>
+<link>http://10.4.2.231:8124/</link>
+<description>按结构化分类过滤：model_release</description>
+<language>zh-CN</language>
+<lastBuildDate>Fri, 11 Dec 2026 02:19:39 +0000</lastBuildDate>
+<atom:link href="http://10.4.2.231:8124/feed/category/model_release.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>AlphaFold Kinome：绘制细胞内部的信号网络</title>
+<link>https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell</link>
+<guid isPermaLink="true">https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell</guid>
+<pubDate>Thu, 10 Dec 2026 13:59:25 +0000</pubDate>
+<description>AlphaFold Kinome 利用蛋白质三维结构，绘制六个物种细胞传递信号的方式。</description>
+<category>model_release</category>
+<source>deepmind</source>
+</item>
+<item>
+<title>新AlphaFold模型绘制细胞内隐藏化学信号</title>
+<link>https://www.nature.com/articles/d41586-026-04042-7</link>
+<guid isPermaLink="true">https://www.nature.com/articles/d41586-026-04042-7</guid>
+<pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+<description></description>
+<category>model_release</category>
+<source>nature_ml</source>
+</item>
+</channel>
+</rss>

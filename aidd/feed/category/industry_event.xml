@@ -5,70 +5,16 @@
 <link>http://10.4.2.231:8124/</link>
 <description>按结构化分类过滤：industry_event</description>
 <language>zh-CN</language>
-<lastBuildDate>Sun, 06 Dec 2026 01:31:25 +0000</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 01:29:32 +0000</lastBuildDate>
 <atom:link href="http://10.4.2.231:8124/feed/category/industry_event.xml" rel="self" type="application/rss+xml"/>
 <item>
-<title>STAT+：科学界加紧阻止白宫扩大科研拨款控制权</title>
-<link>https://www.statnews.com/2026/12/04/omb-uniform-guidance-science-advocates-lobby-against-political-control</link>
-<guid isPermaLink="true">https://www.statnews.com/2026/12/04/omb-uniform-guidance-science-advocates-lobby-against-political-control</guid>
-<pubDate>Fri, 04 Dec 2026 09:30:00 +0000</pubDate>
-<description>科学倡议人士敦促议员永久阻止白宫加强对科研拨款及其他联邦合同控制的提案。</description>
+<title>StockWatch：可读性受挫，Inventiva股价暴跌，关键数据公布延期</title>
+<link>https://www.genengnews.com/topics/translational-medicine/stockwatch-inventiva-shares-crater-as-readability-setback-pushes-back-timing-of-topline-data</link>
+<guid isPermaLink="true">https://www.genengnews.com/topics/translational-medicine/stockwatch-inventiva-shares-crater-as-readability-setback-pushes-back-timing-of-topline-data</guid>
+<pubDate>Sun, 13 Dec 2026 21:22:19 +0000</pubDate>
+<description>Inventiva称，将把III期NATiV3试验（NCT04849728）顶线结果的预定公布时间推迟至2027年第一季度，并寻求紧急会面。</description>
 <category>industry_event</category>
-<source>stat</source>
-</item>
-<item>
-<title>NIH拟议新规将推动研究成果更早公开</title>
-<link>https://www.statnews.com/2026/12/04/health-news-nih-proposal-would-get-research-in-public-much-earlier</link>
-<guid isPermaLink="true">https://www.statnews.com/2026/12/04/health-news-nih-proposal-would-get-research-in-public-much-earlier</guid>
-<pubDate>Fri, 04 Dec 2026 13:16:31 +0000</pubDate>
-<description>NIH负责人Jay Bhattacharya宣布，该机构拟要求所有获资助者在免费预印本平台上公开研究结果。</description>
-<category>industry_event</category>
-<source>stat</source>
-</item>
-<item>
-<title>Roche调查潜在网络事件，Arrowhead公布肥胖试验数据</title>
-<link>https://endpoints.news/roche-probes-potential-cyber-incident-arrowhead-provides-ph1-2a-obesity-data</link>
-<guid isPermaLink="true">https://endpoints.news/roche-probes-potential-cyber-incident-arrowhead-provides-ph1-2a-obesity-data</guid>
-<pubDate>Fri, 04 Dec 2026 14:57:14 +0000</pubDate>
-<description>Roche启动了网络安全事件响应流程。Arrowhead公布了肥胖治疗的1/2a期试验数据。</description>
-<category>industry_event</category>
-<source>endpoints</source>
-</item>
-<item>
-<title>2026年11月生物技术领域主要交易</title>
-<link>https://www.labiotech.eu/trends-news/biotech-deals-november-2026</link>
-<guid isPermaLink="true">https://www.labiotech.eu/trends-news/biotech-deals-november-2026</guid>
-<pubDate>Fri, 04 Dec 2026 14:00:00 +0000</pubDate>
-<description>11月生物技术领域的交易数量减少。金额最高的医药收购案是Sanofi以410亿美元收购Insmed。</description>
-<category>industry_event</category>
-<source>labiotech</source>
-</item>
-<item>
-<title>Roche押注阿尔茨海默病；许可协议中的药品定价保护等</title>
-<link>https://endpoints.news/roches-big-alzheimers-bet-drug-pricing-protections-in-licensing-deals-and-more</link>
-<guid isPermaLink="true">https://endpoints.news/roches-big-alzheimers-bet-drug-pricing-protections-in-licensing-deals-and-more</guid>
-<pubDate>Sat, 05 Dec 2026 11:00:43 +0000</pubDate>
-<description>欢迎阅读新一期《Endpoints Weekly》！希望你的感恩节假期轻松愉快，正是你所需要的。也祝庆祝光明节的读者节日快乐。</description>
-<category>industry_event</category>
-<source>endpoints</source>
-</item>
-<item>
-<title>Hansa Biopharma与Insilico Medicine合作用AI设计新型酶</title>
-<link>https://www.manufacturingchemist.com/hansa-biopharma-insilico-medicine-ai-novel-enzymes</link>
-<guid isPermaLink="true">https://www.manufacturingchemist.com/hansa-biopharma-insilico-medicine-ai-novel-enzymes</guid>
-<pubDate>Fri, 04 Dec 2026 08:45:00 +0000</pubDate>
-<description>双方将结合酶研发专长和生成式AI，从头设计用于治疗自身免疫性疾病的新型酶，并优化其效力和稳定性。</description>
-<category>industry_event</category>
-<source>manufacturingchemist</source>
-</item>
-<item>
-<title>J&amp;J投资8.5亿美元扩建加州和波多黎各的生产设施</title>
-<link>https://www.pharmavoice.com/news/jj-invests-850m-to-expand-manufacturing-in-california-puerto-rico/876411</link>
-<guid isPermaLink="true">https://www.pharmavoice.com/news/jj-invests-850m-to-expand-manufacturing-in-california-puerto-rico/876411</guid>
-<pubDate>Fri, 04 Dec 2026 14:46:53 +0000</pubDate>
-<description>这些设施属于Johnson &amp; Johnson在美国投入550亿美元用于制造、研发及技术的整体计划。</description>
-<category>industry_event</category>
-<source>pharmavoice</source>
+<source>gen</source>
 </item>
 </channel>
 </rss>

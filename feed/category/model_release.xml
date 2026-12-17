@@ -5,25 +5,34 @@
 <link>http://10.4.2.231:8124/</link>
 <description>按结构化分类过滤：model_release</description>
 <language>zh-CN</language>
-<lastBuildDate>Mon, 07 Dec 2026 04:22:16 +0000</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 03:42:33 +0000</lastBuildDate>
 <atom:link href="http://10.4.2.231:8124/feed/category/model_release.xml" rel="self" type="application/rss+xml"/>
 <item>
-<title>中国模型的大规模 RL 终于跑通了</title>
-<link>https://www.leiphone.com/category/ai/v8xO6mPq2kFyRJ0N.html</link>
-<guid isPermaLink="true">https://www.leiphone.com/category/ai/v8xO6mPq2kFyRJ0N.html</guid>
-<pubDate>Mon, 07 Dec 2026 01:59:00 +0000</pubDate>
-<description>算力可以被限制，智能的上限不会被锁死。这条路，国模只能自己走通。 作者丨 郑佳美 编辑丨岑 峰 这几年，国产大模型的能力一直在往前走，但与全球前沿模型的差距一直有不同的声音。在高端算力获取受到限制，模型蒸馏面临更多约束，行业最大的问题是如何寻找新的突破口？ 如何用有限的算力把模型训练得更好，成了新的竞争方向。 MiniMax 发布了 MiniMax M4，目</description>
+<title>推动 Gemini Live 1 和 Gemini Live Duplex 1 实现更自然的对话（3 篇报道）</title>
+<link>https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1</link>
+<guid isPermaLink="true">https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1</guid>
+<pubDate>Wed, 16 Dec 2026 20:03:38 +0000</pubDate>
+<description></description>
 <category>model_release</category>
-<source>leiphone</source>
+<source>deepmind_blog</source>
 </item>
 <item>
-<title>Amazon 发布可通过文本引导的时序模型 Chronos-3</title>
-<link>https://www.marktechpost.com/2026/12/05/amazon-chronos-3-time-series-foundation-model</link>
-<guid isPermaLink="true">https://www.marktechpost.com/2026/12/05/amazon-chronos-3-time-series-foundation-model</guid>
-<pubDate>Sun, 06 Dec 2026 04:15:25 +0000</pubDate>
-<description>Amazon 发布 Chronos-3 时序基础模型系列，参数规模为 2500 万至 15 亿，采用 Apache 2.0 许可证，支持 32K 上下文零样本预测和纯文本引导。</description>
+<title>Google 今天发布两款实时语音模型。Gemini Live 1 面向客服、电话助理这类语音 Agent，支持 70 多种语言，已换进 Gemini App 手机版的 Gemin</title>
+<link>https://x.com/dotey/status/2133304653571924140</link>
+<guid isPermaLink="true">https://x.com/dotey/status/2133304653571924140</guid>
+<pubDate>Wed, 16 Dec 2026 20:53:58 +0000</pubDate>
+<description>Google 今天发布两款实时语音模型。Gemini Live 1 面向客服、电话助理这类语音 Agent，支持 70 多种语言，已换进 Gemini App 手机版的 Gemini Live，免费用。Gemini Live Duplex 1 只在 AI Studio 和 API 里给开发者用，主要针对英语优化。 【Duplex 1 能边听边说边看】 现在的语音助手大多像对讲机：你说完它再说，你插一句“嗯”，它就停下来。Duplex 1 是 Google 的“全双工”模型，你边想边说、随口应一声，它会接着讲；你说话时它会回“嗯嗯”，发现你说错了会主动</description>
 <category>model_release</category>
-<source>marktechpost</source>
+<source>x</source>
+</item>
+<item>
+<title>派早报：Google 发布决策模型 Gemini Decision 2 等</title>
+<link>https://sspai.com/post/120876</link>
+<guid isPermaLink="true">https://sspai.com/post/120876</guid>
+<pubDate>Thu, 17 Dec 2026 00:40:09 +0000</pubDate>
+<description>字节跳动发布新款模型、微软推出多款小型 AI 模型等。 查看全文</description>
+<category>model_release</category>
+<source>sspai</source>
 </item>
 </channel>
 </rss>

@@ -5,457 +5,457 @@
 <link>http://10.4.2.231:8124/</link>
 <description>当天采集到的全部条目，按排序分从高到低。</description>
 <language>zh-CN</language>
-<lastBuildDate>Mon, 07 Dec 2026 04:22:16 +0000</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 03:42:33 +0000</lastBuildDate>
 <atom:link href="http://10.4.2.231:8124/feed-all.xml" rel="self" type="application/rss+xml"/>
 <item>
-<title>大语言模型界面的常见设计问题及规避方法</title>
-<link>https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb</link>
-<guid isPermaLink="true">https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb</guid>
-<pubDate>Sun, 06 Dec 2026 13:36:11 +0000</pubDate>
-<description>292条评论</description>
-<category>tutorial_explainer</category>
-<source>hackernews</source>
-</item>
-<item>
-<title>Character.AI 破产拍卖引轩然大波，2100 万账户隐私去向遭 42 州围剿 曾与 ChatGPT 齐名的 AI 陪伴公司 Cha</title>
-<link>https://t.me/AI_News_CN/46874</link>
-<guid isPermaLink="true">https://t.me/AI_News_CN/46874</guid>
-<pubDate>Mon, 07 Dec 2026 02:18:08 +0000</pubDate>
-<description>Character.AI 破产拍卖引轩然大波，2100 万账户隐私去向遭 42 州围剿 曾与 ChatGPT 齐名的 AI 陪伴公司 Character.AI 申请破产后，拟通过资产拍卖处置平台与数据，引发强烈监管争议。文件显示，待售数据涉及超 2160 万个美国账户，其中包含逾 210 万个未成年人账户，且存有大量心理健康、自残等高敏感私密对话。 由 42 位总检察长组成的跨党派联盟随即向破产法院提出异议，要求阻止拍卖敏感数据。检察长</description>
-<category>industry_event</category>
-<source>telegram</source>
-</item>
-<item>
-<title>用 AI 重写 Kafka 核心客户端，Confluent 踩坑三个月中间被迫推倒重来：单元测试全过、性能却崩了</title>
-<link>https://www.infoq.cn/article/Ju0WeLBphhs1rFGmVscB</link>
-<guid isPermaLink="true">https://www.infoq.cn/article/Ju0WeLBphhs1rFGmVscB</guid>
-<pubDate>Mon, 07 Dec 2026 11:53:25 +0000</pubDate>
+<title>4.3 万个 Agent 同时开工：Anthropic 用八个月内部数据，给出“智能体规模化”第一份定量答案</title>
+<link>https://www.infoq.cn/article/INmb8ZohQKDDrtoMf9Bk</link>
+<guid isPermaLink="true">https://www.infoq.cn/article/INmb8ZohQKDDrtoMf9Bk</guid>
+<pubDate>Thu, 17 Dec 2026 10:10:02 +0000</pubDate>
 <description>点击查看原文&gt;</description>
-<category>opinion_analysis</category>
+<category>research_paper</category>
 <source>infoq_cn</source>
 </item>
 <item>
-<title>YouTube取消AI音乐的盈利资格</title>
-<link>https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music</link>
-<guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music</guid>
-<pubDate>Sun, 06 Dec 2026 16:21:15 +0000</pubDate>
-<description>YouTube正在取消其平台上AI生成音乐的盈利资格。此前，Tidal和Deezer等流媒体平台已采取措施移除大部分完全由AI生成的内容。</description>
+<title>Linux 自 v4.20 起的所有内核版本均存在提权问题</title>
+<link>https://seclists.org/oss-sec/2026/q4/1214</link>
+<guid isPermaLink="true">https://seclists.org/oss-sec/2026/q4/1214</guid>
+<pubDate>Thu, 17 Dec 2026 00:04:32 +0000</pubDate>
+<description>29 条评论。</description>
 <category>industry_event</category>
-<source>verge_ai</source>
+<source>hackernews</source>
 </item>
 <item>
-<title>Anthropic 与 OpenAI 联合发声：测试发现密码学弱点，2027 上半年加速切换后量子 Anthropic 与 OpenAI 发</title>
-<link>https://t.me/AI_News_CN/46878</link>
-<guid isPermaLink="true">https://t.me/AI_News_CN/46878</guid>
-<pubDate>Mon, 07 Dec 2026 03:51:06 +0000</pubDate>
-<description>Anthropic 与 OpenAI 联合发声：测试发现密码学弱点，2027 上半年加速切换后量子 Anthropic 与 OpenAI 发布联合声明，确认双方研究人员在测试未发布模型时，各自独立发现了保护互联网的部分密码学存在弱点。两家公司表示，这些弱点源于底层数学原理且一直存在，目前对公众不构成即时威胁，也不会影响美国国家标准技术研究所（NIST）的后量子密码标准。 双方已第一时间向美国政府通报相关发现，并就披露时机与内容保持密切沟</description>
-<category>industry_event</category>
-<source>telegram</source>
+<title>推动 Gemini Live 1 和 Gemini Live Duplex 1 实现更自然的对话（3 篇报道）</title>
+<link>https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1</link>
+<guid isPermaLink="true">https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1</guid>
+<pubDate>Wed, 16 Dec 2026 20:03:38 +0000</pubDate>
+<description></description>
+<category>model_release</category>
+<source>deepmind_blog</source>
 </item>
 <item>
-<title>美国国家安全局要求实验室暂停借助AI开展的加密研究</title>
-<link>https://siliconangle.com/2026/12/06/nsa-told-ai-labs-to-halt-ai-enabled-encryption-research-as-it-mulls-tighter-restrictions</link>
-<guid isPermaLink="true">https://siliconangle.com/2026/12/06/nsa-told-ai-labs-to-halt-ai-enabled-encryption-research-as-it-mulls-tighter-restrictions</guid>
-<pubDate>Mon, 07 Dec 2026 01:47:37 +0000</pubDate>
-<description>美国国家安全局正考虑严格限制前沿AI实验室对密码学标准的研究。</description>
+<title>Google 今天发布两款实时语音模型。Gemini Live 1 面向客服、电话助理这类语音 Agent，支持 70 多种语言，已换进 Gemini App 手机版的 Gemin</title>
+<link>https://x.com/dotey/status/2133304653571924140</link>
+<guid isPermaLink="true">https://x.com/dotey/status/2133304653571924140</guid>
+<pubDate>Wed, 16 Dec 2026 20:53:58 +0000</pubDate>
+<description>Google 今天发布两款实时语音模型。Gemini Live 1 面向客服、电话助理这类语音 Agent，支持 70 多种语言，已换进 Gemini App 手机版的 Gemini Live，免费用。Gemini Live Duplex 1 只在 AI Studio 和 API 里给开发者用，主要针对英语优化。 【Duplex 1 能边听边说边看】 现在的语音助手大多像对讲机：你说完它再说，你插一句“嗯”，它就停下来。Duplex 1 是 Google 的“全双工”模型，你边想边说、随口应一声，它会接着讲；你说话时它会回“嗯嗯”，发现你说错了会主动</description>
+<category>model_release</category>
+<source>x</source>
+</item>
+<item>
+<title>Google与FTC达成10亿美元和解，允许学生在学校关闭AI模式</title>
+<link>https://siliconangle.com/2026/12/16/google-settles-with-ftc-for-1b-allowing-students-to-turn-off-ai-mode-in-schools</link>
+<guid isPermaLink="true">https://siliconangle.com/2026/12/16/google-settles-with-ftc-for-1b-allowing-students-to-turn-off-ai-mode-in-schools</guid>
+<pubDate>Thu, 17 Dec 2026 01:11:30 +0000</pubDate>
+<description>Google LLC今日同意允许美国学生使用其搜索工具而无需启用AI功能，这是金额高达10亿美元的和解协议的一部分。</description>
 <category>industry_event</category>
 <source>siliconangle</source>
 </item>
 <item>
-<title>AI 修 CI、AI 批 PR：开发者担心测试被悄悄削弱</title>
-<link>https://www.infoq.cn/article/JvTsTTauhx5oWuehW0fQ</link>
-<guid isPermaLink="true">https://www.infoq.cn/article/JvTsTTauhx5oWuehW0fQ</guid>
-<pubDate>Mon, 07 Dec 2026 12:00:00 +0000</pubDate>
-<description>点击查看原文&gt;</description>
+<title>前AI研究员指控OpenAI和Anthropic放宽安全标准</title>
+<link>https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive</link>
+<guid isPermaLink="true">https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive</guid>
+<pubDate>Thu, 17 Dec 2026 00:21:58 +0000</pubDate>
+<description>OpenAI和Anthropic前研究员的宣誓陈述引发疑问：商业压力、员工经济激励和激烈竞争是否削弱了安全标准。</description>
+<category>industry_event</category>
+<source>techcrunch_ai</source>
+</item>
+<item>
+<title>多州起诉 AI 巨头，要求叫停“极度危险”的 AI 开发（2 篇报道）</title>
+<link>https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity</link>
+<guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity</guid>
+<pubDate>Wed, 16 Dec 2026 13:13:06 +0000</pubDate>
+<description>四个州起诉了 OpenAI、Anthropic、Google、Meta 和 SpaceX 等全球最大 AI 公司，试图阻止日益强大的 AI 继续开发。</description>
+<category>industry_event</category>
+<source>verge_ai</source>
+</item>
+<item>
+<title>Gemini 在四国免费开放 Mac 电脑操作，Windows 版新增窗口共享 Google 12 月 15 日宣布，Mac 版 Gemin</title>
+<link>https://t.me/ShareCentre/7893</link>
+<guid isPermaLink="true">https://t.me/ShareCentre/7893</guid>
+<pubDate>Wed, 16 Dec 2026 08:33:33 +0000</pubDate>
+<description>Gemini 在四国免费开放 Mac 电脑操作，Windows 版新增窗口共享 Google 12 月 15 日宣布，Mac 版 Gemini 的电脑操作功能从美国付费订阅用户扩大到美国、印度、日本和韩国的免费用户。首批对象为年满 18 岁、使用英语的个人账号，按批次开放。 在任务模式下，用户可以让 Gemini 从 PDF 提取商品规格，填入不同网站比较运费，或批量处理照片。助手在虚拟屏幕上操作，用户可以分别决定哪些应用允许访问，在对</description>
 <category>product_launch</category>
+<source>telegram</source>
+</item>
+<item>
+<title>派早报：Google 发布决策模型 Gemini Decision 2 等</title>
+<link>https://sspai.com/post/120876</link>
+<guid isPermaLink="true">https://sspai.com/post/120876</guid>
+<pubDate>Thu, 17 Dec 2026 00:40:09 +0000</pubDate>
+<description>字节跳动发布新款模型、微软推出多款小型 AI 模型等。 查看全文</description>
+<category>model_release</category>
+<source>sspai</source>
+</item>
+<item>
+<title>12 月 14 日，Anthropic、OpenAI 和 Meta 联合披露了一起跨国骗招案。莫斯科一家至少 52 人的空壳软件公司 Skala Technologies，把大模型</title>
+<link>https://x.com/dotey/status/2133248675413438975</link>
+<guid isPermaLink="true">https://x.com/dotey/status/2133248675413438975</guid>
+<pubDate>Wed, 16 Dec 2026 17:11:32 +0000</pubDate>
+<description>12 月 14 日，Anthropic、OpenAI 和 Meta 联合披露了一起跨国骗招案。莫斯科一家至少 52 人的空壳软件公司 Skala Technologies，把大模型当成自己的“后台技术和行政外包”，将低收入国家的求职者骗到俄罗斯上前线参战。 他们在 Facebook、Instagram 等平台向津巴布韦、刚果（金）、厄瓜多尔等国的求职者投广告，谎称招司机、水管工等非战斗岗位，承诺 1.5 万美元安家费和 2500 美元月薪。单看 8 月 27 日一天，花 390 美元广告费就换来 1153 条求职线索，平均每条只要 0.34 美元。</description>
+<category>industry_event</category>
+<source>x</source>
+</item>
+<item>
+<title>OpenAI 在 Mac 推出 Skydive，实时看屏操作与 Codex 共用额度 12 月 14 日，OpenAI 开始向 ChatGP</title>
+<link>https://t.me/ShareCentre/7892</link>
+<guid isPermaLink="true">https://t.me/ShareCentre/7892</guid>
+<pubDate>Tue, 15 Dec 2026 03:36:36 +0000</pubDate>
+<description>OpenAI 在 Mac 推出 Skydive，实时看屏操作与 Codex 共用额度 12 月 14 日，OpenAI 开始向 ChatGPT 的 Mac 用户分批开放 Skydive。用户可边说边让它在不同应用中点击、输入和切换窗口，看到操作有偏差时能直接改口。它也能在屏幕上画圈、标注下一步要点的位置。首批覆盖欧洲经济区、英国和瑞士以外的 Pro 用户，以及所有支持 ChatGPT 的地区中获分配 Premium 席位的 Busine</description>
+<category>product_launch</category>
+<source>telegram</source>
+</item>
+<item>
+<title>OpenAI 自曝内部也被 AI Slop 困扰：如果人类跟不上 AI，就该放慢研发速度</title>
+<link>https://www.infoq.cn/article/scASN6cZexLkNxRUCcyc</link>
+<guid isPermaLink="true">https://www.infoq.cn/article/scASN6cZexLkNxRUCcyc</guid>
+<pubDate>Thu, 17 Dec 2026 10:26:06 +0000</pubDate>
+<description>点击查看原文&gt;</description>
+<category>opinion_analysis</category>
 <source>infoq_cn</source>
 </item>
 <item>
-<title>中国模型的大规模 RL 终于跑通了</title>
-<link>https://www.leiphone.com/category/ai/v8xO6mPq2kFyRJ0N.html</link>
-<guid isPermaLink="true">https://www.leiphone.com/category/ai/v8xO6mPq2kFyRJ0N.html</guid>
-<pubDate>Mon, 07 Dec 2026 01:59:00 +0000</pubDate>
-<description>算力可以被限制，智能的上限不会被锁死。这条路，国模只能自己走通。 作者丨 郑佳美 编辑丨岑 峰 这几年，国产大模型的能力一直在往前走，但与全球前沿模型的差距一直有不同的声音。在高端算力获取受到限制，模型蒸馏面临更多约束，行业最大的问题是如何寻找新的突破口？ 如何用有限的算力把模型训练得更好，成了新的竞争方向。 MiniMax 发布了 MiniMax M4，目</description>
+<title>Gemini 的 Mac 电脑操控功能现可免费使用</title>
+<link>https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free</link>
+<guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free</guid>
+<pubDate>Tue, 15 Dec 2026 21:45:14 +0000</pubDate>
+<description>Google 表示，macOS Gemini 应用中的电脑操控功能现已免费，用户可让 Gemini 处理桌面上的繁琐或重复任务；该功能可在后台窗口运行。</description>
+<category>product_launch</category>
+<source>verge_ai</source>
+</item>
+<item>
+<title>AI 的答案可以变，但业务结果不能失控：生产级 Agent 的六大架构原则</title>
+<link>https://www.infoq.cn/article/rp3Kj2wys3tjSHaHCO4S</link>
+<guid isPermaLink="true">https://www.infoq.cn/article/rp3Kj2wys3tjSHaHCO4S</guid>
+<pubDate>Thu, 17 Dec 2026 10:00:00 +0000</pubDate>
+<description>点击查看原文&gt;</description>
+<category>opinion_analysis</category>
+<source>infoq_cn</source>
+</item>
+<item>
+<title>Context Mode：一款免费本地插件，把工具输出挡在你的编程助手上下文窗口之外，最高节省99%的字节</title>
+<link>https://github.com/mksglu/context-mode</link>
+<guid isPermaLink="true">https://github.com/mksglu/context-mode</guid>
+<pubDate>Thu, 17 Dec 2026 00:56:18 +0000</pubDate>
+<description>⭐ 41,764 | Context Mode 是一款**免费的本地插件**，专门防止你的编程助手被工具输出淹没。当助手读取文件、运行命令或抓取网页时，完整结果通常会塞满它的上下文窗口，浪费 token 和金钱。Context Mode 把这些工作放到**本地沙箱**里跑，把完整输出存进你机器上的 **SQLite 数据库**，只把助手真正需要的那一小部分给它。它支持 Claude Code、Codex、Gemini CLI 等 11 种编程助手，并且**零遥测**。基准测试显示，它能把**中位数 99.4% 的输出字节**挡在上下文之外。</description>
+<category>product_launch</category>
+<source>inbrief</source>
+</item>
+<item>
+<title>亚马逊推出 Ergo：一款 1.1 万亿参数开放权重智能体模型</title>
+<link>https://www.infoq.cn/article/1tifluuQ7KWJxlm9WEqs</link>
+<guid isPermaLink="true">https://www.infoq.cn/article/1tifluuQ7KWJxlm9WEqs</guid>
+<pubDate>Wed, 16 Dec 2026 14:00:00 +0000</pubDate>
+<description>点击查看原文&gt;</description>
 <category>model_release</category>
-<source>leiphone</source>
+<source>infoq_cn</source>
 </item>
 <item>
-<title>加州居民有权要求与大公司的真人客服对话</title>
-<link>https://www.solidot.org/story?sid=86086</link>
-<guid isPermaLink="true">https://www.solidot.org/story?sid=86086</guid>
-<pubDate>Sat, 05 Dec 2026 13:13:29 +0000</pubDate>
-<description>根据名为《The Right to Human Customer Service Act》的法律，从 2027 年 1 月 1 日起，加州居民将有权要求与真人客服进行通话。企业必须在用户提出与人工客服对话请求后的 15 分钟内给予响应，或者在随后的一个工作日内安排通话。这项新法律仅适用于年营收至少 5 亿美元的大型公司，它使加州居民能绕过纯 AI 聊天机器人</description>
-<category>industry_event</category>
-<source>solidot</source>
-</item>
-<item>
-<title>AI 到底破解了什么？OpenAI、Anthropic 正式承认：发现了加密算法的弱点，但不公开细节</title>
-<link>https://www.appinn.com/openai-anthropic-ai-cryptography-weaknesses</link>
-<guid isPermaLink="true">https://www.appinn.com/openai-anthropic-ai-cryptography-weaknesses</guid>
-<pubDate>Sun, 06 Dec 2026 04:30:12 +0000</pubDate>
-<description>12 月 5 日，OpenAI、Anthropic 再次罕见地发布了一份联合声明： 这两家 AI 公司正式承认：在测试尚未发布的 AI 模型时，分别发现了保护互联网安全的密码学弱点。 这些弱点存在于底</description>
-<category>industry_event</category>
-<source>appinn</source>
-</item>
-<item>
-<title>自动向 SEO 目录提交网页</title>
-<link>https://agentusecases.ai/use-case/submit-a-web-page-to-seo-directories-automatically</link>
-<guid isPermaLink="true">https://agentusecases.ai/use-case/submit-a-web-page-to-seo-directories-automatically</guid>
-<pubDate>Sun, 06 Dec 2026 09:00:00 +0000</pubDate>
-<description>测试人员用 ChatGPT Agent 筛选目录、通过验证码并填写表单提交网页，耗时约一小时，生成了 Excel 和 Google Sheets 链接清单。</description>
-<category>tutorial_explainer</category>
-<source>agentcases</source>
-</item>
-<item>
-<title>AI 到底破解了什么？八大科技巨头罕见发表联合声明，P-256 疑似被破解（12 月 5 日更新）</title>
-<link>https://www.appinn.com/ai-post-quantum-cryptography</link>
-<guid isPermaLink="true">https://www.appinn.com/ai-post-quantum-cryptography</guid>
-<pubDate>Sat, 05 Dec 2026 02:17:48 +0000</pubDate>
-<description>12 月 5 日更新：P-256 疑似被破解 密码学家 Bruce Schneier 在博客里补充说，一位他认为可靠的消息人士告诉他，椭圆曲线 P-256（secp256r1）已被破解。Schneie</description>
-<category>opinion_analysis</category>
-<source>appinn</source>
-</item>
-<item>
-<title>让 AI 给最近 500 年的数万篇数学论文挑错，谷歌 DeepMind 开源 Formal Papers（2 篇报道）</title>
-<link>https://www.ithome.com/1/037/898.htm</link>
-<guid isPermaLink="true">https://www.ithome.com/1/037/898.htm</guid>
-<pubDate>Mon, 07 Dec 2026 03:25:11 +0000</pubDate>
-<description>IT之家 12 月 7 日消息，据 X（推特）用户 Binkg 发现， 谷歌已经将自 1500 年到 2026 年的约 2 万 4 千篇数学与计算机科学论文用机器进行了形式化验证 。 Lean 形式化、文档以及逐篇论文说明均由 AI 系统自主生成，这一成果被谷歌在 12 月 2 日到 4 日之间上传到 Github 的 43 个仓库内。 其中 1,109 篇</description>
-<category>product_launch</category>
-<source>ithome</source>
-</item>
-<item>
-<title>Vibe 编程初创公司 Anything 关闭 AI 应用构建工具</title>
-<link>https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation</link>
-<guid isPermaLink="true">https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation</guid>
-<pubDate>Sun, 06 Dec 2026 21:42:49 +0000</pubDate>
-<description>Anything 在估值达到 1 亿美元一年后关闭其 AI 应用构建工具，并建议客户迁移至竞争对手 Replit。</description>
-<category>product_launch</category>
-<source>techcrunch_ai</source>
-</item>
-<item>
-<title>Pangram CEO称不应把其AI检测器视为“万无一失”</title>
-<link>https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible</link>
-<guid isPermaLink="true">https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible</guid>
-<pubDate>Sun, 06 Dec 2026 16:32:36 +0000</pubDate>
-<description>Pangram CEO Max Spero也认为，把这家初创公司的AI检测工具视为“万无一失”是错误的。</description>
-<category>opinion_analysis</category>
-<source>techcrunch_ai</source>
-</item>
-<item>
-<title>引用OpenAI与Anthropic联合声明（7 篇报道）</title>
-<link>https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic</link>
-<guid isPermaLink="true">https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic</guid>
-<pubDate>Sat, 05 Dec 2026 18:13:53 +0000</pubDate>
-<description>近几个月，OpenAI和Anthropic的研究人员在测试未发布模型时，分别发现互联网安全所依赖的部分密码技术存在弱点。</description>
-<category>industry_event</category>
-<source>simonw</source>
-</item>
-<item>
-<title>AI 巨头联合声明：找到加密算法漏洞；华为何刚：鸿蒙设备破亿是全新起点；贾斯汀·比伯推有线耳机，25 美元</title>
-<link>http://www.geekpark.net/news/374941</link>
-<guid isPermaLink="true">http://www.geekpark.net/news/374941</guid>
-<pubDate>Sun, 06 Dec 2026 00:38:58 +0000</pubDate>
-<description>Anthropic 和 OpenAI 联合声明：尚未发布的模型找到互联网加密算法漏洞，强烈支持加快转向后量子密码学 12 月 6 日消息，Anthropic 和 OpenAI 两大 AI 公司于当地时间 12 月 5 日共同发布了一份声明，介绍了密码学领域的最新进展。 声明称，在最近几个月里，Anthropic 和 OpenAI 的研究人员在测试一些尚未发布</description>
-<category>research_paper</category>
-<source>geekpark</source>
-</item>
-<item>
-<title>ChatGPT对话错误率上升，问题已确认（2 篇报道）</title>
-<link>https://t.me/AI_News_CN/46876</link>
-<guid isPermaLink="true">https://t.me/AI_News_CN/46876</guid>
-<pubDate>Mon, 07 Dec 2026 03:01:02 +0000</pubDate>
-<description>已确认受影响服务的用户遇到错误的频率上升，目前正着手实施缓解措施。</description>
+<title>从"拆不开"到能关掉：谷歌认罚 10 亿美元，校园搜索给 AI 松绑 曾坚持 AI 与搜索“深度融合、无法拆分”的谷歌，如今同意为学校提供不</title>
+<link>https://t.me/AI_News_CN/47603</link>
+<guid isPermaLink="true">https://t.me/AI_News_CN/47603</guid>
+<pubDate>Thu, 17 Dec 2026 02:33:44 +0000</pubDate>
+<description>从"拆不开"到能关掉：谷歌认罚 10 亿美元，校园搜索给 AI 松绑 曾坚持 AI 与搜索“深度融合、无法拆分”的谷歌，如今同意为学校提供不带 AI 聊天功能的搜索。据彭博社报道，谷歌与美国联邦贸易委员会（FTC）达成和解，除缴纳 10 亿美元（约合 67.07 亿元人民币）罚款，还允许家长和学校自行选择停用 AI 工具。 冲突的导火索在校园。谷歌旗下低价笔记本 Chromebook 是美国 K-12 学校使用最广的设备，新学年一开始，</description>
 <category>industry_event</category>
 <source>telegram</source>
 </item>
 <item>
-<title>新的开源方案或将与 NVIDIA DLSS 竞争</title>
-<link>https://www.engadget.com/2334455/nvidia-dlss-open-source-alternative-apex-compute</link>
-<guid isPermaLink="true">https://www.engadget.com/2334455/nvidia-dlss-open-source-alternative-apex-compute</guid>
-<pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-<description>NVIDIA DLSS 用于 AI 画面升频和帧生成，新推出的开源方案面向相同用途。</description>
-<category>product_launch</category>
-<source>engadget</source>
+<title>百度将于年底关停文心智能体平台，并入“百度一镜”</title>
+<link>https://www.tmtpost.com/8243750.html</link>
+<guid isPermaLink="true">https://www.tmtpost.com/8243750.html</guid>
+<pubDate>Thu, 17 Dec 2026 02:12:07 +0000</pubDate>
+<description>原平台将于2026年12月31日0时起停止提供相关服务和功能。</description>
+<category>opinion_analysis</category>
+<source>tmtpost</source>
 </item>
 <item>
-<title>Amazon 发布可通过文本引导的时序模型 Chronos-3</title>
-<link>https://www.marktechpost.com/2026/12/05/amazon-chronos-3-time-series-foundation-model</link>
-<guid isPermaLink="true">https://www.marktechpost.com/2026/12/05/amazon-chronos-3-time-series-foundation-model</guid>
-<pubDate>Sun, 06 Dec 2026 04:15:25 +0000</pubDate>
-<description>Amazon 发布 Chronos-3 时序基础模型系列，参数规模为 2500 万至 15 亿，采用 Apache 2.0 许可证，支持 32K 上下文零样本预测和纯文本引导。</description>
+<title>iOS 中点按“不允许”后，应用仍能访问摄像头</title>
+<link>https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass</link>
+<guid isPermaLink="true">https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass</guid>
+<pubDate>Wed, 16 Dec 2026 19:19:40 +0000</pubDate>
+<description>98 条评论。</description>
+<category>tutorial_explainer</category>
+<source>hackernews</source>
+</item>
+<item>
+<title>OpenAI 电脑操控 AI Skydive 遇开源平替：开发者 30 分钟逆向做出 Freefall OpenAI 发布电脑操控智能体 S</title>
+<link>https://t.me/AI_News_CN/47597</link>
+<guid isPermaLink="true">https://t.me/AI_News_CN/47597</guid>
+<pubDate>Thu, 17 Dec 2026 01:31:49 +0000</pubDate>
+<description>OpenAI 电脑操控 AI Skydive 遇开源平替：开发者 30 分钟逆向做出 Freefall OpenAI 发布电脑操控智能体 Skydive 不到 48 小时，开发者 @WalidBou07 就借助它逆向自身，30 分钟内做出免费开源的 macOS 替代方案 Freefall。 Skydive 能按指令接管电脑，官方称默认模式速度最高提升 17 倍、最快 26 倍，每分钟点击超 300 次，但很耗额度。Freefall 不绑</description>
+<category>product_launch</category>
+<source>telegram</source>
+</item>
+<item>
+<title>人在理解语音时会有选择地将 AI 说话者拟人化</title>
+<link>https://arxiv.org/pdf/2612.25820v1</link>
+<guid isPermaLink="true">https://arxiv.org/pdf/2612.25820v1</guid>
+<pubDate>Wed, 16 Dec 2026 03:25:32 +0000</pubDate>
+<description>听众常根据声音线索推断说话者身份（如年龄、性别），并据此理解其话语。随着人与 AI 的语音互动日益增多，</description>
+<category>research_paper</category>
+<source>arxiv</source>
+</item>
+<item>
+<title>Anthropic 洽谈筹资约 170 亿美元采购英伟达芯片，供应商投资客户的"循环融资"引担忧 一笔"你投我、我买你"的交易正在推进。据路</title>
+<link>https://t.me/AI_News_CN/47596</link>
+<guid isPermaLink="true">https://t.me/AI_News_CN/47596</guid>
+<pubDate>Thu, 17 Dec 2026 01:23:47 +0000</pubDate>
+<description>Anthropic 洽谈筹资约 170 亿美元采购英伟达芯片，供应商投资客户的"循环融资"引担忧 一笔"你投我、我买你"的交易正在推进。据路透社报道，知情人士周三透露，Anthropic 正洽谈筹集约 170 亿美元（约合 1141 亿元人民币），用于从英伟达采购芯片。参与放贷的机构有黑石、阿波罗全球管理和高盛，三方目前均在谈判，交易有望明年年初敲定。 这笔钱并非孤立动作，而是英伟达 5000 亿美元（约合 3.36 万亿元）融资平台的</description>
+<category>industry_event</category>
+<source>telegram</source>
+</item>
+<item>
+<title>Google 发布 Lyria 4，支持分轨编辑和5分钟歌曲（2 篇报道）</title>
+<link>https://www.marktechpost.com/2026/12/16/google-lyria-4-music-model-stem-editing</link>
+<guid isPermaLink="true">https://www.marktechpost.com/2026/12/16/google-lyria-4-music-model-stem-editing</guid>
+<pubDate>Wed, 16 Dec 2026 15:27:54 +0000</pubDate>
+<description>Lyria 4 无需重新生成整首歌即可编辑段落、分轨和歌词，曲目最长5分钟，每次请求收费0.10美元。</description>
 <category>model_release</category>
 <source>marktechpost</source>
 </item>
 <item>
-<title>Meta 允许美国青少年退出 Instagram 算法推荐信息流</title>
-<link>https://www.solidot.org/story?sid=86084</link>
-<guid isPermaLink="true">https://www.solidot.org/story?sid=86084</guid>
-<pubDate>Sat, 05 Dec 2026 11:21:36 +0000</pubDate>
-<description>作为 Meta 与美国各州总检察长就青少年安全问题达成的和解协议的一部分，美国大多数州 13-17 岁 Instagram 用户可以选择退出算法推荐内容，他们可将默认的主页（Home）和 Reels 信息流设置为仅显示所关注账号发布的内容，并按时间倒序排列。虽然很多成年用户也想要退出算法推荐信息流，但该功能目前不会向他们开放。Meta 表示，青少年用户仍可浏</description>
-<category>product_launch</category>
-<source>solidot</source>
-</item>
-<item>
-<title>苹果计划打造 AI 智能体商店；美国司法部：无证据证明黄仁勋犯罪；韩国为大学生提供免费 AI</title>
-<link>http://www.geekpark.net/news/374949</link>
-<guid isPermaLink="true">http://www.geekpark.net/news/374949</guid>
-<pubDate>Mon, 07 Dec 2026 00:27:55 +0000</pubDate>
-<description>美国司法部：目前没有证据表明英伟达或其 CEO 黄仁勋涉嫌犯罪 12 月 6 日晚，英伟达暗盘日内涨超 7.37%。消息面上，据央视新闻报道，当地时间 12 月 6 日，美国司法部长托德·布兰奇在接受采访时表示，美国司法部目前没有证据表明英伟达或其首席执行官黄仁勋涉嫌犯罪。 布兰奇表示，司法部正在对多家可能违反美国出口管制法律的企业展开调查，但英伟达一直在配</description>
+<title>百度文心智能体平台12月31日停止运营，建好的智能体和工作流都会下线</title>
+<link>https://www.deepflood.com/post-39526-1</link>
+<guid isPermaLink="true">https://www.deepflood.com/post-39526-1</guid>
+<pubDate>Wed, 16 Dec 2026 04:03:05 +0000</pubDate>
+<description>百度文心智能体平台将于2026年12月31日0时正式停止运营。届时，用户创建的智能体、插件、工作流、知识库等将无法继续使用，平台提醒提前做好数据备份与迁移。平台内有收益的用户，需通过百度交易平台提现。今年8月31日，平台已关闭智能体创建、做同款及工作流创建入口。8月关入口，12月直接停。节奏挺干脆。上面还留着东西的</description>
 <category>industry_event</category>
-<source>geekpark</source>
-</item>
-<item>
-<title>Tidal将移除2900万首AI生成歌曲</title>
-<link>https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop</link>
-<guid isPermaLink="true">https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop</guid>
-<pubDate>Sun, 06 Dec 2026 12:00:00 +0000</pubDate>
-<description>Tidal计划从平台移除2900万首AI生成歌曲，并禁止今后上传此类歌曲，以回应艺术家和听众的诉求。</description>
-<category>industry_event</category>
-<source>wired_ai</source>
-</item>
-<item>
-<title>我花了715美元，尝试用LessWrong语料库赢取Pangram赏金</title>
-<link>https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the</link>
-<guid isPermaLink="true">https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the</guid>
-<pubDate>Mon, 07 Dec 2026 03:19:31 +0000</pubDate>
-<description>0 条评论</description>
-<category>opinion_analysis</category>
-<source>hackernews</source>
-</item>
-<item>
-<title>Edge AI Daily 早报（12月7日）</title>
-<link>https://www.tmtpost.com/8230962.html</link>
-<guid isPermaLink="true">https://www.tmtpost.com/8230962.html</guid>
-<pubDate>Mon, 07 Dec 2026 00:30:00 +0000</pubDate>
-<description>后量子密码迁移与AI密码审计升温：OpenAI、Anthropic提前迁移，NSA设定2027/2030节点；Claude黎曼猜想证明引发署名争议；谷歌Antigravity周活破500万，OpenAI年化营收500亿美元增长停滞；英伟达GPU租赁分层与出口限制、特斯拉220万辆召回裁决重塑算力与监管；银行AI集中度风险、Odyssey世界模型与Python</description>
-<category>industry_event</category>
-<source>tmtpost</source>
-</item>
-<item>
-<title>抖音官方 CLI：开放 47 项功能后，第二天又撤回了其中 38 项功能</title>
-<link>https://www.appinn.com/douyin-cli-47-to-9</link>
-<guid isPermaLink="true">https://www.appinn.com/douyin-cli-47-to-9</guid>
-<pubDate>Sun, 06 Dec 2026 08:01:07 +0000</pubDate>
-<description>12 月 3 日，抖音开放平台宣布推出官方 CLI，让 AI Agent 能过操作你的抖音账号。 早期版本一口气列出了 47 条命令，包括搜索全站视频和用户、上传和发布作品、读取和回复评论、查看观看历</description>
-<category>product_launch</category>
-<source>appinn</source>
-</item>
-<item>
-<title>天问二号完成首次小行星采样</title>
-<link>https://www.solidot.org/story?sid=86087</link>
-<guid isPermaLink="true">https://www.solidot.org/story?sid=86087</guid>
-<pubDate>Sat, 05 Dec 2026 13:30:48 +0000</pubDate>
-<description>国家航天局报告，天问二号探测器于 2026 年 12 月 5 日对小行星 2016HO3 实施首次采样，成功获取到小行星样品。当天 07 时 30 分，探测器在距离小行星 30 米高度，通过自主导航与控制完成与小行星转动速度、姿态匹配和采样区位置对准，竖直下降并高精度接触采样区，使用激励采样装置获取样品，之后顺利复飞。探测器上采样过程监视相机的视频数据显示，</description>
-<category>industry_event</category>
-<source>solidot</source>
-</item>
-<item>
-<title>派早报：特斯拉 FSD 在中国落地</title>
-<link>https://sspai.com/post/120108</link>
-<guid isPermaLink="true">https://sspai.com/post/120108</guid>
-<pubDate>Sun, 06 Dec 2026 23:28:19 +0000</pubDate>
-<description>特斯拉 FSD 在中国落地 黄仁勋在美国国会受到严厉质询 税务总局明确个人折价出售闲置物品无需缴纳个税 美国国家安全局考虑限制 AI 密码学研究 因应潜在安全风险，Chrome 宣布弃用 ECDSA P-256 证书 《咬文嚼字》发布 2026 年十大流行语 看看就行的简讯 少数派的近期动态 你可能错过的好文章 查看全文</description>
-<category>product_launch</category>
-<source>sspai</source>
-</item>
-<item>
-<title>【开源】自己做的工具 一站管理AI Agent 并贴到GitHub主页</title>
-<link>https://www.deepflood.com/post-39462-1</link>
-<guid isPermaLink="true">https://www.deepflood.com/post-39462-1</guid>
-<pubDate>Sun, 06 Dec 2026 08:59:34 +0000</pubDate>
-<description>平时在Mac上同时用ClaudeCode、Codex、GeminiCLI、Cursor和Antigravity，切窗口老忘了哪个在跑、哪个在等确认，额度还剩多少也老摸不清，于是自己写了个开源原生小工具Tokenfield（额度终端），分享给同样用AI写代码的佬友。主要实现以下功能：看实时进度：顶部小胶囊一眼看清5个</description>
-<category>product_launch</category>
 <source>deepflood</source>
 </item>
 <item>
-<title>让合成语音摆脱“AI 味”，讯飞 TTS 进化到哪一步了</title>
-<link>https://www.infoq.cn/article/GiFVJYtamrq1oowvsNA1</link>
-<guid isPermaLink="true">https://www.infoq.cn/article/GiFVJYtamrq1oowvsNA1</guid>
-<pubDate>Mon, 07 Dec 2026 11:33:50 +0000</pubDate>
-<description>点击查看原文&gt;</description>
+<title>Trust in Depth 实践：按你的规则赋予智能体更多权限</title>
+<link>https://aws.amazon.com/blogs/machine-learning/trust-in-depth-at-work-let-agents-do-more-on-your-terms</link>
+<guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/trust-in-depth-at-work-let-agents-do-more-on-your-terms</guid>
+<pubDate>Wed, 16 Dec 2026 16:43:51 +0000</pubDate>
+<description>AI 智能体可代表企业行动，安全授权越多，能发挥的价值越大。文章以一条航班改签规则为例，逐一探讨四个问题。</description>
 <category>tutorial_explainer</category>
-<source>infoq_cn</source>
+<source>aws_ml</source>
 </item>
 <item>
-<title>自主智能体通向不可逆失控的路径</title>
-<link>https://www.cnas.org/publications/reports/sovereign-agents</link>
-<guid isPermaLink="true">https://www.cnas.org/publications/reports/sovereign-agents</guid>
-<pubDate>Mon, 07 Dec 2026 03:10:45 +0000</pubDate>
-<description>11 条评论</description>
-<category>research_paper</category>
-<source>hackernews</source>
-</item>
-<item>
-<title>地瓜机器人 CEO 王丛：芯片累计出货破 1000 万，明年将发三款“旭日 7”系列芯片</title>
-<link>https://www.ithome.com/1/037/903.htm</link>
-<guid isPermaLink="true">https://www.ithome.com/1/037/903.htm</guid>
-<pubDate>Mon, 07 Dec 2026 03:27:34 +0000</pubDate>
-<description>IT之家 12 月 7 日消息，据新浪科技报道，在今日的 DDC 2026 地瓜机器人开发者大会上，地瓜机器人 CEO 王丛公布了公司过去一年的业务进展，并披露了新一代芯片产品规划。按照计划，地瓜机器人将于明年上半年推出三款旭日 7 系列芯片，分别面向不同类型的机器人及智能硬件应用，最高算力达到 100 TOPS。 王丛介绍，过去一年地瓜机器人业务规模实现快</description>
-<category>product_launch</category>
-<source>ithome</source>
-</item>
-<item>
-<title>传特斯拉 FSD 在华开推，售价 6.4 万元；特朗普再次力挺黄仁勋；抖音开放平台上线 CLI 能力，个人账号可接入 AI 智能体｜极客早知道</title>
-<link>http://www.geekpark.net/news/374930</link>
-<guid isPermaLink="true">http://www.geekpark.net/news/374930</guid>
-<pubDate>Sat, 05 Dec 2026 00:10:10 +0000</pubDate>
-<description>特斯拉公布中国辅助驾驶套件适用车型，涉及 10 个版本 12 月 4 日，特斯拉中国官网更新「特斯拉辅助驾驶套件」适用车型名单，覆盖部分 Model 3、Model Y、Model S 和 Model X，共 10 个车型版本。符合条件且已交付、已购买套件的车辆，预计需要 2 至 6 周完成开通准备，具体时间可能延长；车主可通过特斯拉 App 查询自己的车辆</description>
-<category>product_launch</category>
-<source>geekpark</source>
-</item>
-<item>
-<title>限制外部模型引争议，混元团队“躺枪”，腾讯道歉 - 观察者网（2 篇报道）</title>
-<link>https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ZUkZTNS1aYUpuMFNZR1pQRm1VTFl1c3QzeGlkcEh4QXp2U1hUc2oxV3JlMUFWMFQwWDNfU3RoWHE2Z0dsM2piVFlLOUI5N1hGdzVFTHRKQTMwQU5adE5vUTVrY0o?oc=5</link>
-<guid isPermaLink="true">https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ZUkZTNS1aYUpuMFNZR1pQRm1VTFl1c3QzeGlkcEh4QXp2U1hUc2oxV3JlMUFWMFQwWDNfU3RoWHE2Z0dsM2piVFlLOUI5N1hGdzVFTHRKQTMwQU5adE5vUTVrY0o?oc=5</guid>
-<pubDate>Sat, 05 Dec 2026 04:45:00 +0000</pubDate>
-<description>限制外部模型引争议，混元团队“躺枪”，腾讯道歉 观察者网</description>
+<title>为追赶 AI 竞争对手 Meta 大规模拆书扫描</title>
+<link>https://www.solidot.org/story?sid=86183</link>
+<guid isPermaLink="true">https://www.solidot.org/story?sid=86183</guid>
+<pubDate>Wed, 16 Dec 2026 09:27:39 +0000</pubDate>
+<description>根据最新的法庭诉讼文件，在 Anthropic 和亚马逊等公司之后，Meta 正在采用购买实体书，拆开书脊、扫描书页，以增加其 AI 数据集。此前美国法庭裁决，这种收集数据集的做法属于“合理使用”。使用影子图书馆的盗版电子书库则被认为存在法律风险，因此 Meta 公司正从盗版书数据转向购买实体书收集训练数据。为加快扫描实体书 Meta 启动了 Project</description>
 <category>industry_event</category>
-<source>gn_tencent_ai</source>
+<source>solidot</source>
 </item>
 <item>
-<title>李开复：中国AI将以压倒性低价普及 零一万物首席执行官李开复在日本东京出席活动时表示，中美AI战略存在差异，美国AI如同iPhone创造高利</title>
-<link>https://t.me/AI_News_CN/46877</link>
-<guid isPermaLink="true">https://t.me/AI_News_CN/46877</guid>
-<pubDate>Mon, 07 Dec 2026 03:10:04 +0000</pubDate>
-<description>李开复：中国AI将以压倒性低价普及 零一万物首席执行官李开复在日本东京出席活动时表示，中美AI战略存在差异，美国AI如同iPhone创造高利润，而中国AI则像安卓终端凭借庞大市场实现普及。中国AI的投资额不足美国的 10%，性能虽落后 6 至 12 个月，但能以极低成本覆盖九成应用场景。例如DeepSeek以美国Anthropic约5%至10%的成本开发出低成本模型。 此外，李开复认为AI将改变企业组织形态，传统的中层管理层级结构将不再</description>
-<category>opinion_analysis</category>
+<title>字节跳动 CEO 梁汝波在火山引擎原动力大会上说，字节的视频生成模型 Seedance 不用抢顶级显卡，拿五年前为搜索、推荐设计的淘汰芯片拼起来就能跑，单颗成本只要 30 美元。公</title>
+<link>https://x.com/dotey/status/2133108957191287057</link>
+<guid isPermaLink="true">https://x.com/dotey/status/2133108957191287057</guid>
+<pubDate>Wed, 16 Dec 2026 07:56:21 +0000</pubDate>
+<description>字节跳动 CEO 梁汝波在火山引擎原动力大会上说，字节的视频生成模型 Seedance 不用抢顶级显卡，拿五年前为搜索、推荐设计的淘汰芯片拼起来就能跑，单颗成本只要 30 美元。公司手头最紧缺的高性能算力，目前几乎全留给了文字大模型。 这有点反常识，因为感觉上无论大语言模型还是视频生成模型，都需要高端显卡才能跑，但实际上视频生成和文本生成对于显卡的能力要求是有差别的。 显卡芯片有两项基本能力： 1. 计算能力，就是每秒能做多少次数学运算。 2. 内存带宽，就是每秒能把多少数据从显存搬进计算单元。 这可能有点不太好懂，打个比方，如果把 GPU 想象成</description>
+<category>tutorial_explainer</category>
+<source>x</source>
+</item>
+<item>
+<title>民主党发布AI权利法案：社区能否决数据中心，AI使用要收费，模型上线前须安全审查</title>
+<link>https://www.reddit.com/r/technology/comments/1ymh9k9/jeffries_releases_ai_bill_of_rights_laying_out</link>
+<guid isPermaLink="true">https://www.reddit.com/r/technology/comments/1ymh9k9/jeffries_releases_ai_bill_of_rights_laying_out</guid>
+<pubDate>Wed, 16 Dec 2026 18:47:01 +0000</pubDate>
+<description>[2050赞/373评] 民主党公布了一份AI“权利法案”，内容包括：允许当地社区**拒绝数据中心**、要求数据中心降低居民水电费、对AI使用收费来补贴社保、先进AI模型发布前必须通过**安全审查**，并赋予人们在医疗、招聘、住房、教育、贷款等场景**要求人工决策**的权利。法案还禁止面向未成年人的AI伴侣，打击深度伪造和AI监控定价。评论区吵翻了：有人觉得这是好的开始，也有人担心这是**监管俘获**，会打击开源和本地AI，还有不少人指出法案漏掉了最关键的问题——**数据隐私**和**企业问责**。</description>
+<category>industry_event</category>
+<source>inbrief</source>
+</item>
+<item>
+<title>OpenAI 称头部网站对 ChatGPT 智能体屏蔽率降超一半，正推"信任信号"助其通行 一套跑了十年的机器人拦截系统，正挡住刚冒头的 A</title>
+<link>https://t.me/AI_News_CN/47599</link>
+<guid isPermaLink="true">https://t.me/AI_News_CN/47599</guid>
+<pubDate>Thu, 17 Dec 2026 01:40:48 +0000</pubDate>
+<description>OpenAI 称头部网站对 ChatGPT 智能体屏蔽率降超一半，正推"信任信号"助其通行 一套跑了十年的机器人拦截系统，正挡住刚冒头的 AI 智能体。据彭博社报道，OpenAI 应用平台负责人格伦·科茨透露，11 月的几周里，互联网排名前 1000 的网站对其机器人的拦截率"下降了一半以上"，更多站长松了口。 封锁并非没有理由。越来越多人授权 ChatGPT、Meta 的 Muse 代自己购物、预订、填表，但网站担心机器人抓取受版权内</description>
+<category>product_launch</category>
 <source>telegram</source>
 </item>
 <item>
-<title>OpenAI与Anthropic表示，其研究发现促使美国发布加密技术警告 - BBC</title>
-<link>https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5iYVE4eE51UDVwYzgzSGl1SnNxcTNfOUlmcWJ1NEpuQ1pDeFpPcGZHYmlvWkk0azdlWXlleDByY09hZGRvVzc5azR4NDR6Q3ZCZVdrNVBFTTlOTzJJN3Jxa2VYb0xobUXSAWxBVV95cUxON2pBRmcwdTkwcHc1QW1lR1RZM0s2YUk5bnRXMGdEbHdDLWhCbjdZRjRzUDhUNVQ0Tk1WUjBYbVVFZFh3emc2SFhmR0pBb3JWZGxJckRsVnFpRERmMjB3aXhjLUNOeEhPcHNfaEs?oc=5</link>
-<guid isPermaLink="true">https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5iYVE4eE51UDVwYzgzSGl1SnNxcTNfOUlmcWJ1NEpuQ1pDeFpPcGZHYmlvWkk0azdlWXlleDByY09hZGRvVzc5azR4NDR6Q3ZCZVdrNVBFTTlOTzJJN3Jxa2VYb0xobUXSAWxBVV95cUxON2pBRmcwdTkwcHc1QW1lR1RZM0s2YUk5bnRXMGdEbHdDLWhCbjdZRjRzUDhUNVQ0Tk1WUjBYbVVFZFh3emc2SFhmR0pBb3JWZGxJckRsVnFpRERmMjB3aXhjLUNOeEhPcHNfaEs?oc=5</guid>
-<pubDate>Sun, 06 Dec 2026 04:47:13 +0000</pubDate>
-<description>OpenAI与Anthropic表示，其研究发现促使美国发布加密技术警告 BBC</description>
+<title>美国司法部遭遇 AI 驱动的网络攻击</title>
+<link>https://www.engadget.com/2348824/justice-department-targeted-ai-powered-cyberattack</link>
+<guid isPermaLink="true">https://www.engadget.com/2348824/justice-department-targeted-ai-powered-cyberattack</guid>
+<pubDate>Thu, 17 Dec 2026 01:39:32 +0000</pubDate>
+<description>美国司法部证实，一套正在退役的旧系统遭到入侵。</description>
 <category>industry_event</category>
-<source>gnews_tech</source>
+<source>engadget</source>
 </item>
 <item>
-<title>让智能体利用在线应用的上下文开展研究和发帖</title>
-<link>https://agentusecases.ai/use-case/feed-live-app-context-to-agents-for-research-and-posting</link>
-<guid isPermaLink="true">https://agentusecases.ai/use-case/feed-live-app-context-to-agents-for-research-and-posting</guid>
-<pubDate>Sun, 06 Dec 2026 09:00:00 +0000</pubDate>
-<description>一位评论者通过已登录在线应用的浏览器会话为智能体提供上下文，用于研究、撰写草稿、SEO 检查和安排跨渠道发帖。</description>
-<category>tool_or_prompt</category>
-<source>agentcases</source>
-</item>
-<item>
-<title>YouTube称将停止向“完全由AI生成”的曲目支付订阅收益（2 篇报道）</title>
-<link>https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts</link>
-<guid isPermaLink="true">https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts</guid>
-<pubDate>Sat, 05 Dec 2026 18:51:03 +0000</pubDate>
-<description>YouTube并未下架AI生成音乐，也没有完全取消其变现资格。</description>
+<title>州检察长称无需新法律即可遏制前沿AI</title>
+<link>https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai</link>
+<guid isPermaLink="true">https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai</guid>
+<pubDate>Wed, 16 Dec 2026 20:48:54 +0000</pubDate>
+<description>四名州检察长援引长期适用的过失、公共妨害等法律，试图叫停可能有危险的前沿AI开发，而不是等待新法律出台。</description>
 <category>industry_event</category>
 <source>techcrunch_ai</source>
 </item>
 <item>
-<title>豆包工作 AI 同事发布：Agent 进企业，换了一种方式</title>
-<link>http://www.geekpark.net/news/374935</link>
-<guid isPermaLink="true">http://www.geekpark.net/news/374935</guid>
-<pubDate>Sat, 05 Dec 2026 08:38:28 +0000</pubDate>
-<description>作者｜万户 12 月 3 日，豆包工作在飞书上把「AI 同事」功能正式开放给所有飞书企业客户。9 月 15 日小范围发布的时候，这款产品还叫「豆包工作伙伴」，过去两个多月里已有千余家企业参与试用，并陆续入职元气森林、韵达、名创优品、博世中国等企业。 这也是在 Anthropic 推出团队智能体 Claude Tag、微软加码企业共用 Agent 之后，国内首</description>
-<category>product_launch</category>
-<source>geekpark</source>
+<title>员工“刷 Token”太烧钱，曝 Meta 拟限制员工 AI Token 月用量</title>
+<link>https://www.ithome.com/1/043/228.htm</link>
+<guid isPermaLink="true">https://www.ithome.com/1/043/228.htm</guid>
+<pubDate>Thu, 17 Dec 2026 01:53:01 +0000</pubDate>
+<description>IT之家 12 月 17 日消息，根据 The Information 报道，Meta 发出的一份内部备忘录显示，为控制内部开支，公司计划从明年 1 月起， 对全职员工的 AI Token 用量按月设限 。 Meta CTO 安德鲁 · 博斯沃思和工程副总裁佩德罗 · 卡纳瓦蒂在备忘录中介绍了新方案。员工每月能用多少 Token， 取决于岗位类别，与所在业务</description>
+<category>industry_event</category>
+<source>ithome</source>
 </item>
 <item>
-<title>OpenCode Go 订阅池今日加档：模型 31→32、新增限时免费 SubQ Savant 1.4【赛博鸡蛋】</title>
-<link>https://saibodan.com/episodes/deals-2026-12-06</link>
-<guid isPermaLink="true">https://saibodan.com/episodes/deals-2026-12-06</guid>
-<pubDate>Sun, 06 Dec 2026 04:54:00 +0000</pubDate>
-<description>今日重点（1 条） OpenCode Go 低价订阅 能拿到：Go $10/月、Go Plus $40/月，页面共 32 个模型（新增 SubQ Savant 1.4 Free 限时免费等）；Gemini 4 Argon $15/$60… 条件：需登录 OpenCode Console 订阅 Go 或 Go Plus、填账单信息并复制 API key… 截止</description>
+<title>Meta的Muse现可生成图像和视频，假日AI垃圾内容或将涌现</title>
+<link>https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop</link>
+<guid isPermaLink="true">https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop</guid>
+<pubDate>Thu, 17 Dec 2026 01:09:22 +0000</pubDate>
+<description>Meta的Muse智能体用户现可生成图像和视频，并在Meta旗下多个社交应用中分享。</description>
+<category>product_launch</category>
+<source>techcrunch_ai</source>
+</item>
+<item>
+<title>OpenAI Skydive 为 Mac 版 ChatGPT 带来实时语音电脑操作（3 篇报道）</title>
+<link>https://www.marktechpost.com/2026/12/15/openai-skydive-brings-real-time-voice-computer-use-to-chatgpt-on-mac</link>
+<guid isPermaLink="true">https://www.marktechpost.com/2026/12/15/openai-skydive-brings-real-time-voice-computer-use-to-chatgpt-on-mac</guid>
+<pubDate>Tue, 15 Dec 2026 11:01:02 +0000</pubDate>
+<description>OpenAI Skydive 是适用于 macOS 的 ChatGPT 桌面新模式，可向模型实时传输屏幕视频，并根据语音或文字指令操作。完成 OSWorld 2.1 任务约需 2 分钟。</description>
+<category>product_launch</category>
+<source>marktechpost</source>
+</item>
+<item>
+<title>谷歌推出Gemini Titanium：专门用来对抗AI网络攻击的AI模型（2 篇报道）</title>
+<link>https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium</link>
+<guid isPermaLink="true">https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium</guid>
+<pubDate>Wed, 16 Dec 2026 16:00:35 +0000</pubDate>
+<description>谷歌刚刚发布了 **Gemini Titanium**，一个专门用来做网络安全防御的AI模型。为什么重要：现在攻击者已经开始用AI代理自动发动网络攻击，普通AI模型已经不够用了。Titanium只对**经过严格审核的合作伙伴**开放，通过一个叫Fairwind Beacon的新层级来使用，需要额外的安全审查。早期测试结果很惊人：它在Chrome代码里找到了**140个此前未知的漏洞**，还有一家安全公司用它**15分钟**就找到了一个关键云访问漏洞，而之前370多个小时的尝试一无所获。谷歌表示Titanium在漏洞发现、打补丁、渗透测试和恶意软件分析等方面都领先其他模型。</description>
+<category>model_release</category>
+<source>inbrief</source>
+</item>
+<item>
+<title>下载简报：教机器人运动与 AI 克隆经济</title>
+<link>https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones</link>
+<guid isPermaLink="true">https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones</guid>
+<pubDate>Tue, 15 Dec 2026 13:10:00 +0000</pubDate>
+<description>这是今天的 The Download：我们的工作日通讯，每日介绍科技动态。AI 教会了机器人思考，现在它们需要学会运动。</description>
+<category>opinion_analysis</category>
+<source>mit_tr</source>
+</item>
+<item>
+<title>Google发布多模态模型Gemini Decision 2，在AA得分79（2 篇报道）</title>
+<link>https://www.marktechpost.com/2026/12/16/google-gemini-decision-2-multimodal-decision-model</link>
+<guid isPermaLink="true">https://www.marktechpost.com/2026/12/16/google-gemini-decision-2-multimodal-decision-model</guid>
+<pubDate>Thu, 17 Dec 2026 01:08:19 +0000</pubDate>
+<description>Google发布了多模态决策模型Gemini Decision 2，可输出概率而非文本。该模型在Artificial Analysis Decision Index上得分79，费用为0.1美元。</description>
+<category>model_release</category>
+<source>marktechpost</source>
+</item>
+<item>
+<title>Google 同意支付10亿美元，了结涉及 AI 和儿童隐私的 FTC 案件</title>
+<link>https://www.engadget.com/2348265/google-has-agreed-to-play-1-billion-to-settle-ftc-case-involving-ai-and-child-privacy</link>
+<guid isPermaLink="true">https://www.engadget.com/2348265/google-has-agreed-to-play-1-billion-to-settle-ftc-case-involving-ai-and-child-privacy</guid>
+<pubDate>Wed, 16 Dec 2026 18:06:54 +0000</pubDate>
+<description>家长和学校也将能够在不使用 Gemini 和 AI 概览的情况下使用 Google 搜索。</description>
+<category>industry_event</category>
+<source>engadget</source>
+</item>
+<item>
+<title>不用 iCloud，将 iPhone 无线备份到 NAS：开源免费的 iPhone Backup for QNAP</title>
+<link>https://www.appinn.com/iphone-backup-for-qnap</link>
+<guid isPermaLink="true">https://www.appinn.com/iphone-backup-for-qnap</guid>
+<pubDate>Wed, 16 Dec 2026 07:05:26 +0000</pubDate>
+<description>如果家里有一台常年开机的 NAS，为什么不直接用它来备份 iPhone 呢？ 来自发现频道，QNAP 的老朋友 枫叶飘落 同学自荐：https://meta.appinn.net/t/topic/98893 用于备份 iPhone 和 iPad 的 QNAP NAS 应用套件（QPKG） iPhon</description>
+<category>product_launch</category>
+<source>appinn</source>
+</item>
+<item>
+<title>专注于智能体安全的网络安全初创公司 Cyera 融资10亿美元（2 篇报道）</title>
+<link>https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b</link>
+<guid isPermaLink="true">https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b</guid>
+<pubDate>Wed, 16 Dec 2026 19:13:34 +0000</pubDate>
+<description>Cyera 销售软件平台，帮助企业监控并审批智能体行为，目前估值达200亿美元。</description>
+<category>industry_event</category>
+<source>techcrunch_ai</source>
+</item>
+<item>
+<title>白宫是如何说服英伟达让黄仁勋复职的 - 纽约时报中文网</title>
+<link>https://news.google.com/rss/articles/CBMiiAFBVV95cUxPYm91UGRvZUJzazhxMjl3bUZQaHhsczdUU19rQlE5a0hTSjJkQ1VvdVl0ellrQVJ6d1hVNDZsa1VWVU1DTHB0aXdnWDdMUTVSUjlsdmJMSzRkYWtOaXAtVWFTbzBPNG5wQm1lektnZUhuT3ZUYlVGdXZGdjU3ZGhxTTNEZzFWV1c0?oc=5</link>
+<guid isPermaLink="true">https://news.google.com/rss/articles/CBMiiAFBVV95cUxPYm91UGRvZUJzazhxMjl3bUZQaHhsczdUU19rQlE5a0hTSjJkQ1VvdVl0ellrQVJ6d1hVNDZsa1VWVU1DTHB0aXdnWDdMUTVSUjlsdmJMSzRkYWtOaXAtVWFTbzBPNG5wQm1lektnZUhuT3ZUYlVGdXZGdjU3ZGhxTTNEZzFWV1c0?oc=5</guid>
+<pubDate>Tue, 15 Dec 2026 04:40:04 +0000</pubDate>
+<description>白宫是如何说服英伟达让黄仁勋复职的 纽约时报中文网</description>
+<category>industry_event</category>
+<source>gnews_tech</source>
+</item>
+<item>
+<title>海外静态 IP 纯净度怎么检测？分享几个实用的 IP 检测工具和一个好用的静态IP方案</title>
+<link>https://www.deepflood.com/post-39517-1</link>
+<guid isPermaLink="true">https://www.deepflood.com/post-39517-1</guid>
+<pubDate>Tue, 15 Dec 2026 04:32:37 +0000</pubDate>
+<description>平时使用海外静态IP，不能只看价格和地区。IP是否属于目标地区、运营商信息是否匹配、网络类型是什么，以及有没有明显的风险记录，这些都会影响实际使用体验。尤其是用于ChatGPT、Claude、Gemini等AI平台，或者跨境电商、社媒账号管理等场景时，网络环境往往需要长期保持相对稳定。这里整理几个平时可以用到的IP</description>
+<category>tutorial_explainer</category>
+<source>deepflood</source>
+</item>
+<item>
+<title>OpenAI 电脑操作 AI 工具 Skydive 破圈控制宇树机器人，37 秒把可乐放进抽屉</title>
+<link>https://www.ithome.com/1/043/240.htm</link>
+<guid isPermaLink="true">https://www.ithome.com/1/043/240.htm</guid>
+<pubDate>Thu, 17 Dec 2026 02:22:57 +0000</pubDate>
+<description>IT之家 12 月 17 日消息，根据 Awesome Skydive Robotics 开源项目收录信息，在 OpenAI 于 12 月 14 日推出全新电脑交互功能 Skydive 之后， 将其用于机器人领域的项目涌现，目前已收录了 174 个项目。 IT之家发稿前，该项目已经收录 174 个项目，涵盖机械臂、人形机器人、灵巧手等多种形态，宇树科技、银河</description>
+<category>product_launch</category>
+<source>ithome</source>
+</item>
+<item>
+<title>超算互联网 SCNet 新客 0.1 元首单包扩至 6 款：DeepSeek-V4.1-Flash-1017 1 亿 Tokens【赛博鸡蛋】</title>
+<link>https://saibodan.com/episodes/deals-2026-12-17</link>
+<guid isPermaLink="true">https://saibodan.com/episodes/deals-2026-12-17</guid>
+<pubDate>Thu, 17 Dec 2026 01:06:53 +0000</pubDate>
+<description>今日重点（1 条） 超算互联网 SCNet：新用户免费 1000 万 Tokens 及 0.1 元首单模型包 能拿到：免费1000万Tokens（模型 GLM-5.3-Flash，1024K 上下文，30 天有效）… 条件：仅限活动期间首次在超算互联网平台注册的新用户；免费1000万Token每账号限领一次，到账后30天有效… 截止：2026-12-31 2</description>
 <category>deal</category>
 <source>saibodan</source>
 </item>
 <item>
-<title>用聊天机器人在远程机器上启动多个智能体</title>
-<link>https://agentusecases.ai/use-case/spin-up-a-fleet-of-agents-on-remote-machines-from-a-chat-bot</link>
-<guid isPermaLink="true">https://agentusecases.ai/use-case/spin-up-a-fleet-of-agents-on-remote-machines-from-a-chat-bot</guid>
-<pubDate>Sun, 06 Dec 2026 09:00:00 +0000</pubDate>
-<description>作者使用 Grok Bot、Claude 和 ChatGPT 开发了 Stampede，由 Grok Bot 控制主智能体，在自家及租用机器的终端复用器中启动子智能体执行构建任务。</description>
-<category>product_launch</category>
-<source>agentcases</source>
-</item>
-<item>
-<title>躺着睡觉也能卖算力？英伟达联合地产商，要把25万美元GPU挂在房子外墙 - 36Kr</title>
-<link>https://news.google.com/rss/articles/CBMiTkFVX3lxTFBUTG5tVWFyX2FPQ0lHTU43NmRKSDNLbUFveU1CaFh1RGNQWUtmMTFfQVJab2lEX29oUFNKSENjWlRZSmNzNDNfbExka1ZDUQ?oc=5</link>
-<guid isPermaLink="true">https://news.google.com/rss/articles/CBMiTkFVX3lxTFBUTG5tVWFyX2FPQ0lHTU43NmRKSDNLbUFveU1CaFh1RGNQWUtmMTFfQVJab2lEX29oUFNKSENjWlRZSmNzNDNfbExka1ZDUQ?oc=5</guid>
-<pubDate>Sat, 05 Dec 2026 23:14:02 +0000</pubDate>
-<description>躺着睡觉也能卖算力？英伟达联合地产商，要把25万美元GPU挂在房子外墙 36Kr</description>
-<category>industry_event</category>
-<source>deals</source>
-</item>
-<item>
-<title>Datasette Agent：用于分析 SQLite 数据的 AI 助手（节日特辑第5天）</title>
-<link>https://simonwillison.net/2026/Dec/5/datasette-agent</link>
-<guid isPermaLink="true">https://simonwillison.net/2026/Dec/5/datasette-agent</guid>
-<pubDate>Sat, 05 Dec 2026 23:57:34 +0000</pubDate>
-<description>视频介绍 Datasette Agent，这款 Datasette 的 AI 助手可帮助用户分析数据。</description>
-<category>tutorial_explainer</category>
-<source>simonw</source>
-</item>
-<item>
-<title>OpenAI 将于 17 日在首尔开设首个 ChatGPT 快闪店 OpenAI 于 7 日宣布，将于 17 日至 20 日在首尔圣水洞开设（2 篇报道）</title>
-<link>https://t.me/AI_News_CN/46880</link>
-<guid isPermaLink="true">https://t.me/AI_News_CN/46880</guid>
-<pubDate>Mon, 07 Dec 2026 03:58:05 +0000</pubDate>
-<description>OpenAI 将于 17 日在首尔开设首个 ChatGPT 快闪店 OpenAI 于 7 日宣布，将于 17 日至 20 日在首尔圣水洞开设首个 ChatGPT 快闪店“Dots 人生总部”，访客可与 AI 智能体 dots 对话，寻找时尚、美妆和旅行等商品与服务。 快闪店与欧利芙洋、Musinsa 等 8 家韩国企业合作，dots 可将商品加入购物车，付款由用户在各平台完成。 매일경제 🤩 群友："快闪"指限时、临时开设的活动或店铺，</description>
-<category>industry_event</category>
-<source>telegram</source>
-</item>
-<item>
-<title>AI算力开启金融化时代：芝商所官宣拟于10月推出两项期货合约 - 财联社</title>
-<link>https://news.google.com/rss/articles/CBMiSEFVX3lxTE5ZOFgzYjZ3M2txMVFhLXRxU1R3Nkpad0ZRYUN3aC1raG1iMWZmN2V6SzAycUhaYWo1LTRUUUwxWVM3aVhBVFhmVQ?oc=5</link>
-<guid isPermaLink="true">https://news.google.com/rss/articles/CBMiSEFVX3lxTE5ZOFgzYjZ3M2txMVFhLXRxU1R3Nkpad0ZRYUN3aC1raG1iMWZmN2V6SzAycUhaYWo1LTRUUUwxWVM3aVhBVFhmVQ?oc=5</guid>
-<pubDate>Sun, 06 Dec 2026 15:16:46 +0000</pubDate>
-<description>AI算力开启金融化时代：芝商所官宣拟于10月推出两项期货合约 财联社</description>
-<category>product_launch</category>
-<source>deals</source>
-</item>
-<item>
-<title>datasette-llm 0.2a0</title>
-<link>https://simonwillison.net/2026/Dec/5/datasette-llm</link>
-<guid isPermaLink="true">https://simonwillison.net/2026/Dec/5/datasette-llm</guid>
-<pubDate>Sat, 05 Dec 2026 23:12:52 +0000</pubDate>
-<description>发布 datasette-llm 0.2a0。安装 Datasette Agent 始终会引入 datasette-llm 依赖，而它本身又会引入 LLM。datasette-llm 现新增 datasette llm 子命令。</description>
-<category>product_launch</category>
-<source>simonw</source>
-</item>
-<item>
-<title>[程序员] 大家要注意下，Antigravity 对 SSH 特别敏感，部署服务器会额外烧很多额度</title>
-<link>https://www.v2ex.com/t/1262704</link>
-<guid isPermaLink="true">https://www.v2ex.com/t/1262704</guid>
-<pubDate>Mon, 07 Dec 2026 03:36:37 +0000</pubDate>
-<description>简单点讲 用 Antigravity 部署服务器，尽管你开的是 Turbo（YOLO）全允许模式，它还是会在后台审核上下文，导致额外消耗特别多的额度（我实测一般多烧 **26%～31%**，重的时候甚至占到 **49%～71%**）。 问题是什么 我去翻了本地运行日志，发现 Antigravity 底层有一套关不掉的三层后台自审机制。每次跑工具命令，都会走下</description>
-<category>tutorial_explainer</category>
-<source>v2ex</source>
-</item>
-<item>
-<title>↩️ 古尔曼称苹果内部讨论打造 AI 智能体应用商店 在花 🎗️ 科技圈 : 苹果被曝研发自主 AI 智能体，最早 2027 年末推出 彭博</title>
-<link>https://t.me/AI_News_CN/46873</link>
-<guid isPermaLink="true">https://t.me/AI_News_CN/46873</guid>
-<pubDate>Mon, 07 Dec 2026 02:08:04 +0000</pubDate>
-<description>↩️ 古尔曼称苹果内部讨论打造 AI 智能体应用商店 在花 🎗️ 科技圈 : 苹果被曝研发自主 AI 智能体，最早 2027 年末推出 彭博从苹果本周新增的招聘信息中发现，苹果正招募高级工程经理，主导「主动式 AI 智能体」开发。该智能体可代用户写代码、浏览网页、操控应用，最早 2027 年末推出，项目仍处早期。 同时，苹果在 macOS 27.3 中加入警告页，第三方智能体获取 Mac 控制权限的步骤由 4 步增至 14 步，而 Me</description>
-<category>industry_event</category>
-<source>telegram</source>
-</item>
-<item>
-<title>德国汽车工人也要无薪加班了！奔驰员工同意延长工时，换本土工厂不关闭；腾讯取消对外部模型额度比例限制；法拉第未来被纳斯达克通知退市</title>
-<link>https://www.leiphone.com/category/zaobao/Igl6NDJ8WP7JOKqq.html</link>
-<guid isPermaLink="true">https://www.leiphone.com/category/zaobao/Igl6NDJ8WP7JOKqq.html</guid>
-<pubDate>Mon, 07 Dec 2026 00:40:00 +0000</pubDate>
-<description>要闻提示 1.德国汽车工人也要无薪加班了！奔驰员工同意延长工时，换取本土工厂不关闭 2.字节回应不蒸馏原因：最容易，但会带来长期问题 3.腾讯向员工致歉！取消对外部模型额度比例限制 4.贾跃亭的法拉第未来，被纳斯达克通知退市 5.金山软件：雷军、求伯君签订终止协议，解除一致行动投票权 6.桶装水告急，宗馥莉家族成员称娃哈哈集团“没人管” 7.470元时薪保不</description>
-<category>industry_event</category>
-<source>leiphone</source>
-</item>
-<item>
-<title>Claude预训练loss曲线公开！烧掉的算力远低预期</title>
-<link>https://www.qbitai.com/2026/12/515539.html</link>
-<guid isPermaLink="true">https://www.qbitai.com/2026/12/515539.html</guid>
-<pubDate>Sat, 05 Dec 2026 09:19:34 +0000</pubDate>
-<description>Anthropic公开历代Claude训练底牌</description>
+<title>寻找人工智能推动科学研究的机会</title>
+<link>https://huggingface.co/papers/2612.23625</link>
+<guid isPermaLink="true">https://huggingface.co/papers/2612.23625</guid>
+<pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+<description>AI 主要通过解决预设任务推动科学研究，但识别它还能在哪些领域拓展科学知识仍有难度。研究团队为此开发了 AI Science Navigator。</description>
 <category>research_paper</category>
-<source>qbitai</source>
+<source>hf_papers</source>
+</item>
+<item>
+<title>小米把小爱练得“听懂人话”了，但599元这事另说</title>
+<link>https://post.smzdm.com/p/ad7o8n6k</link>
+<guid isPermaLink="true">https://post.smzdm.com/p/ad7o8n6k</guid>
+<pubDate>Thu, 17 Dec 2026 10:15:02 +0000</pubDate>
+<description>AI 额度 · 行业资讯 · 64 分 小米把小爱练得“听懂人话”了，但599元这事另说手机里的AI助手再多，回到家它们就集体下班。12月10日，小米把“AI管家”塞进了一颗会做表情的球：智能音箱2 Pro，到手价599元，官方管这叫“超级小爱专家模式”。作为AI生活助手赛道今年年底最值得盘的... 💡 小米智能音箱2 Pro新品体验 https://pos</description>
+<category>tutorial_explainer</category>
+<source>zichuanlan</source>
+</item>
+<item>
+<title>Muse 登陆美国 Meta AI 眼镜</title>
+<link>https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us</link>
+<guid isPermaLink="true">https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us</guid>
+<pubDate>Wed, 16 Dec 2026 20:38:07 +0000</pubDate>
+<description>此次升级将让佩戴者访问 Muse 的联网应用和服务，跨设备继续对话，并使用自定义唤醒词。</description>
+<category>product_launch</category>
+<source>techcrunch_ai</source>
+</item>
+<item>
+<title>数据显示：互联网机器人数量首次超过人类</title>
+<link>https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it</link>
+<guid isPermaLink="true">https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it</guid>
+<pubDate>Wed, 16 Dec 2026 14:00:00 +0000</pubDate>
+<description>互联网空前繁忙，却让人感觉冷清；一个可能的原因是，机器人数量首次超过人类。</description>
+<category>opinion_analysis</category>
+<source>mit_tr</source>
+</item>
+<item>
+<title>Genmo 推出 Mochi 2：用于机器人控制的 450 亿参数世界模型</title>
+<link>https://www.marktechpost.com/2026/12/15/genmo-mochi-2-world-model-robot-control</link>
+<guid isPermaLink="true">https://www.marktechpost.com/2026/12/15/genmo-mochi-2-world-model-robot-control</guid>
+<pubDate>Tue, 15 Dec 2026 12:30:29 +0000</pubDate>
+<description>Genmo 推出 Mochi 2 世界模型，该系统拥有 450 亿参数，可模拟机器人并以零样本方式控制机器人。在 MolmoSpaces 上得分为 59.6%，并实现实时流水线控制。</description>
+<category>model_release</category>
+<source>marktechpost</source>
+</item>
+<item>
+<title>三大技术判断理解AI的能力、成本与安全 | 2026 T-EDGE</title>
+<link>https://www.tmtpost.com/8235977.html</link>
+<guid isPermaLink="true">https://www.tmtpost.com/8235977.html</guid>
+<pubDate>Thu, 17 Dec 2026 02:16:39 +0000</pubDate>
+<description>当世界走向物理AI，评判标准也开始转向场景实证。</description>
+<category>opinion_analysis</category>
+<source>tmtpost</source>
 </item>
 </channel>
 </rss>

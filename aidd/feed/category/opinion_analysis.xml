@@ -5,16 +5,16 @@
 <link>http://10.4.2.231:8124/</link>
 <description>按结构化分类过滤：opinion_analysis</description>
 <language>zh-CN</language>
-<lastBuildDate>Sun, 06 Dec 2026 01:31:25 +0000</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 01:29:32 +0000</lastBuildDate>
 <atom:link href="http://10.4.2.231:8124/feed/category/opinion_analysis.xml" rel="self" type="application/rss+xml"/>
 <item>
-<title>AI与机器学习驱动的药物发现中的命中化合物识别与优化</title>
-<link>https://pubmed.ncbi.nlm.nih.gov/43134081</link>
-<guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43134081</guid>
-<pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-<description>药物发现与开发耗时长、成本高，且候选药物淘汰率高，许多医疗需求仍未得到满足。</description>
+<title>“零人药企”要来了？前微软研究员预言：AI实验室或成新一代制药巨头 - 财联社</title>
+<link>https://news.google.com/rss/articles/CBMiSEFVX3lxTE93NTlyeUJ0ejJJZXFud2hLSEF5Vk10djdnUlU3NUZ3Z1F5LUd6WjdwRzRpakxUYXJFdkVHdlMwUEJ2S1hGUUlETg?oc=5</link>
+<guid isPermaLink="true">https://news.google.com/rss/articles/CBMiSEFVX3lxTE93NTlyeUJ0ejJJZXFud2hLSEF5Vk10djdnUlU3NUZ3Z1F5LUd6WjdwRzRpakxUYXJFdkVHdlMwUEJ2S1hGUUlETg?oc=5</guid>
+<pubDate>Sun, 13 Dec 2026 05:14:00 +0000</pubDate>
+<description>“零人药企”要来了？前微软研究员预言：AI实验室或成新一代制药巨头 财联社</description>
 <category>opinion_analysis</category>
-<source>pubmed_aidd_dl</source>
+<source>gn_aidd_rd</source>
 </item>
 </channel>
 </rss>
