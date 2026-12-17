@@ -47,6 +47,11 @@ def _session() -> requests.Session:
     s = getattr(_local, "session", None)
     if s is None:
         s = requests.Session()
+        # 网关有时只走代理能连通（直连 SSL 断）。只给 LLM 加代理，
+        # 不影响其它源——net.py 的 session 是另一条路。
+        _proxy = settings().get("proxy") or ""
+        if _proxy:
+            s.proxies = {"http": _proxy, "https": _proxy}
         _local.session = s
     return s
 
@@ -90,6 +95,9 @@ def settings() -> dict[str, Any]:
         "backup_model": str(conf.get("backup_model") or ""),
         "backup_base_url": str(conf.get("backup_base_url") or "").rstrip("/"),
         "backup_api_key": str(conf.get("backup_api_key") or ""),
+        # 可选：LLM 网关单独走代理（socks5h://127.0.0.1:10808）。
+        # 环境变量 LLM_PROXY 优先，其次 config/llm.yaml 的 proxy。
+        "proxy": os.environ.get("LLM_PROXY") or str(conf.get("proxy") or ""),
         "timeout": int(conf.get("timeout") or 90),
         "max_workers": int(conf.get("max_workers") or 4),
         "temperature": float(conf.get("temperature") or 0.1),
