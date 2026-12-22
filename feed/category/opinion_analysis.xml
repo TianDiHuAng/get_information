@@ -5,13 +5,22 @@
 <link>http://10.4.2.231:8124/</link>
 <description>按结构化分类过滤：opinion_analysis</description>
 <language>zh-CN</language>
-<lastBuildDate>Thu, 17 Dec 2026 03:42:33 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 08:18:08 +0000</lastBuildDate>
 <atom:link href="http://10.4.2.231:8124/feed/category/opinion_analysis.xml" rel="self" type="application/rss+xml"/>
 <item>
-<title>OpenAI 自曝内部也被 AI Slop 困扰：如果人类跟不上 AI，就该放慢研发速度</title>
-<link>https://www.infoq.cn/article/scASN6cZexLkNxRUCcyc</link>
-<guid isPermaLink="true">https://www.infoq.cn/article/scASN6cZexLkNxRUCcyc</guid>
-<pubDate>Thu, 17 Dec 2026 10:26:06 +0000</pubDate>
+<title>尽管发展加速，AI 写作仍存在诸多不足</title>
+<link>https://bsky.app/profile/emollick.bsky.social/post/3n57la77pm227</link>
+<guid isPermaLink="true">https://bsky.app/profile/emollick.bsky.social/post/3n57la77pm227</guid>
+<pubDate>Mon, 21 Dec 2026 22:22:50 +0000</pubDate>
+<description>作者称，各模型仍难以理解目标读者已知的信息。各实验室称这一问题可以解决，但实际改善有限。</description>
+<category>opinion_analysis</category>
+<source>bsky</source>
+</item>
+<item>
+<title>被大模型折腾了一年，Linux“二号人物”坦言：Al 翻出几十年的旧账，接下来18个月会很难熬</title>
+<link>https://www.infoq.cn/article/Gc4ii4vamJ46Wq0ozmhI</link>
+<guid isPermaLink="true">https://www.infoq.cn/article/Gc4ii4vamJ46Wq0ozmhI</guid>
+<pubDate>Tue, 22 Dec 2026 10:02:36 +0000</pubDate>
 <description>点击查看原文&gt;</description>
 <category>opinion_analysis</category>
 <source>infoq_cn</source>

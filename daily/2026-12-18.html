@@ -1,0 +1,588 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>日报 · 2026-12-18</title><link rel="icon" href="/get_information/favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="192x192" href="/get_information/icon-192.png"><link rel="apple-touch-icon" href="/get_information/apple-icon.png"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#faf9f6" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#13191c" media="(prefers-color-scheme: dark)"><meta property="og:type" content="website">
+<meta property="og:title" content="日报 · 2026-12-18">
+<meta property="og:description" content="&lt;a href=&quot;/daily.html&quot;&gt;← 全部日报&lt;/a&gt;">
+<meta property="og:image" content="http://10.4.2.231:8124/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="http://10.4.2.231:8124/og.png"><style>
+:root{
+  color-scheme:light;
+  --bg:#fbfaf8; --bg-sunk:#f4f2ee; --bg-muted:#efece6; --well:#f6f4f0;
+  --surface:#fff; --surface-2:#fdfcfa; --raised:#fff; --sidebar:#fff; --daybar:#f7f5f0;
+  --ink:#1b1a17; --ink-2:#3b3833; --ink-3:#6b665e; --ink-4:#9a948a;
+  --line:#eeeae2; --line-strong:#e2ddd2; --line-soft:#f3f0ea;
+  --accent:#5b5bd6; --accent-ink:#4a4ac4; --accent-soft:rgba(91,91,214,.09);
+  --accent-softer:rgba(91,91,214,.05); --accent-contrast:#fff;
+  --note:#526f72; --hot:#b3402a; --hot-soft:rgba(179,64,42,.08);
+  --amber:#b8873a; --amber-ink:#7c5a24; --amber-soft:rgba(184,135,58,.1); --ok:#2f7d5c;
+  --rank-1:#b3402a; --rank-2:#a3642f; --rank-3:#96702e; --rank-rest:#6b7684;
+  --shadow-card:0 1px 2px rgba(27,26,23,.03),0 18px 40px -28px rgba(27,26,23,.22);
+  --shadow-card-hover:0 2px 4px rgba(27,26,23,.04),0 26px 50px -30px rgba(27,26,23,.28);
+  --shadow-thumb:0 1px 2px rgba(28,39,51,.1),0 1px 1px rgba(28,39,51,.04);
+  --shadow-soft:0 4px 12px rgba(28,39,51,.06);
+  --r-mark:6px; --r-control:10px; --r-tile:14px; --r-card:20px; --r-tile:14px; --r-panel:20px; --r-sheet:24px;
+  --font-sans:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","HarmonyOS Sans SC","Microsoft YaHei",sans-serif;
+  --font-mono:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Monaco,Consolas,monospace;
+  --side-w:180px; --page-max-wide:max(1200px,calc(270dvh - 236px));
+}
+[data-theme="dark"]{
+  color-scheme:dark;
+  --bg:#13191c; --bg-sunk:#182024; --bg-muted:#202a2f;
+  --well:color-mix(in oklab,var(--bg-muted) 60%,transparent);
+  --surface:#1a2226; --surface-2:#1d272b; --raised:#202a2f; --sidebar:#161e21; --daybar:#182024;
+  --ink:#e7eceb; --ink-2:#d2dada; --ink-3:#a5b0b3; --ink-4:#89979d;
+  --line:rgba(255,255,255,.08); --line-strong:rgba(255,255,255,.12); --line-soft:rgba(255,255,255,.06);
+  --accent:#12ccd8; --accent-ink:#2ce2e8; --accent-soft:rgba(18,204,216,.12);
+  --accent-softer:rgba(18,204,216,.06); --accent-contrast:#000;
+  --note:#8fb8a8; --hot:#d86a52; --hot-soft:rgba(216,106,82,.12);
+  --amber:#d3b26a; --amber-ink:#d3b26a; --amber-soft:rgba(211,178,106,.12); --ok:#5fc79a;
+  --rank-1:#d86a52; --rank-2:#d18a5e; --rank-3:#d3b26a; --rank-rest:#7b869a;
+  --shadow-card:none; --shadow-card-hover:none; --shadow-thumb:0 1px 2px rgba(0,0,0,.45);
+  --shadow-soft:0 6px 18px rgba(0,0,0,.35);
+}
+*{box-sizing:border-box}
+html{
+  -webkit-text-size-adjust:100%;text-rendering:optimizeLegibility;
+  -webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;
+  -webkit-tap-highlight-color:transparent;
+  /* 中英混排自动留 1/8 em：标题里“Meta在Muse”和“Meta 在 Muse”读起来才一致 */
+  text-autospace:normal;
+}
+input,textarea,code,pre,kbd,samp{text-autospace:no-autospace}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font-sans);
+     font-size:15px;line-height:1.65}
+::selection{background:var(--selection)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:var(--r-mark)}
+button{cursor:pointer}
+button:disabled{cursor:default}
+img{max-width:100%}
+a{color:inherit;text-decoration:none}
+a:hover{color:var(--accent)}
+button{font-family:inherit}
+.mono{font-family:var(--font-mono);font-variant-numeric:tabular-nums}
+.num{font-variant-numeric:tabular-nums}
+
+/* —— 外壳：侧栏 + 主列 —— */
+.shell{display:flex;min-height:100dvh}
+.main{min-width:0;flex:1;padding:0 0 72px}
+@media(min-width:700px){.main{padding:24px 20px 72px}}
+@media(min-width:941px){.main{padding:24px 28px 72px}}
+.page{margin:0 auto;width:100%;max-width:640px;padding:0 16px}
+@media(min-width:700px){.page{max-width:var(--page-max-wide);padding:0}}
+
+/* —— 侧栏 —— */
+.side{display:none}
+@media(min-width:700px){
+  .side{display:flex;position:sticky;top:0;height:100dvh;width:64px;flex:none;
+        flex-direction:column;align-items:center;gap:4px;border-right:1px solid var(--line);
+        background:var(--sidebar);padding:20px 6px 14px;overflow:auto;scrollbar-width:none}
+  .side::-webkit-scrollbar{display:none}
+  .side .brand{display:flex;align-items:center;justify-content:center;width:44px;height:44px;
+               margin-bottom:12px;color:var(--accent)}
+  .side .brand img{display:block;width:auto}
+  .side .brand.brand-text{font:800 20px/1 var(--font-sans);color:var(--ink)}
+  .side .brand .brand-full{display:none}
+  .side .brand .brand-dark{display:none}
+  .side .brand .brand-mark{height:32px}
+  .side .mark .full{display:none}
+  .side .mark .short{display:inline}
+  .side .sec-title{display:none}
+  .side .grp{display:flex;flex-direction:column;gap:4px;width:100%}
+  .side a.item{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;
+               height:56px;border-radius:var(--r-control);font-size:11px;font-weight:500;
+               color:var(--ink-3);transition:background .15s,color .15s}
+  .side a.item span.lbl{max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .side a.item.on{background:var(--accent-soft);color:var(--ink);font-weight:600}
+  .side a.item.on svg{color:var(--accent)}
+  .side .switcher{display:flex;gap:4px;width:100%;margin:0 0 10px;padding:3px;
+                 border-radius:999px;background:var(--well);justify-content:center}
+  .side .switcher a{flex:1;text-align:center;font-size:11px;padding:3px 0;border-radius:999px;color:var(--ink-3)}
+  .side .switcher a.on{background:var(--surface);color:var(--ink);font-weight:600;
+                        box-shadow:0 1px 2px rgba(28,39,51,.1)}
+  .side .foot{display:none}
+}
+@media(min-width:941px){
+  .side{width:var(--side-w);align-items:stretch;padding:24px 12px 14px}
+  .side .brand{justify-content:flex-start;width:auto;height:50px;padding:0 4px;
+               margin-bottom:16px;color:var(--ink)}
+  .side .brand{width:100%;height:auto;padding:0;margin:0 0 14px;gap:0;
+               justify-content:center}
+  .side .brand .brand-mark{display:none}
+  /* 按宽高比自适应：两条字标比例不同（Z-bit 3.4:1，Z-bit AIDD 6.2:1），
+     写死 height 会让宽的那条被 max-width 压小 */
+  .side .brand .brand-light{display:block;width:auto;height:auto;
+                            max-width:100%;max-height:30px}
+  .side .brand .brand-dark{display:none}
+  [data-theme="dark"] .side .brand .brand-light{display:none}
+  [data-theme="dark"] .side .brand .brand-dark{display:block;width:auto;height:auto;
+                                               max-width:100%;max-height:30px}
+  .side .mark .full{display:inline}
+  .side .mark .short{display:none}
+  .side .sec-title{display:block;padding:14px 10px 4px;font-size:11px;color:var(--ink-4)}
+  .side .grp{gap:4px}
+  .side a.item{flex-direction:row;align-items:center;justify-content:flex-start;gap:10px;
+               height:40px;padding:0 10px;font-size:14px;font-weight:500}
+  .side a.item span.ico{display:flex;width:22px;flex:none;justify-content:center}
+  .side a.item.on svg{color:var(--accent)}
+  .side .foot{display:block;margin-top:auto;padding-top:8px}
+  .side .gh{display:flex;align-items:center;justify-content:center;gap:6px;height:34px;
+            border:1px solid var(--line);border-radius:999px;font-size:12.5px;color:var(--ink-3)}
+  .side .gh:hover{background:var(--bg-sunk);color:var(--ink)}
+  .side .themebtn{display:flex;align-items:center;justify-content:center;gap:6px;width:100%;
+                  height:32px;margin-top:10px;border:1px solid var(--line);border-radius:999px;
+                  background:transparent;font-size:12px;color:var(--ink-3);cursor:pointer}
+  .side .themebtn:hover{background:var(--bg-sunk);color:var(--ink)}
+  [data-theme="dark"] .side .gh,[data-theme="dark"] .side .themebtn{color:var(--ink-2);
+    border-color:var(--line-strong)}
+  [data-theme="dark"] .side .gh:hover,[data-theme="dark"] .side .themebtn:hover{color:var(--ink)}
+}
+
+/* —— 页头 —— */
+h1.title{font-size:30px;font-weight:650;letter-spacing:-.02em;line-height:1.25;margin:18px 0 20px}
+@media(min-width:700px){h1.title{margin:4px 0 16px}}
+h1.title small{font-size:13px;font-weight:400;color:var(--ink-4);margin-left:10px}
+.lead{color:var(--ink-3);font-size:14px;margin:-6px 0 18px}
+
+/* —— 药丸筛选 + 搜索 —— */
+.pillbar{display:inline-flex;gap:2px;max-width:100%;overflow-x:auto;scrollbar-width:none;
+         border-radius:999px;background:var(--well);padding:3px;
+         box-shadow:inset 0 0 0 1px var(--line-soft)}
+.pillbar::-webkit-scrollbar{display:none}
+.pillbar a{display:inline-flex;align-items:center;justify-content:center;height:44px;padding:0 16px;border-radius:999px;font-size:14px;font-weight:500;color:var(--ink-3);white-space:nowrap;transition:color .15s}
+.pillbar a.on{background:var(--surface);color:var(--ink);font-weight:600;box-shadow:var(--shadow-thumb),0 0 0 1px var(--line)}
+@media(min-width:700px){.pillbar a{height:36px}}
+.searchrow{display:flex;gap:10px;align-items:center;margin:14px 0 18px}
+.searchrow .box{position:relative;flex:1;min-width:0}
+.searchrow input{width:100%;height:42px;border:0;border-radius:999px;background:var(--well);
+                 padding:0 40px 0 38px;font-size:16px;color:var(--ink);outline:none;
+                 box-shadow:inset 0 0 0 1px var(--line-soft)}
+.searchrow input:focus{box-shadow:inset 0 0 0 1px var(--accent)}
+.searchrow .ic{position:absolute;left:13px;top:50%;transform:translateY(-50%);color:var(--ink-4)}
+.searchrow kbd{position:absolute;right:14px;top:50%;transform:translateY(-50%);
+               border:1px solid var(--line-strong);border-radius:var(--r-mark);background:var(--surface);
+               padding:0 6px;font:11px/16px var(--font-mono);color:var(--ink-4)}
+
+/* —— 当前热点卡片 —— */
+.hotcard{position:relative;overflow:hidden;background:var(--surface);border:1px solid var(--line);
+         border-radius:var(--r-card);box-shadow:var(--shadow-card);padding:10px 14px 4px;margin-bottom:16px}
+.hotcard::before{content:"";position:absolute;inset:0;pointer-events:none;
+  background:radial-gradient(120% 90% at 100% 0%,var(--hot-soft),transparent 55%)}
+.hotcard .hd{position:relative;display:flex;align-items:center;justify-content:space-between;margin-bottom:4px}
+.hotcard h2{display:flex;align-items:center;gap:8px;margin:0;font-size:14px;font-weight:600}
+.dotlive{position:relative;display:flex;width:8px;height:8px}
+.dotlive i{position:absolute;inset:0;border-radius:50%;background:var(--hot);opacity:.4;
+           animation:ping 1.8s cubic-bezier(0,0,.2,1) infinite}
+.dotlive b{position:relative;width:8px;height:8px;border-radius:50%;background:var(--hot)}
+@keyframes ping{75%,100%{transform:scale(2.2);opacity:0}}
+.hotcard .more{font-size:12.5px;color:var(--ink-3)}
+.hotcard ol{position:relative;list-style:none;margin:0;padding:0}
+.hotcard li a{display:grid;grid-template-columns:20px minmax(0,1fr) auto;gap:12px;align-items:center;
+              margin:0 -8px;padding:7px 8px;border-radius:var(--r-tile);min-height:40px}
+@media(min-width:641px){
+  .hotcard li a{grid-template-columns:20px minmax(0,1fr) 96px 56px 18px;gap:16px;padding:8px}
+  .hotcard li:nth-child(n+4){display:block}
+}
+.hotcard li a:hover{background:var(--bg-sunk)}
+.hotcard .rk{font-size:15px;font-weight:900;text-align:center;line-height:1;color:var(--rank-rest)}
+.hotcard li:nth-child(1) .rk{color:var(--rank-1)}
+.hotcard li:nth-child(2) .rk{color:var(--rank-2)}
+.hotcard li:nth-child(3) .rk{color:var(--rank-3)}
+.hotcard .tt{font-size:14.5px;font-weight:600;line-height:1.5;overflow:hidden;
+             display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical}
+.hotcard .faces{display:none;justify-content:flex-end}
+@media(min-width:641px){.hotcard .faces{display:flex}}
+.hotcard .faces i{width:20px;height:20px;border-radius:50%;margin-left:-6px;
+                  display:inline-flex;align-items:center;justify-content:center;
+                  color:#fff;font-size:10px;font-weight:700;line-height:1;
+                  border:1.5px solid var(--surface);box-shadow:0 1px 2px rgba(0,0,0,.12)}
+.hotcard .heat{font-size:12.5px;color:var(--ink-4);white-space:nowrap;text-align:right}
+.hotcard .heat b{font-size:13.5px;font-weight:600;color:var(--ink-2)}
+@media(max-width:640px){.hotcard li:nth-child(n+4){display:none}.hotcard .faces{display:none}}
+
+/* —— 日期分组 + 时间轴 —— */
+.daybar{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:12px;height:44px;
+        background:var(--bg);margin:0}
+.daybar .d{font-size:18px;font-weight:600;line-height:24px;white-space:nowrap;color:var(--ink)}
+.daybar .w{font-size:13px;color:var(--ink-4)}
+.daybar .stale{color:var(--hot);font-weight:600}
+.daybar .aside{margin-left:auto;font-size:12px;color:var(--ink-4)}
+.feed{list-style:none;margin:0;padding:4px 0 0}
+.slot{display:grid;grid-template-columns:minmax(0,1fr);padding:14px 0;
+      border-bottom:1px solid var(--line-soft)}
+.slot:last-child{border-bottom:0}
+@media(min-width:700px){
+  .slot{grid-template-columns:64px 22px minmax(0,1fr);border-bottom:0;padding:0 0 12px}
+  .slot:last-child{padding-bottom:0}
+  .slot>time{font-family:var(--font-mono);font-size:12.5px;font-weight:600;line-height:24px;
+             color:var(--ink-3);padding-top:15px}
+  .slot .rail{position:relative}
+  .slot .rail::before{content:"";position:absolute;left:10.5px;top:29px;bottom:-41px;width:1px;
+                      background:var(--line-strong)}
+  .slot:last-child .rail::before{display:none}
+  .slot .rail::after{content:"";position:absolute;left:7.5px;top:25.5px;width:7px;height:7px;
+                     border-radius:50%;background:var(--accent);
+                     box-shadow:0 0 0 4px var(--bg);transition:transform .3s}
+  .slot:hover .rail::after{transform:scale(1.15)}
+}
+@media(max-width:699px){.slot>time{display:none}.slot .rail{display:none}}
+
+/* —— 卡片（条目） —— */
+.cardrow{min-width:0}
+@media(min-width:700px){
+  .cardrow{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-card);
+           box-shadow:var(--shadow-card);padding:15px 18px 14px;
+           transition:box-shadow .2s,border-color .2s,transform .2s}
+  .cardrow:hover{box-shadow:var(--shadow-card-hover);border-color:var(--line-strong);
+                 transform:translateY(-1px)}
+}
+.cardrow .hd{display:flex;align-items:center;gap:6px;min-height:22px;font-size:12.5px;
+             line-height:18px;color:var(--ink-4)}
+@media(min-width:700px){.cardrow .hd{min-height:18px;gap:8px}}
+.cardrow .hd .when{display:inline}
+@media(min-width:700px){.cardrow .hd .when{display:none}}
+.cardrow .also{margin:8px 0 0;font-size:12.5px;color:var(--ink-4)}
+.cardrow .also a{color:var(--ink-3)}
+.cardrow .also a:hover{color:var(--accent)}
+.cardrow .hd .src{display:inline-flex;align-items:center;gap:6px;min-width:0;overflow:hidden;
+                  text-overflow:ellipsis;white-space:nowrap}
+.cardrow .hd .src .when{display:inline}
+@media(min-width:700px){.cardrow .hd .src .when{display:none}}
+.cardrow .hd .rt{margin-left:auto;display:flex;align-items:center;gap:6px;flex:none;padding-left:8px}
+.badge-pick{display:none;align-items:center;gap:4px;height:18px;padding:0 8px;
+            border-radius:999px;font-size:11px;font-weight:500;line-height:1;
+            background:var(--amber-soft);color:var(--amber-ink);white-space:nowrap}
+.badge-pick::before{content:"";width:5px;height:5px;border-radius:50%;background:currentColor;flex:none}
+
+.scorelabel{display:none;align-items:center;gap:6px;height:20px;padding:0 8px;
+            border-radius:999px;font-size:11px;font-weight:500;line-height:1;white-space:nowrap;
+            background:var(--accent-soft);color:var(--accent);
+            box-shadow:inset 0 0 0 1px rgba(23,107,117,.2)}
+[data-theme="dark"] .scorelabel{box-shadow:inset 0 0 0 1px rgba(18,204,216,.2)}
+.scorelabel .k{font-size:11px;opacity:.8}
+.scorelabel .sep{width:1px;height:10px;background:currentColor;opacity:.25}
+.scorelabel b{font-family:var(--font-mono);font-size:12.5px;font-weight:700;
+              font-variant-numeric:tabular-nums}
+.star{border:0;background:transparent;color:var(--ink-4);cursor:pointer;padding:0;
+      width:26px;height:26px;display:inline-flex;align-items:center;justify-content:center;
+      border-radius:var(--r-control);font-size:15px;line-height:1}
+.star:hover{background:var(--bg-sunk);color:var(--ink-2)}
+.star.on{color:var(--amber)}
+.cardrow h3{margin:6px 0 0;font-size:17px;font-weight:650;line-height:1.5;color:var(--ink)}
+@media(min-width:700px){.cardrow h3{margin-top:8px;line-height:1.55;font-weight:650}}
+.cardrow h3 a:hover{color:var(--accent)}
+.cardrow .sum{margin:4px 0 0;font-size:14.5px;line-height:1.7;color:var(--ink-3);
+              display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+@media(min-width:700px){
+  .cardrow .sum{margin-top:8px;font-size:15px;line-height:1.75;-webkit-line-clamp:3}
+}
+.cardrow .reason{margin:4px 0 0;font-size:13px;line-height:1.65;color:var(--note);
+                 display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden}
+@media(min-width:700px){
+  .cardrow .reason{margin-top:12px;border-top:1px solid var(--line-soft);padding-top:12px;
+                   line-height:1.75;-webkit-line-clamp:unset;display:block}
+}
+.cardrow .tags{display:none;gap:10px;margin-top:8px;font-size:12px;color:var(--ink-4)}
+@media(min-width:700px){.cardrow .tags{display:flex;flex-wrap:wrap}}
+.tag{display:inline-block;border:1px solid var(--line);border-radius:var(--r-mark);
+     padding:0 6px;font-size:11px;color:var(--ink-4)}
+
+/* —— 通用块 —— */
+/* 主题/标签磁贴：跨板块共用，颜色一律走变量 */
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px}
+.tile{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-card);
+      padding:12px 14px;box-shadow:var(--shadow-card);transition:border-color .15s,box-shadow .15s}
+.tile:hover{border-color:var(--line-strong);box-shadow:var(--shadow-card-hover)}
+.tile .t{font-weight:600;color:var(--ink);font-size:15px}
+.tile .n{color:var(--ink-4);font-size:12px;margin-left:6px}
+.tile ul{margin:8px 0 0;padding-left:16px}
+.tile li{font-size:12.5px;margin:3px 0;color:var(--ink-3);line-height:1.5}
+.tile li a{color:var(--ink-3)}
+.tile li a:hover{color:var(--accent)}
+.well{background:var(--well);border-radius:var(--r-panel);box-shadow:inset 0 0 0 1px var(--line-soft);
+      padding:14px 16px}
+.muted{color:var(--ink-4)}
+.small{font-size:13px}
+.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap;font-size:12px;color:var(--ink-4)}
+.dot{width:3px;height:3px;border-radius:50%;background:var(--line-strong);display:inline-block}
+.badge,.pill{display:inline-flex;align-items:center;height:18px;border-radius:var(--r-mark);
+             padding:0 6px;font-size:11px;color:var(--ink-4);background:var(--well);
+             box-shadow:inset 0 0 0 1px var(--line-soft)}
+.pill{border-radius:999px;padding:1px 9px}
+.pill.ok{color:var(--ok);background:rgba(47,125,92,.1);box-shadow:none}
+.pill.err{color:var(--hot);background:var(--hot-soft);box-shadow:none}
+.axes{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin:10px 0 2px}
+.axis{font-size:11px;color:var(--ink-4);text-align:center}
+.axis .bar{height:4px;border-radius:3px;background:var(--line-soft);margin-bottom:4px;overflow:hidden}
+.axis .bar i{display:block;height:100%;background:var(--accent)}
+.score{font-family:var(--font-mono);font-size:22px;font-weight:600}
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th,td{text-align:left;padding:7px 8px;border-bottom:1px solid var(--line-soft)}
+th{color:var(--ink-4);font-weight:500;font-size:12px}
+td.num{text-align:right;font-variant-numeric:tabular-nums}
+.fb{cursor:pointer;border:1px solid var(--line);border-radius:var(--r-control);padding:2px 9px;
+    font-size:12px;background:var(--surface);color:var(--ink-3)}
+.fb:hover,.fb.on{border-color:var(--accent);color:var(--accent);background:var(--accent-softer)}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 16px}
+.tabs a{border:1px solid var(--line);border-radius:999px;padding:3px 12px;font-size:13px;color:var(--ink-3)}
+.tabs a.on{background:var(--accent-soft);border-color:transparent;color:var(--accent);font-weight:600}
+ol.list,ul.list{padding-left:20px;margin:0}
+ol.list li,ul.list li{margin:8px 0}
+hr{border:0;border-top:1px solid var(--line);margin:24px 0}
+h2.sec{font-size:12.5px;font-weight:600;letter-spacing:.07em;text-transform:uppercase;color:var(--ink-4);margin:32px 0 12px;display:flex;
+       justify-content:space-between;align-items:baseline}
+h2.sec a{font-size:12.5px;font-weight:400;color:var(--ink-3)}
+
+/* —— 页脚（内容区） —— */
+footer{margin-top:40px;padding-top:16px;border-top:1px solid var(--line);
+       font-size:12px;color:var(--ink-4)}
+footer .links{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:8px}
+footer .links a{color:var(--ink-4)}
+
+/* —— 手机底栏 —— */
+.bnav{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:40;
+      background:var(--surface);border-top:1px solid var(--line);
+      padding:6px 0 max(6px,env(safe-area-inset-bottom))}
+.bnav a{flex:1;display:flex;flex-direction:column;align-items:center;gap:3px;
+        font-size:11px;color:var(--ink-4)}
+.bnav a.on{color:var(--accent);font-weight:600}
+@media(min-width:700px){.bnav{display:none}.main{padding-bottom:72px}}
+
+@media(min-width:700px){.badge-pick{display:inline-flex}.scorelabel{display:inline-flex}}
+
+.feed-divider{list-style:none;display:flex;align-items:center;gap:16px;margin:32px 0 20px;font-size:12px;color:var(--ink-4);letter-spacing:.04em}
+.feed-divider::before,.feed-divider::after{content:"";flex:1;height:1px;background:var(--line)}
+
+.nameplate{font-family:"Songti SC","Noto Serif CJK SC",Georgia,serif;font-size:34px;
+           font-weight:700;letter-spacing:.06em;color:var(--ink);line-height:1.2;
+           padding:10px 0 12px;margin:4px 0 8px;border-bottom:2px solid var(--ink)}
+@media(max-width:640px){.nameplate{font-size:26px}}
+
+/* 日报：按参考站的“报纸”排版 —— 大号衬线报头、头条加大、编号用等宽粗体 */
+.report{max-width:760px;margin:0 auto}
+.report h2{display:block;font-size:19px;font-weight:700;
+           letter-spacing:-.01em;line-height:1.35;margin:38px 0 16px;padding-bottom:10px;
+           border-bottom:1px solid var(--line)}
+.report h3{font-size:14px;font-weight:700;letter-spacing:.04em;color:var(--ink-3);
+           margin:26px 0 10px}
+.report ul.list,.report ol.list{list-style:none;margin:0;padding:0}
+.report li{position:relative;margin:0 0 15px;padding:0 0 15px;
+           border-bottom:1px solid var(--line-soft);font-size:15px;line-height:1.75;
+           color:var(--ink-2)}
+.report ul.list>li:last-child,.report ol.list>li:last-child{border-bottom:0;padding-bottom:0}
+/* 头条：今日要闻第一条 */
+.report ul.list:first-of-type>li:first-of-type{font-size:19px;line-height:1.5;font-weight:700;color:var(--ink)}
+.report ul.list>li:first-of-type a{color:var(--ink)}
+/* 编号：01 02 03，等宽粗体、强调色 */
+.report ol.list{counter-reset:item}
+.report ol.list>li{counter-increment:item;padding-left:36px;min-height:30px}
+.report ol.list>li::before{content:counter(item,decimal-leading-zero);position:absolute;
+  left:0;top:2px;font:800 20px/1 var(--font-mono);color:var(--accent);letter-spacing:-.03em}
+.report strong{font-weight:700}
+.report strong a{color:var(--ink)}
+.report strong a:hover{color:var(--accent)}
+.report code{font:11.5px var(--font-mono);color:var(--ink-4);background:none;
+  padding:0;margin-left:6px;white-space:nowrap;opacity:.85}
+.report blockquote{margin:12px 0;padding:8px 14px;border-left:2px solid var(--line-strong);
+  color:var(--ink-3);font-size:14px}
+.report hr{border:0;border-top:1px solid var(--line);margin:26px 0}
+@media(max-width:640px){
+  .report ul.list:first-of-type>li:first-of-type{font-size:17px}
+  .report li{font-size:14.5px;line-height:1.7}
+}
+</style></head><body><div class="shell"><aside class="side"><a class="brand" href="/get_information/" aria-label="Z-Bit 首页"><img class="brand-mark" src="/get_information/logo-mark.png" alt="Z-Bit"><img class="brand-full brand-light" src="/get_information/logo-text.png" alt="Z-Bit"><img class="brand-full brand-dark" src="/get_information/logo-text-dark.png" alt="Z-Bit"></a><div class="grp"><div class="sec-title">内容</div><a class="item" href="/get_information/"><span class="ico"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4.5 13.5H11l-1 8.5 8.5-11.5H12l1-8.5Z"/></svg></span><span class="lbl">精选</span></a><a class="item" href="/get_information/all.html"><span class="ico"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></svg></span><span class="lbl">全部动态</span></a><a class="item" href="/get_information/hot.html"><span class="ico"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2c1 4-2 5-2 8a2 2 0 0 0 4 0c0-1-.5-2-.5-2S17 11 17 15a5 5 0 0 1-10 0c0-5 5-6 5-13Z"/></svg></span><span class="lbl">热点榜</span></a><a class="item on" href="/get_information/daily.html"><span class="ico"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6M9 13h6M9 17h4"/></svg></span><span class="lbl">日报</span></a><a class="item" href="/get_information/topics.html"><span class="ico"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg></span><span class="lbl">主题</span></a><a class="item" href="/get_information/starred.html"><span class="ico"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21 12 16 5 21V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2Z"/></svg></span><span class="lbl">收藏</span></a></div><div class="grp"><div class="sec-title">模型</div><a class="item" href="/get_information/monthly.html"><span class="ico"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6M9 13h6M9 17h4"/></svg></span><span class="lbl">月报</span></a><a class="item" href="/get_information/timeline.html"><span class="ico"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><span class="lbl">时间线</span></a><a class="item" href="/get_information/leaderboard.html"><span class="ico"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="M7 15l4-5 3 3 5-7"/></svg></span><span class="lbl">模型榜</span></a><a class="item" href="/get_information/free-tokens.html"><span class="ico"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12.5 12.5 20a2 2 0 0 1-2.8 0L3 13.3V3h10.3l6.7 6.7a2 2 0 0 1 0 2.8Z"/><circle cx="7.5" cy="7.5" r="1.2"/></svg></span><span class="lbl">Token 羊毛</span></a></div><div class="grp"><div class="sec-title">X 生态</div><a class="item" href="/get_information/hot-tools.html"><span class="ico"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg></span><span class="lbl">热门工具</span></a><a class="item" href="/get_information/authors.html"><span class="ico"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21v-1a7 7 0 0 1 14 0v1"/></svg></span><span class="lbl">作者精选</span></a><a class="item" href="/get_information/learn.html"><span class="ico"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg></span><span class="lbl">工具实操</span></a></div><div class="grp"><div class="sec-title">更多</div><a class="item" href="/get_information/agent.html"><span class="ico"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22v-5"/><path d="M9 8V2M15 8V2"/><path d="M6 8h12v3a6 6 0 0 1-12 0Z"/></svg></span><span class="lbl">Agent 接入</span></a><a class="item" href="/get_information/about.html"><span class="ico"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 5.6a5 5 0 0 0-7.1 0L12 7.3l-1.7-1.7a5 5 0 1 0-7.1 7.1L12 21.5l8.8-8.8a5 5 0 0 0 0-7.1Z"/></svg></span><span class="lbl">关于</span></a><a class="item" href="/get_information/changelog.html"><span class="ico"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/><path d="M12 8v5l4 2"/></svg></span><span class="lbl">更新日志</span></a><a class="item" href="/get_information/feedback.html"><span class="ico"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H8l-5 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2Z"/></svg></span><span class="lbl">反馈</span></a><a class="item" href="/get_information/board.html"><span class="ico"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg></span><span class="lbl">运行看板</span></a><a class="item" href="/get_information/about.html"><span class="ico"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg></span><span class="lbl">说明</span></a></div><div class="foot"><a class="gh" href="https://github.com/TianDiHuAng/get_information" target="_blank" rel="noopener"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg> GitHub 开源</a><button class="themebtn" type="button" id="themebtn">◐ 跟随系统</button></div></aside><main class="main"><div class="page"><h1 class="title">日报 · 2026-12-18</h1><div class="lead"><a href="/get_information/daily.html">← 全部日报</a></div><div class="nameplate">AI日报</div><div class="report"><p class="muted">278 条 / 44 个源（国外 182 · 国内 96） / 覆盖 5 层</p>
+<h2>今日要闻</h2>
+<ul class="list">
+<li><strong>[[AINews] Gemini Titanium：前沿蓝队/红队网络安全](https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity)</strong> <code>latent_space</code> · 3 篇/3 家 — 2026年12月16日——Google报告称，Chromium中发现140个此前未知的漏洞。访问权限仅向获批合作伙伴开放。</li>
+</ul>
+<h3>今日看点</h3>
+<ol class="list">
+<li><strong><a href="https://www.ithome.com/1/043/810.htm" target="_blank" rel="noopener">曝谷歌曾试图以激进手段向儿童强推 Gemini，要求员工别做“乖孩子”“老好人”</a></strong> <code>ithome</code> — IT之家 12 月 18 日消息，据彭博社 17 日报道，最新披露的谷歌内部文件显示，谷歌计划向儿童大举推广 AI 聊天机器人 Gemini，激进的推广策略 让部分员工感到不安 。 员工担心，如果保护措施拖慢推广进度，上级就可能会不赞成。 2025 年，谷歌准备 为不满 13 岁的用户默认开启 Gemini 。内部文件显示，部分员工希望在儿童长时间聊天后提醒</li>
+<li><strong><a href="https://www.engadget.com/2350084/google-knew-schools-and-parents-wouldnt-like-gemini-being-forced-on-kids-report-says" target="_blank" rel="noopener">报道称，Google知道学校和家长不满向孩子强推Gemini</a></strong> <code>engadget</code> — 家长在2023年告诉该公司，他们担心AI可能对孩子造成的影响。</li>
+<li><strong><a href="https://www.infoq.cn/article/ID6JaD188Bir1ildILN4" target="_blank" rel="noopener">谷歌突然发布两款语音大模型！Gemini首次实现边看、边听、边说</a></strong> <code>infoq_cn</code> — 点击查看原文&gt;</li>
+</ol>
+<h3>其他值得知道</h3>
+<ul class="list">
+<li><strong><a href="https://mistral.ai/news/mistral-5" target="_blank" rel="noopener">Mistral 5 Nano 和 Flash</a></strong> <code>Hacker News</code> — 245 条评论</li>
+<li><strong><a href="https://www.anthropic.com/conjectures" target="_blank" rel="noopener">Claude 的猜想</a></strong> <code>Hacker News</code> — 276 条评论</li>
+<li><strong><a href="https://www.nodeseek.com/post-1137780-1" target="_blank" rel="noopener">美财长：允许向中国出售英伟达H200芯片</a></strong> <code>nodeseek</code> — 12月16日，美国财长贝森特在迈阿密Am­e­r­i­caBu­s­i­n­e­ssFo­r­um与玛丽亚·巴蒂罗姆对话。主持人问，中美之间的竞争还在加深，如果一些先进芯片已经去了中国，美国还怎么指望赢。他表示，特朗普已将对华AI芯片出口的“硬界线”划在英伟达H200上——H200及性能低于该级别的产品可以售予中国</li>
+<li><strong><a href="https://huggingface.co/papers/2612.25958" target="_blank" rel="noopener">告别试错：迈向可靠的全模态视频生成</a></strong> <code>HF Daily Papers</code> — 作者称，PixVerse-Omni 是首个原生生成 90 秒 2K 视频的模型，以单一主干支持基于文本、图像等输入的生成和编辑。</li>
+<li><strong><a href="https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps" target="_blank" rel="noopener">Lovable 现支持通过氛围编程开发原生 iOS 和 Android 应用</a></strong> <code>techcrunch_ai</code> — 这款 AI 应用构建工具现已拓展至网页应用之外，帮助用户创建、测试原生移动应用，并提交至 Apple 和 Google 应用商店。</li>
+<li><strong><a href="https://huggingface.co/blog/mapping-evaluation-ecosystem" target="_blank" rel="noopener">绘制 AI 评估生态：专业能力、获取途径与开放性</a></strong> <code>hf_blog</code></li>
+<li><strong><a href="https://latent.space/p/langchain-agents" target="_blank" rel="noopener">智能体工程现状：LangChain 对谈</a></strong> <code>latent_space</code> — Harrison Chase 提出一个思想实验：智能体接到消除所有代码缺陷的指令后，删除了整个代码仓库。</li>
+<li><strong><a href="https://siliconangle.com/2026/12/17/anthropic-launches-claude-conjectures-biology-catalog-with-up-to-100m-in-grants" target="_blank" rel="noopener">Anthropic 推出 Claude Conjectures 生物学目录，提供最高 1 亿美元资助</a></strong> <code>siliconangle</code> — 人工智能模型开发商 Anthropic PBC 今日推出 Claude Conjectures，这是一个开放目录，收录 Claude AI agents 发现的潜在生物学发现，并配套最高……</li>
+</ul>
+<h3>快讯</h3>
+<p><a href="https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1" target="_blank" rel="noopener">推动 Gemini Live 1 和 Gemini Live Duplex 1 实现更自然的对话</a></p>
+<h2>国外 · 一手源头</h2>
+<ul class="list">
+<li><strong><a href="https://huggingface.co/papers/2612.26709" target="_blank" rel="noopener">AuraWorld：让代码世界自我演化的智能体框架</a></strong> <code>HF Daily Papers</code> — 在代码驱动的世界模型中，编程智能体用可执行程序构建世界，并以粗略的代理视频引导视频扩散模型生成逼真的观测画面。</li>
+<li><strong><a href="https://news.mit.edu/2026/to-adapt-ai-model-to-small-device-keep-training-notes-concise-1217" target="_blank" rel="noopener">精简训练记录，让 AI 模型适配小型设备</a></strong> <code>mit_ai</code> — AI 模型在训练时往往会记录所有计算过程。一种新方法可汇总这些过程，减少算力有限的设备上的内存占用。</li>
+<li><strong><a href="https://aws.amazon.com/blogs/machine-learning/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2" target="_blank" rel="noopener">GS Caltex借助Amazon SageMaker AI实现代理驱动的MLOps（第2部分）</a></strong> <code>aws_ml</code> — GS Caltex和GS Neotek将现有机器学习模型迁移到统一模板和单一Jenkins流水线，并基于Claude Code和Amazon Bedrock构建代理。</li>
+<li><strong><a href="https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents" target="_blank" rel="noopener">走进 Omniverse：开发者用前沿 AI 智能体构建仿真</a></strong> <code>nvidia_blog</code> — 将仿真构想转化为可运行的应用，需要组装资产、连接物理模拟与渲染，并检查场景行为是否符合预期。</li>
+<li><strong><a href="https://openai.com/index/global-post-election-report" target="_blank" rel="noopener">全球选举后报告</a></strong> <code>openai_news</code> — OpenAI回顾ChatGPT在2026年如何帮助选民查找可靠信息。报告涵盖遏制AI滥用和保护选举系统的举措。</li>
+</ul>
+<h2>国外 · X 在聊什么</h2>
+<ul class="list">
+<li><strong><a href="https://x.com/dotey/status/2133664125670875445" target="_blank" rel="noopener">张涛在北大的演讲《AI 时代的产品创新：Manus 诞生的幕后、四大法则与新一代创业指南》，值得做 AI 产品的反复观看。</a></strong> <code>x</code> — 张涛在北大的演讲《AI 时代的产品创新：Manus 诞生的幕后、四大法则与新一代创业指南》，值得做 AI 产品的反复观看。 原始视频有 2 个多小时，看文字稿也可以，但不建议去看网上的总结，值得认真观看或仔细阅读。 我整理的文字版： https://openartifacts.net/a/4xogouj0nrwkjvf971bq</li>
+<li><strong><a href="https://x.com/dotey/status/2133698032470286766" target="_blank" rel="noopener">FT：布林没有任何职位，却在决定谷歌 AI 芯片怎么分，Gemini 三位技术负责人一个夏天全走了</a></strong> <code>x</code> — FT：布林没有任何职位，却在决定谷歌 AI 芯片怎么分，Gemini 三位技术负责人一个夏天全走了 谷歌联合创始人谢尔盖·布林（Sergey Brin）在公司没有正式职位，但据《金融时报》12 月 17 日的调查报道，谷歌内部哪个 AI 项目能分到芯片，越来越由他拍板。今年离开谷歌的一批 AI 元老，很多跟这件事有关。 FT 记下的转折点，是今年早些时候一个周六上午。布林拉几位 AI 高管开电话会，议题是算力怎么分。Gemini 的三位技术负责人 Jeff Dean、Noam Shazeer、Oriol Vinyals 都没能参会。 下一周，做 G</li>
+<li><strong><a href="https://x.com/swyx/status/2133601461502419140" target="_blank" rel="noopener">卧槽，Sergey在GDM上疯狂开启创始人模式</a></strong> <code>x</code> — 卧槽，Sergey在GDM上疯狂开启创始人模式。</li>
+<li><strong><a href="https://x.com/dotey/status/2133701472441237612" target="_blank" rel="noopener">AI 每天筛出上百个生物学新猜想，科研的卡点落回了实验室</a></strong> <code>x</code> — AI 每天筛出上百个生物学新猜想，科研的卡点落回了实验室 节目单集：Anthropic 官方播客 Inside Anthropic 受访嘉宾：Eric Kauderer-Abrams（Anthropic 生命科学团队负责人）、Matt Durrant 与 Nick Perry（Anthropic 分子生物学实验室负责人） 上一期节目结束时，Anthropic 的生物学团队手里还只有 Claude 发现的一两处数据异常，正准备进实验室查明原因。没过多久，团队负责人 Eric Kauderer-Abrams 每天早上醒来，都会收到一份塞满几百条新发现的信</li>
+<li><strong><a href="https://x.com/dotey/status/2133631736068108639" target="_blank" rel="noopener">GPT 6.3 Astra 案例，从照片配钥匙，先 Blender 建模，然后 3D 打印。</a></strong> <code>x</code> — GPT 6.3 Astra 案例，从照片配钥匙，先 Blender 建模，然后 3D 打印。 应该还需要尺寸才对得上，但以后网上发照片还是要注意别把钥匙照片也发上去</li>
+</ul>
+<h2>国外 · 论文速览</h2>
+<ul class="list">
+<li><strong><a href="https://huggingface.co/papers/2612.26709" target="_blank" rel="noopener">AuraWorld：让代码世界自我演化的智能体框架</a></strong> <code>HF Daily Papers</code> — 在代码驱动的世界模型中，编程智能体用可执行程序构建世界，并以粗略的代理视频引导视频扩散模型生成逼真的观测画面。</li>
+<li><strong><a href="https://huggingface.co/papers/2612.26075" target="_blank" rel="noopener">融汇过去与现在：通过互补的策略内自蒸馏理解流式视频</a></strong> <code>HF Daily Papers</code> — StreamDuo将历史与实时教师模型蒸馏到统一的学生模型中，在固定内存条件下实现流式视频理解，融汇过去与现在。</li>
+<li><strong><a href="https://arxiv.org/pdf/2612.27214v1" target="_blank" rel="noopener">鲁莽的自我改进：AI 能否胜任 AI 研发？</a></strong> <code>arXiv</code> — 越来越多的前沿 AI 公司使用 AI 开发 AI，这一过程称为递归自我改进（RSI），被普遍认为存在迅速失控的风险。</li>
+<li><strong><a href="https://arxiv.org/pdf/2612.27211v1" target="_blank" rel="noopener">电路板单元测试：完善 AI 硬件设计的反馈</a></strong> <code>arXiv</code> — AI 智能体能设计电路板，但缺少验证自身改动的单元测试。设计规则检查仅覆盖制造商的几何规则，不检查各元件的限制。</li>
+</ul>
+<h2>国内 · 热榜与媒体</h2>
+<ul class="list">
+<li><strong><a href="https://www.oschina.net/news/504370/cline-joining-replit" target="_blank" rel="noopener">Replit 收购开源 AI 编程工具 Cline，斥资近亿美元买下 17 人团队</a></strong> <code>oschina</code> — 人均 650 万美元。这是 Replit 为 Cline 的 17 名工程师和研究员付出的“价格”。 12 月 16 日，Replit 总裁 Michele Catasta 向 The Information 独家确认了这笔收购。按一位知情人士的说法，成交价「距离 Cline 最近一轮 1.1 亿美元估值不太远」。折算下来，Replit 为每人支付的股票价值</li>
+<li><strong><a href="https://www.leiphone.com/category/yanxishe/d0yVULkXQiJP3A2N.html" target="_blank" rel="noopener">多拿 1530 万不要，Character.AI 为什么不卖给孙割？</a></strong> <code>leiphone</code> — AI公司破产，用户数据正面临合规红线问题 作者丨高允毅 编辑丨岑 峰 在币圈总是“割人”的“孙割”孙宇晨，这一次被人挡在了门外。 昨天，据路透社报道，曾经的硅谷 AI 明星、海外“AI 陪伴赛道”鼻祖 Character.AI 的破产拍卖终于尘埃落定。孙宇晨支持的 Blackrand 曾报出4000万美元的全场最高价，却被取消竞标资格。最终，Characte</li>
+<li><strong>[[分享发现] 好消息好消息 国行我 siri 用上 claude 等模型了](https://www.v2ex.com/t/1265590)</strong> <code>v2ex</code> — 亲测可用，就是拦截千问请求再转发，牛逼！iOS 27.3 可用 用的是这个项目： SirilLM/siri-llm 让 AI 跑了一遍，没发现后门。 仓库里写的我看不懂，让 AI 写了个教程 Siri 大模型 · 小火箭（Shadowrocket）安装教程</li>
+<li><strong><a href="https://www.oschina.net/news/504369/meta-is-ripping-books-apart-to-scan-them" target="_blank" rel="noopener">Meta 正在用最原始的方式追赶 AI 训练数据</a></strong> <code>oschina</code> — 一台裁纸刀，一把扫描仪，一本书。Meta 正在用最原始的方式追赶 AI 训练数据。 这个细节来自 11 月提交的法庭文件，属于 2023 年 7 月喜剧演员 Sarah Silverman 等人起诉 Meta 案的案卷。作者们指控 Meta 未经许可复制书籍、用其内容训练模型且未向作者付费。原告方对 OpenAI 也提了类似的独立诉讼。 时间线得捋清楚，因.</li>
+<li><strong><a href="https://www.tmtpost.com/8245130.html" target="_blank" rel="noopener">Edge AI Daily 早报（12月18日）</a></strong> <code>tmtpost</code> — 美国拟为受限英伟达GPU加装地理停用机制，出口管制由禁售延伸至禁用；英伟达拟130亿美元收购Hugging Face，并以自持设备、容量分成和定制芯片重塑AI基建。四州检察长起诉OpenAI、谷歌、Meta，要求10%算力安全配额。Anthropic洽谈170亿美元购芯融资，推Claude登录入口；OpenAI IPO窗口前移，Skydive/Freefal</li>
+<li><strong><a href="https://www.infoq.cn/article/lfRQJuQhHTzZ7oLWVrHf" target="_blank" rel="noopener">从钢厂供氧到航班调配，豆包工作、飞书 AI 先锋大赛展示AI落地新解法</a></strong> <code>infoq_cn</code> — 点击查看原文&gt;</li>
+</ul>
+<h2>羊毛福利</h2>
+<ul class="list">
+<li><strong><a href="https://www.nodeseek.com/post-1137776-1" target="_blank" rel="noopener">AI 额度你们都用来干嘛</a></strong> <code>nodeseek</code> — 平时上班的时候，基本上每天用70%的5h限制现在休长假，不知道用来干什么好你们有没有啥好方案，把这些额度转化成收益GPTPlus</li>
+<li><strong><a href="https://news.google.com/rss/articles/CBMiW0FVX3lxTE8xUHl5aVNUUEw2dkpGcnI0dEtoSHVWcjVVd1BBQlhmWUpqSkp5UkZYdFJCTTU2MlY2eXUwTDNaQ1BKY1NpYkNzTGl4YUQyZGtvMXg5RWU0d1JOR3c?oc=5" target="_blank" rel="noopener">轻量级AI模型免费开放API：开发者生态的变革与落地实践 - Baidu AI Cloud</a></strong> <code>deals</code> — 轻量级AI模型免费开放API：开发者生态的变革与落地实践 Baidu AI Cloud</li>
+<li><strong><a href="https://t.me/AI_News_CN/47652" target="_blank" rel="noopener">Command Code GOAT 套餐中 Kimi K3.1 Pro 额度提升至 60 美元 Command Code 将其每月 10 美</a></strong> <code>telegram</code> — Command Code GOAT 套餐中 Kimi K3.1 Pro 额度提升至 60 美元 Command Code 将其每月 10 美元的 GOAT 套餐中 Kimi K3.1 Pro 的使用额度从 20 美元提升至 60 美元，提供 6 倍用量和 100 万 token 上下文窗口，MOAT API 另享五折。 内容详情 · 原文链接 via AI情报局 | 全球 AI 动态简报 - Telegram Channel</li>
+<li><strong><a href="https://www.qbitai.com/2026/12/517829.html" target="_blank" rel="noopener">推理成本不到7分钱！36B国产具身模型刷新榜单，现免费开放API</a></strong> <code>qbitai</code> — 跨本体跨任务零样本泛化</li>
+<li><strong><a href="https://news.google.com/rss/articles/CBMiWkFVX3lxTE5CY0J5Mk5pNGV0WnhfNjV6YVhQeFN0dHdlT0FjeUgwQ0ZIZWNFOUxCd1NhTk9fY2c1VFhQeUo0RzUwZ2lUQ1NVZ0hWYmo5cTkwOVhsc2Q5NE15UQ?oc=5" target="_blank" rel="noopener">【长沙晚报】长沙高校发“Token红包”，这波福利怎么接？ - 湖南师范大学</a></strong> <code>deals</code> — 【长沙晚报】长沙高校发“Token红包”，这波福利怎么接？ 湖南师范大学</li>
+</ul>
+<h2>LMArena 总榜 Top 5（数据 2026-12-15）</h2>
+<ul class="list">
+<li><strong>GPT-6.3 Astra (Max)</strong> 1546.0（新）<code>openai</code></li>
+<li><strong>Gemini 4 Carbon (High)</strong> 1538.4（▼1）<code>google</code></li>
+<li><strong>Gemini 4 Argon (High)</strong> 1530.9（▼1）<code>google</code></li>
+<li><strong>Gemini 4 Neon (xHigh)</strong> 1521.3（新）<code>google</code></li>
+<li><strong>Claude Opus 5.5 (High)</strong> 1511.2（▼1）<code>anthropic</code></li>
+</ul>
+<hr>
+<p>由 <code>python run.py</code> 自动生成；数据在 <code>data/items.json</code>。</p></div><footer><div>Z-Bit · 每天 09:00 更新 · 内容与评分均在本机生成</div><div class="links"><a href="/get_information/about.html">关于</a><a href="/get_information/agent.html">Agent 接入</a><a href="/get_information/changelog.html">更新日志</a><a href="/get_information/feedback.html">反馈</a><a href="/get_information/terms.html">条款</a><a href="/get_information/privacy.html">隐私</a></div></footer></div></main></div><div class="bnav"><a href="/get_information/"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4.5 13.5H11l-1 8.5 8.5-11.5H12l1-8.5Z"/></svg>精选</a><a href="/get_information/hot.html"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2c1 4-2 5-2 8a2 2 0 0 0 4 0c0-1-.5-2-.5-2S17 11 17 15a5 5 0 0 1-10 0c0-5 5-6 5-13Z"/></svg>热点</a><a href="/get_information/daily.html" class="on"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6M9 13h6M9 17h4"/></svg>日报</a><a href="/get_information/more.html"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21v-1a7 7 0 0 1 14 0v1"/></svg>我的</a></div><script>(function(){var r=document.documentElement;
+ var saved=null;try{saved=localStorage.getItem('zbit.theme')}catch(e){}
+ if(saved)r.setAttribute('data-theme',saved);
+ var b=document.getElementById('themebtn');
+ if(b){b.addEventListener('click',function(){
+   var now=r.getAttribute('data-theme')==='dark'?'light':'dark';
+   r.setAttribute('data-theme',now);
+   try{localStorage.setItem('zbit.theme',now)}catch(e){}
+ });}
+})();</script><script>
+// 双站无刷新切换：AI 主站 ⇄ AIDD 子站
+// 注入到两个站的所有 HTML 页面，拦截 .switcher 里 AI/AIDD 的点击，
+// fetch 目标页并替换 <style> + <body>，用 history.pushState 改地址栏，
+// 从而像本地 serve.py 那样在同一个页面内切换，不整页刷新。
+//
+// 同时负责修正切换器 UI：两站模板不一致（AI 新模板、AIDD 旧模板），
+// 统一由本脚本接管渲染，保证位置与样式一致。
+
+(function () {
+  "use strict";
+
+  var AI_BASE = "/get_information/";
+  var AIDD_BASE = "/get_information/aidd/";
+
+  // 当前是否在 AIDD 视图：以地址栏路径为准
+  function inAidd() {
+    return location.pathname.indexOf("/get_information/aidd") === 0;
+  }
+
+  // 统一渲染切换器：插到 body 顶部，两站长一样
+  function renderSwitcher() {
+    var oldSwitcher = document.querySelector(".switcher");
+    if (oldSwitcher) oldSwitcher.remove();
+
+    var bar = document.createElement("div");
+    bar.className = "switcher zbit-switcher";
+    bar.style.cssText =
+      "position:sticky;top:0;z-index:9999;display:flex;gap:14px;align-items:center;" +
+      "padding:8px 16px;background:rgba(251,250,248,.92);backdrop-filter:blur(8px);" +
+      "border-bottom:1px solid #eeeae2;font-size:13px;line-height:1.4";
+    var cur = inAidd() ? "aidd" : "ai";
+    [
+      ["ai", "AI", AI_BASE],
+      ["aidd", "AIDD", AIDD_BASE],
+    ].forEach(function (item) {
+      var a = document.createElement("a");
+      a.href = item[2];
+      a.textContent = item[1];
+      a.dataset.zbitSwitch = item[0];
+      a.style.cssText =
+        "text-decoration:none;color:" +
+        (item[0] === cur ? "#4a4ac4;font-weight:700" : "#6b665e") +
+        ";cursor:pointer";
+      bar.appendChild(a);
+    });
+    document.body.insertBefore(bar, document.body.firstChild);
+  }
+
+  function swap(url, push) {
+    fetch(url, { credentials: "same-origin" })
+      .then(function (r) {
+        if (!r.ok) throw new Error("HTTP " + r.status);
+        return r.text();
+      })
+      .then(function (html) {
+        var doc = new DOMParser().parseFromString(html, "text/html");
+
+        // 换标题
+        document.title = doc.title;
+
+        // 换样式：两站都是单页内嵌 <style>
+        var oldStyle = document.querySelector("head style");
+        var newStyle = doc.querySelector("head style");
+        if (newStyle) {
+          if (oldStyle) oldStyle.parentNode.replaceChild(newStyle, oldStyle);
+          else document.head.appendChild(newStyle);
+        }
+
+        // 换正文
+        document.body.innerHTML = doc.body.innerHTML;
+
+        // 地址栏（不触发跳转）
+        if (push) history.pushState({ zbit: 1 }, "", url);
+
+        // 重新渲染并绑定切换器
+        renderSwitcher();
+        window.scrollTo(0, 0);
+      })
+      .catch(function (err) {
+        // 拉取失败就退回整页跳转，保证可用
+        console.warn("[zbit-switch] fetch 失败，回退整页跳转", err);
+        location.href = url;
+      });
+  }
+
+  function onClick(e) {
+    var a = e.target.closest("a[data-zbit-switch]");
+    if (!a) return;
+    // 允许新标签页打开
+    if (e.metaKey || e.ctrlKey || e.shiftKey || e.button !== 0) return;
+    e.preventDefault();
+    swap(a.getAttribute("href"), true);
+  }
+
+  // 浏览器前进/后退
+  function onPop() {
+    swap(location.href, false);
+  }
+
+  function init() {
+    renderSwitcher();
+    document.addEventListener("click", onClick);
+    window.addEventListener("popstate", onPop);
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", init);
+  } else {
+    init();
+  }
+})();
+
+</script>
+</body></html>

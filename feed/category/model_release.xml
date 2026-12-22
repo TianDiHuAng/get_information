@@ -5,34 +5,34 @@
 <link>http://10.4.2.231:8124/</link>
 <description>按结构化分类过滤：model_release</description>
 <language>zh-CN</language>
-<lastBuildDate>Thu, 17 Dec 2026 03:42:33 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 08:18:08 +0000</lastBuildDate>
 <atom:link href="http://10.4.2.231:8124/feed/category/model_release.xml" rel="self" type="application/rss+xml"/>
 <item>
-<title>推动 Gemini Live 1 和 Gemini Live Duplex 1 实现更自然的对话（3 篇报道）</title>
-<link>https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1</link>
-<guid isPermaLink="true">https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1</guid>
-<pubDate>Wed, 16 Dec 2026 20:03:38 +0000</pubDate>
-<description></description>
+<title>Claude Opus 5.6 和 Claude Sonnet 5.6 登陆 AWS（12 篇报道）</title>
+<link>https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws</link>
+<guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws</guid>
+<pubDate>Mon, 21 Dec 2026 19:58:28 +0000</pubDate>
+<description>Claude Opus 5.6 和 Claude Sonnet 5.6 现已在 Amazon Bedrock 和 AWS 上的 Claude Platform 提供。了解模型更新、两者如何协同，以及如何开始使用。</description>
 <category>model_release</category>
-<source>deepmind_blog</source>
+<source>aws_ml</source>
 </item>
 <item>
-<title>Google 今天发布两款实时语音模型。Gemini Live 1 面向客服、电话助理这类语音 Agent，支持 70 多种语言，已换进 Gemini App 手机版的 Gemin</title>
-<link>https://x.com/dotey/status/2133304653571924140</link>
-<guid isPermaLink="true">https://x.com/dotey/status/2133304653571924140</guid>
-<pubDate>Wed, 16 Dec 2026 20:53:58 +0000</pubDate>
-<description>Google 今天发布两款实时语音模型。Gemini Live 1 面向客服、电话助理这类语音 Agent，支持 70 多种语言，已换进 Gemini App 手机版的 Gemini Live，免费用。Gemini Live Duplex 1 只在 AI Studio 和 API 里给开发者用，主要针对英语优化。 【Duplex 1 能边听边说边看】 现在的语音助手大多像对讲机：你说完它再说，你插一句“嗯”，它就停下来。Duplex 1 是 Google 的“全双工”模型，你边想边说、随口应一声，它会接着讲；你说话时它会回“嗯嗯”，发现你说错了会主动</description>
+<title>引用 Artificial Analysis</title>
+<link>https://simonwillison.net/2026/Dec/21/artificial-analysis</link>
+<guid isPermaLink="true">https://simonwillison.net/2026/Dec/21/artificial-analysis</guid>
+<pubDate>Mon, 21 Dec 2026 23:59:32 +0000</pubDate>
+<description>Anthropic 发布 Claude Opus 5.6 和 Claude Sonnet 5.6，前者登顶 Artificial Analysis 智能指数。</description>
 <category>model_release</category>
-<source>x</source>
+<source>simonw</source>
 </item>
 <item>
-<title>派早报：Google 发布决策模型 Gemini Decision 2 等</title>
-<link>https://sspai.com/post/120876</link>
-<guid isPermaLink="true">https://sspai.com/post/120876</guid>
-<pubDate>Thu, 17 Dec 2026 00:40:09 +0000</pubDate>
-<description>字节跳动发布新款模型、微软推出多款小型 AI 模型等。 查看全文</description>
+<title>Kimi K3.2 Flash（4 篇报道）</title>
+<link>https://www.kimi.ai/blog/kimi-k3-2-flash</link>
+<guid isPermaLink="true">https://www.kimi.ai/blog/kimi-k3-2-flash</guid>
+<pubDate>Tue, 22 Dec 2026 02:10:43 +0000</pubDate>
+<description>97 条评论</description>
 <category>model_release</category>
-<source>sspai</source>
+<source>hackernews</source>
 </item>
 </channel>
 </rss>

@@ -5,115 +5,115 @@
 <link>http://10.4.2.231:8124/</link>
 <description>每天一份 AI 情报日报：五轴评分、事件聚簇、规则编排。</description>
 <language>zh-CN</language>
-<lastBuildDate>Thu, 17 Dec 2026 03:42:33 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 08:18:08 +0000</lastBuildDate>
 <atom:link href="http://10.4.2.231:8124/feed.xml" rel="self" type="application/rss+xml"/>
 <item>
-<title>推动 Gemini Live 1 和 Gemini Live Duplex 1 实现更自然的对话（3 篇报道）</title>
-<link>https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1</link>
-<guid isPermaLink="true">https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1</guid>
-<pubDate>Wed, 16 Dec 2026 20:03:38 +0000</pubDate>
-<description></description>
+<title>Claude Opus 5.6 和 Claude Sonnet 5.6 登陆 AWS（12 篇报道）</title>
+<link>https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws</link>
+<guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws</guid>
+<pubDate>Mon, 21 Dec 2026 19:58:28 +0000</pubDate>
+<description>Claude Opus 5.6 和 Claude Sonnet 5.6 现已在 Amazon Bedrock 和 AWS 上的 Claude Platform 提供。了解模型更新、两者如何协同，以及如何开始使用。</description>
 <category>model_release</category>
-<source>deepmind_blog</source>
-</item>
-<item>
-<title>4.3 万个 Agent 同时开工：Anthropic 用八个月内部数据，给出“智能体规模化”第一份定量答案</title>
-<link>https://www.infoq.cn/article/INmb8ZohQKDDrtoMf9Bk</link>
-<guid isPermaLink="true">https://www.infoq.cn/article/INmb8ZohQKDDrtoMf9Bk</guid>
-<pubDate>Thu, 17 Dec 2026 10:10:02 +0000</pubDate>
-<description>点击查看原文&gt;</description>
-<category>research_paper</category>
-<source>infoq_cn</source>
-</item>
-<item>
-<title>Linux 自 v4.20 起的所有内核版本均存在提权问题</title>
-<link>https://seclists.org/oss-sec/2026/q4/1214</link>
-<guid isPermaLink="true">https://seclists.org/oss-sec/2026/q4/1214</guid>
-<pubDate>Thu, 17 Dec 2026 00:04:32 +0000</pubDate>
-<description>29 条评论。</description>
-<category>industry_event</category>
-<source>hackernews</source>
-</item>
-<item>
-<title>多州起诉 AI 巨头，要求叫停“极度危险”的 AI 开发（2 篇报道）</title>
-<link>https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity</link>
-<guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity</guid>
-<pubDate>Wed, 16 Dec 2026 13:13:06 +0000</pubDate>
-<description>四个州起诉了 OpenAI、Anthropic、Google、Meta 和 SpaceX 等全球最大 AI 公司，试图阻止日益强大的 AI 继续开发。</description>
-<category>industry_event</category>
-<source>verge_ai</source>
-</item>
-<item>
-<title>Google与FTC达成10亿美元和解，允许学生在学校关闭AI模式</title>
-<link>https://siliconangle.com/2026/12/16/google-settles-with-ftc-for-1b-allowing-students-to-turn-off-ai-mode-in-schools</link>
-<guid isPermaLink="true">https://siliconangle.com/2026/12/16/google-settles-with-ftc-for-1b-allowing-students-to-turn-off-ai-mode-in-schools</guid>
-<pubDate>Thu, 17 Dec 2026 01:11:30 +0000</pubDate>
-<description>Google LLC今日同意允许美国学生使用其搜索工具而无需启用AI功能，这是金额高达10亿美元的和解协议的一部分。</description>
-<category>industry_event</category>
-<source>siliconangle</source>
-</item>
-<item>
-<title>Google 今天发布两款实时语音模型。Gemini Live 1 面向客服、电话助理这类语音 Agent，支持 70 多种语言，已换进 Gemini App 手机版的 Gemin</title>
-<link>https://x.com/dotey/status/2133304653571924140</link>
-<guid isPermaLink="true">https://x.com/dotey/status/2133304653571924140</guid>
-<pubDate>Wed, 16 Dec 2026 20:53:58 +0000</pubDate>
-<description>Google 今天发布两款实时语音模型。Gemini Live 1 面向客服、电话助理这类语音 Agent，支持 70 多种语言，已换进 Gemini App 手机版的 Gemini Live，免费用。Gemini Live Duplex 1 只在 AI Studio 和 API 里给开发者用，主要针对英语优化。 【Duplex 1 能边听边说边看】 现在的语音助手大多像对讲机：你说完它再说，你插一句“嗯”，它就停下来。Duplex 1 是 Google 的“全双工”模型，你边想边说、随口应一声，它会接着讲；你说话时它会回“嗯嗯”，发现你说错了会主动</description>
-<category>model_release</category>
-<source>x</source>
-</item>
-<item>
-<title>前AI研究员指控OpenAI和Anthropic放宽安全标准</title>
-<link>https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive</link>
-<guid isPermaLink="true">https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive</guid>
-<pubDate>Thu, 17 Dec 2026 00:21:58 +0000</pubDate>
-<description>OpenAI和Anthropic前研究员的宣誓陈述引发疑问：商业压力、员工经济激励和激烈竞争是否削弱了安全标准。</description>
-<category>industry_event</category>
-<source>techcrunch_ai</source>
-</item>
-<item>
-<title>派早报：Google 发布决策模型 Gemini Decision 2 等</title>
-<link>https://sspai.com/post/120876</link>
-<guid isPermaLink="true">https://sspai.com/post/120876</guid>
-<pubDate>Thu, 17 Dec 2026 00:40:09 +0000</pubDate>
-<description>字节跳动发布新款模型、微软推出多款小型 AI 模型等。 查看全文</description>
-<category>model_release</category>
-<source>sspai</source>
-</item>
-<item>
-<title>Trust in Depth 实践：按你的规则赋予智能体更多权限</title>
-<link>https://aws.amazon.com/blogs/machine-learning/trust-in-depth-at-work-let-agents-do-more-on-your-terms</link>
-<guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/trust-in-depth-at-work-let-agents-do-more-on-your-terms</guid>
-<pubDate>Wed, 16 Dec 2026 16:43:51 +0000</pubDate>
-<description>AI 智能体可代表企业行动，安全授权越多，能发挥的价值越大。文章以一条航班改签规则为例，逐一探讨四个问题。</description>
-<category>tutorial_explainer</category>
 <source>aws_ml</source>
 </item>
 <item>
-<title>OpenAI 自曝内部也被 AI Slop 困扰：如果人类跟不上 AI，就该放慢研发速度</title>
-<link>https://www.infoq.cn/article/scASN6cZexLkNxRUCcyc</link>
-<guid isPermaLink="true">https://www.infoq.cn/article/scASN6cZexLkNxRUCcyc</guid>
-<pubDate>Thu, 17 Dec 2026 10:26:06 +0000</pubDate>
+<title>尽管发展加速，AI 写作仍存在诸多不足</title>
+<link>https://bsky.app/profile/emollick.bsky.social/post/3n57la77pm227</link>
+<guid isPermaLink="true">https://bsky.app/profile/emollick.bsky.social/post/3n57la77pm227</guid>
+<pubDate>Mon, 21 Dec 2026 22:22:50 +0000</pubDate>
+<description>作者称，各模型仍难以理解目标读者已知的信息。各实验室称这一问题可以解决，但实际改善有限。</description>
+<category>opinion_analysis</category>
+<source>bsky</source>
+</item>
+<item>
+<title>引用 Artificial Analysis</title>
+<link>https://simonwillison.net/2026/Dec/21/artificial-analysis</link>
+<guid isPermaLink="true">https://simonwillison.net/2026/Dec/21/artificial-analysis</guid>
+<pubDate>Mon, 21 Dec 2026 23:59:32 +0000</pubDate>
+<description>Anthropic 发布 Claude Opus 5.6 和 Claude Sonnet 5.6，前者登顶 Artificial Analysis 智能指数。</description>
+<category>model_release</category>
+<source>simonw</source>
+</item>
+<item>
+<title>Kimi K3.2 Flash（4 篇报道）</title>
+<link>https://www.kimi.ai/blog/kimi-k3-2-flash</link>
+<guid isPermaLink="true">https://www.kimi.ai/blog/kimi-k3-2-flash</guid>
+<pubDate>Tue, 22 Dec 2026 02:10:43 +0000</pubDate>
+<description>97 条评论</description>
+<category>model_release</category>
+<source>hackernews</source>
+</item>
+<item>
+<title>被大模型折腾了一年，Linux“二号人物”坦言：Al 翻出几十年的旧账，接下来18个月会很难熬</title>
+<link>https://www.infoq.cn/article/Gc4ii4vamJ46Wq0ozmhI</link>
+<guid isPermaLink="true">https://www.infoq.cn/article/Gc4ii4vamJ46Wq0ozmhI</guid>
+<pubDate>Tue, 22 Dec 2026 10:02:36 +0000</pubDate>
 <description>点击查看原文&gt;</description>
 <category>opinion_analysis</category>
 <source>infoq_cn</source>
 </item>
 <item>
-<title>12 月 14 日，Anthropic、OpenAI 和 Meta 联合披露了一起跨国骗招案。莫斯科一家至少 52 人的空壳软件公司 Skala Technologies，把大模型</title>
-<link>https://x.com/dotey/status/2133248675413438975</link>
-<guid isPermaLink="true">https://x.com/dotey/status/2133248675413438975</guid>
-<pubDate>Wed, 16 Dec 2026 17:11:32 +0000</pubDate>
-<description>12 月 14 日，Anthropic、OpenAI 和 Meta 联合披露了一起跨国骗招案。莫斯科一家至少 52 人的空壳软件公司 Skala Technologies，把大模型当成自己的“后台技术和行政外包”，将低收入国家的求职者骗到俄罗斯上前线参战。 他们在 Facebook、Instagram 等平台向津巴布韦、刚果（金）、厄瓜多尔等国的求职者投广告，谎称招司机、水管工等非战斗岗位，承诺 1.5 万美元安家费和 2500 美元月薪。单看 8 月 27 日一天，花 390 美元广告费就换来 1153 条求职线索，平均每条只要 0.34 美元。</description>
-<category>industry_event</category>
-<source>x</source>
+<title>Decepticon：能执行真实攻击链的自主AI红队代理</title>
+<link>https://github.com/BitterSecurity/Decepticon</link>
+<guid isPermaLink="true">https://github.com/BitterSecurity/Decepticon</guid>
+<pubDate>Tue, 22 Dec 2026 02:24:18 +0000</pubDate>
+<description>⭐ 21,961 | Decepticon 是一个开源的 AI 代理，能像真正的黑客一样进行红队攻击。它不像其他工具只是跑个扫描然后写报告，而是能**执行完整的攻击链**——从侦察到利用再到横向移动，全部在**安全的沙箱**里进行。它专为安全专家设计，用来真实地测试防御，在 XBOW 基准测试中通过率高达 **98%**。</description>
+<category>other</category>
+<source>inbrief</source>
 </item>
 <item>
-<title>iOS 中点按“不允许”后，应用仍能访问摄像头</title>
-<link>https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass</link>
-<guid isPermaLink="true">https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass</guid>
-<pubDate>Wed, 16 Dec 2026 19:19:40 +0000</pubDate>
-<description>98 条评论。</description>
-<category>tutorial_explainer</category>
+<title>Cinetic：让你的编程助手变身电影导演，用代码生成电影级发布视频</title>
+<link>https://github.com/Leonxlnx/cinetic</link>
+<guid isPermaLink="true">https://github.com/Leonxlnx/cinetic</guid>
+<pubDate>Tue, 22 Dec 2026 02:24:19 +0000</pubDate>
+<description>⭐ 9,027 | **Cinetic** 是一个给编程助手用的动态设计技能。你只要给 AI 助手一段需求——比如产品发布、功能演示——它就能帮你写脚本、做动画、配音乐，还能检查导出效果。最棒的是，你拿到的不仅是**成片，还有可以随时修改的代码**。相当于在你的编程助手里内置了一个**视频制作工作室**，完全不需要动画基础。</description>
+<category>other</category>
+<source>inbrief</source>
+</item>
+<item>
+<title>上传智能体日志，加速开源大语言模型研究</title>
+<link>https://commontraces.org</link>
+<guid isPermaLink="true">https://commontraces.org</guid>
+<pubDate>Mon, 21 Dec 2026 19:52:37 +0000</pubDate>
+<description>240 条评论</description>
+<category>product_launch</category>
 <source>hackernews</source>
+</item>
+<item>
+<title>Anthropic 敦促开发者从智能体治理框架中移除过时的结构</title>
+<link>https://www.infoq.cn/article/7KuQjT5O5XjlqWUC0cK8</link>
+<guid isPermaLink="true">https://www.infoq.cn/article/7KuQjT5O5XjlqWUC0cK8</guid>
+<pubDate>Tue, 22 Dec 2026 11:00:00 +0000</pubDate>
+<description>点击查看原文&gt;</description>
+<category>tool_or_prompt</category>
+<source>infoq_cn</source>
+</item>
+<item>
+<title>韩国大幅上调 2027 年经济增长预期至 3.9%，AI 芯片出口成重要驱动力</title>
+<link>https://www.ithome.com/1/045/688.htm</link>
+<guid isPermaLink="true">https://www.ithome.com/1/045/688.htm</guid>
+<pubDate>Tue, 22 Dec 2026 07:14:22 +0000</pubDate>
+<description>IT之家 12 月 22 日消息，据路透社今日报道，受全球 AI 芯片需求激增推动，韩国财政经济部当地时间 12 月 22 日大幅上调经济增长预期，同时宣布明年将把缩小贫富差距作为经济政策的重点。 韩国总统李在明（Lee Jae Myung）领导的政府表示，将围绕就业、家庭及小企业融资、住房三大领域推出一系列改善民生的举措。此前，韩国政府已在明年预算中安排创</description>
+<category>industry_event</category>
+<source>ithome</source>
+</item>
+<item>
+<title>用 2000 台服务器做种 82TiB 盗版书？Meta 被指规模创纪录 据美国加州联邦法院披露的诉讼文件，多家出版商与作家近日提交即决判决</title>
+<link>https://t.me/AI_News_CN/47958</link>
+<guid isPermaLink="true">https://t.me/AI_News_CN/47958</guid>
+<pubDate>Tue, 22 Dec 2026 05:51:52 +0000</pubDate>
+<description>用 2000 台服务器做种 82TiB 盗版书？Meta 被指规模创纪录 据美国加州联邦法院披露的诉讼文件，多家出版商与作家近日提交即决判决动议，指控 Meta 在训练 Llama 大模型时通过影子图书馆下载盗版书并对外做种，规模号称美国史上最大。此前法院已认定相关训练属合理使用，本轮交锋聚焦于其下载时的对外传播行为是否侵权。 持续 21 个月向外传种，专家测算涉案规模 原告称，Meta 在 2022 年 10 月至 2024 年 6</description>
+<category>industry_event</category>
+<source>telegram</source>
+</item>
+<item>
+<title>Anthropic 试点为 AI 自我改进设“速度限制”，新模型上线后 14 天内暂停用于能力研究 Anthropic 12 月 21 日称</title>
+<link>https://t.me/AI_News_CN/47952</link>
+<guid isPermaLink="true">https://t.me/AI_News_CN/47952</guid>
+<pubDate>Tue, 22 Dec 2026 03:45:52 +0000</pubDate>
+<description>Anthropic 试点为 AI 自我改进设“速度限制”，新模型上线后 14 天内暂停用于能力研究 Anthropic 12 月 21 日称，已完成首个前沿模型 14 天等待期试点，其间新模型 Model 8 可用于安全工作，暂停用于能力研究。初步结果显示，约 0.3%的用量直接流向受限研究，上一代前沿模型启用头 14 天约为 12%。 试点旨在为人类监督 AI 自我改进留出时间。公司称规则由自己制定和解释，未来可能延长等待期，相关立法</description>
+<category>industry_event</category>
+<source>telegram</source>
 </item>
 </channel>
 </rss>

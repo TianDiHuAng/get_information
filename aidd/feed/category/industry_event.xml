@@ -5,16 +5,61 @@
 <link>http://10.4.2.231:8124/</link>
 <description>按结构化分类过滤：industry_event</description>
 <language>zh-CN</language>
-<lastBuildDate>Mon, 14 Dec 2026 01:29:32 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 07:34:57 +0000</lastBuildDate>
 <atom:link href="http://10.4.2.231:8124/feed/category/industry_event.xml" rel="self" type="application/rss+xml"/>
 <item>
-<title>StockWatch：可读性受挫，Inventiva股价暴跌，关键数据公布延期</title>
-<link>https://www.genengnews.com/topics/translational-medicine/stockwatch-inventiva-shares-crater-as-readability-setback-pushes-back-timing-of-topline-data</link>
-<guid isPermaLink="true">https://www.genengnews.com/topics/translational-medicine/stockwatch-inventiva-shares-crater-as-readability-setback-pushes-back-timing-of-topline-data</guid>
-<pubDate>Sun, 13 Dec 2026 21:22:19 +0000</pubDate>
-<description>Inventiva称，将把III期NATiV3试验（NCT04849728）顶线结果的预定公布时间推迟至2027年第一季度，并寻求紧急会面。</description>
+<title>STAT+：FDA批准Novo Nordisk新一代减重疗法（2 篇报道）</title>
+<link>https://www.statnews.com/2026/12/17/fda-approves-cagrisema-weight-loss-treatment-glemway</link>
+<guid isPermaLink="true">https://www.statnews.com/2026/12/17/fda-approves-cagrisema-weight-loss-treatment-glemway</guid>
+<pubDate>Thu, 17 Dec 2026 22:22:42 +0000</pubDate>
+<description>Novo Nordisk的新一代减重疗法获FDA批准，成为首款靶向淀粉样蛋白激素的获批肥胖症药物。</description>
 <category>industry_event</category>
-<source>gen</source>
+<source>stat</source>
+</item>
+<item>
+<title>CHMP支持批准Moderna流感疫苗</title>
+<link>https://pharmatimes.com/news/chmp-backs-moderna-flu-vaccine-approval</link>
+<guid isPermaLink="true">https://pharmatimes.com/news/chmp-backs-moderna-flu-vaccine-approval</guid>
+<pubDate>Thu, 17 Dec 2026 11:55:44 +0000</pubDate>
+<description>首款mRNA流感疫苗获积极意见。</description>
+<category>industry_event</category>
+<source>pharmatimes</source>
+</item>
+<item>
+<title>Perceptive Advisors 募集19亿美元助力药物上市</title>
+<link>https://endpoints.news/perceptive-advisors-builds-1-9b-credit-fund-to-help-bring-drugs-to-market</link>
+<guid isPermaLink="true">https://endpoints.news/perceptive-advisors-builds-1-9b-credit-fund-to-help-bring-drugs-to-market</guid>
+<pubDate>Thu, 17 Dec 2026 12:00:03 +0000</pubDate>
+<description>Perceptive Advisors 的第五只信贷机会基金募得19亿美元，超过目标4亿美元。</description>
+<category>industry_event</category>
+<source>endpoints</source>
+</item>
+<item>
+<title>晶泰科技与韩国头部药企 JW 达成战略合作，加速 AI 自主实验室全球商业化（2 篇报道）</title>
+<link>https://www.xtalpi.com/xtalpi-jwholdings-strategic-cooperation-202612</link>
+<guid isPermaLink="true">https://www.xtalpi.com/xtalpi-jwholdings-strategic-cooperation-202612</guid>
+<pubDate>Wed, 16 Dec 2026 02:30:20 +0000</pubDate>
+<description>12月16日，晶泰科技（XtalPi Holdings Limited，2228.HK）宣布与韩国知名制药集团控股平台JW Holdings（096760.KS）达成五年战略合作。双方将携手推进晶泰科技AI驱动的自主实验室平台在韩国市场的本地化推广与商业化应用，覆盖生物医药、化工材料等多元研发场景。 根据合作协议，JW Holdings将作为晶泰科技在韩国的</description>
+<category>industry_event</category>
+<source>xtalpi</source>
+</item>
+<item>
+<title>Airfield 获2.85亿美元融资并由 Chip Baird 掌舵</title>
+<link>https://endpoints.news/airfield-launches-with-285m-a-tslpxil-33-bispecific-from-china-and-chip-baird-at-the-helm</link>
+<guid isPermaLink="true">https://endpoints.news/airfield-launches-with-285m-a-tslpxil-33-bispecific-from-china-and-chip-baird-at-the-helm</guid>
+<pubDate>Thu, 17 Dec 2026 12:00:46 +0000</pubDate>
+<description>Airfield 拥有一款来自中国的 TSLP×IL-33 双特异性抗体。Poplar Therapeutics 在追加A轮融资后不到一年关闭，多名原高管在新公司重聚。</description>
+<category>industry_event</category>
+<source>endpoints</source>
+</item>
+<item>
+<title>获J&amp;J支持，Airfield携2.85亿美元及中国肺病药物创立</title>
+<link>https://www.biopharmadive.com/news/airfield-bio-copd-drug-china-il33-tslp/886150</link>
+<guid isPermaLink="true">https://www.biopharmadive.com/news/airfield-bio-copd-drug-china-il33-tslp/886150</guid>
+<pubDate>Thu, 17 Dec 2026 16:04:00 +0000</pubDate>
+<description>凭借今年规模较大的风险投资融资之一，该公司加入众多生物技术公司的行列，竞相寻找更好的慢阻肺治疗方案。</description>
+<category>industry_event</category>
+<source>biopharmadive</source>
 </item>
 </channel>
 </rss>

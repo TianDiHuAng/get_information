@@ -5,16 +5,16 @@
 <link>http://10.4.2.231:8124/</link>
 <description>按结构化分类过滤：research_paper</description>
 <language>zh-CN</language>
-<lastBuildDate>Thu, 17 Dec 2026 03:42:33 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 07:25:20 +0000</lastBuildDate>
 <atom:link href="http://10.4.2.231:8124/feed/category/research_paper.xml" rel="self" type="application/rss+xml"/>
 <item>
-<title>4.3 万个 Agent 同时开工：Anthropic 用八个月内部数据，给出“智能体规模化”第一份定量答案</title>
-<link>https://www.infoq.cn/article/INmb8ZohQKDDrtoMf9Bk</link>
-<guid isPermaLink="true">https://www.infoq.cn/article/INmb8ZohQKDDrtoMf9Bk</guid>
-<pubDate>Thu, 17 Dec 2026 10:10:02 +0000</pubDate>
-<description>点击查看原文&gt;</description>
+<title>告别试错：迈向可靠的全模态视频生成</title>
+<link>https://huggingface.co/papers/2612.25958</link>
+<guid isPermaLink="true">https://huggingface.co/papers/2612.25958</guid>
+<pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+<description>作者称，PixVerse-Omni 是首个原生生成 90 秒 2K 视频的模型，以单一主干支持基于文本、图像等输入的生成和编辑。</description>
 <category>research_paper</category>
-<source>infoq_cn</source>
+<source>hf_papers</source>
 </item>
 </channel>
 </rss>
