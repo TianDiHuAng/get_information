@@ -156,13 +156,31 @@ def _saibodan_deals(limit: int = 80) -> list[dict]:
     return items[:limit]
 
 
+_SD_CSS = """
+.sd-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));
+         gap:12px;margin:8px 0 6px}
+@media(max-width:640px){.sd-grid{grid-template-columns:1fr}}
+.sd-card{display:flex;flex-direction:column;gap:7px;background:var(--surface);
+         border:1px solid var(--line);border-radius:12px;padding:14px 16px;
+         box-shadow:var(--shadow-card);transition:border-color .15s,transform .15s}
+.sd-card:hover{border-color:var(--accent);transform:translateY(-1px)}
+.sd-tag{align-self:flex-start;font-size:11px;font-weight:600;padding:1px 9px;
+        border-radius:999px;background:var(--accent-soft);color:var(--accent)}
+.sd-card a{font-weight:650;color:var(--ink);text-decoration:none;font-size:14px;line-height:1.5}
+.sd-card a:hover{color:var(--accent)}
+.sd-desc{font-size:12px;color:var(--ink-3);line-height:1.55}
+"""
+
+
 def _sd_card(d: dict) -> str:
-    tag = f'<span class="ob-badge">{theme.esc(d.get("tag") or "")}</span>' if d.get("tag") else ""
-    desc = f'<div class="muted small" style="margin-top:4px">{theme.esc(d.get("desc") or "")}</div>' if d.get("desc") else ""
-    return ('<li class="slot"><article class="cardrow"><header class="hd"><span class="src">'
-            f'<span>赛博鸡蛋</span>{tag}</span></header>'
-            f'<h3><a href="{theme.esc(d.get("url") or "")}" target="_blank" rel="noopener">'
-            f'{theme.esc(d.get("title") or "")}</a></h3>{desc}</article></li>')
+    tag = f'<span class="sd-tag">{theme.esc(d.get("tag") or "")}</span>' if d.get("tag") else ""
+    desc = f'<div class="sd-desc">{theme.esc(d.get("desc") or "")}</div>' if d.get("desc") else ""
+    _st = ("flex:1 1 240px;min-width:200px;display:flex;flex-direction:column;gap:7px;background:#fff;"
+           "border:1px solid #e2ddd2;border-radius:12px;padding:14px 16px")
+    return (f'<div class="sd-card" style="{_st}">{tag}'
+            f'<a style="font-weight:650;color:#1b1a17;text-decoration:none;font-size:14px;line-height:1.5" '
+            f'href="{theme.esc(d.get("url") or "")}" target="_blank" rel="noopener">'
+            f'{theme.esc(d.get("title") or "")}</a>{desc}</div>')
 
 
 def build(root: Path, payload: dict[str, Any] | None = None,
@@ -196,7 +214,7 @@ def build(root: Path, payload: dict[str, Any] | None = None,
             '<h2 class="ob-sec" id="ob-saibodan"><span>赛博鸡蛋 · 福利榜</span>'
             f'<span class="n">{len(_sbd)} 条</span>'
             '<span class="hint">来自 saibodan.com/rank（每日核对）</span></h2>'
-            f'<ol class="feed">{cards}</ol>')
+            f'<div class="sd-grid" style="width:100%;display:flex;flex-wrap:wrap;gap:12px;margin:8px 0">{cards}</div>')
 
     if not blocks:
         blocks.append('<p class="muted">近两周没有羊毛线索。跑一次 <code>python run.py</code> 看看。</p>')
@@ -206,7 +224,7 @@ def build(root: Path, payload: dict[str, Any] | None = None,
             f'<div class="ob-summary">{summary}</div>' + "".join(blocks)
             + '<p class="muted small">分类由关键词规则判定（顺序：抽奖 &gt; 推广 &gt; 试用 &gt; '
               '有条件 &gt; 白嫖），只做粗分，领取前请以原文条件为准。</p>')
-    doc = theme.page("Token 羊毛", body, active=HREF, extra_css=CSS)
+    doc = theme.page("Token 羊毛", body, active=HREF, extra_css=CSS + _SD_CSS)
     root.mkdir(parents=True, exist_ok=True)
     (root / "free-tokens.html").write_text(doc, encoding="utf-8")
     return {"file": str(root / "free-tokens.html"), "items": len(rows), "obtain": tally}
