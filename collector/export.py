@@ -449,7 +449,12 @@ def _ensure_icons(site_root: Path) -> list[str]:
 
     以前 apple-touch-icon 指向 1200×630 的分享图 —— 手机上会被裁成方块。
     这里从品牌色画一张真正的方图，不依赖外部素材。
+
+    两个站用不同图标：AI 站是青色「Z」，AIDD 站是翡翠绿「AIDD」，
+    这样浏览器标签页/收藏里能一眼区分。
     """
+    import os
+
     written = []
     targets = {"icon-512.png": 512, "icon-192.png": 192, "apple-icon.png": 180}
     need = [n for n in targets if not (site_root / n).exists()]
@@ -460,15 +465,29 @@ def _ensure_icons(site_root: Path) -> list[str]:
 
         from . import share, theme
 
+        # 判断是不是 AIDD 站：环境变量 RADAR_PACK 或目录名带 aidd
+        is_aidd = (os.environ.get("RADAR_PACK", "").strip().lower() == "aidd"
+                   or "aidd" in site_root.name.lower())
+        if is_aidd:
+            bg, mark, ratio = (14, 124, 102), "AIDD", 0.30   # 翡翠绿 + AIDD
+        else:
+            bg, mark, ratio = (23, 107, 117), "Z", 0.62      # 青色 + Z
+
         for name, size in targets.items():
             if name not in need:
                 continue
-            img = Image.new("RGB", (size, size), (23, 107, 117))
+            img = Image.new("RGB", (size, size), bg)
             draw = ImageDraw.Draw(img)
-            fonts = share._font_chain(int(size * 0.62), bold=True)
+            fonts = share._font_chain(int(size * ratio), bold=True)
             if fonts:
-                share.draw_text(draw, (int(size * 0.30), int(size * 0.20)), "Z",
-                                fonts, (255, 255, 255))
+                try:
+                    bbox = draw.textbbox((0, 0), mark, font=fonts[0])
+                    tw, th = bbox[2] - bbox[0], bbox[3] - bbox[1]
+                    xy = ((size - tw) // 2 - bbox[0], (size - th) // 2 - bbox[1])
+                    draw.text(xy, mark, font=fonts[0], fill=(255, 255, 255))
+                except Exception:
+                    share.draw_text(draw, (int(size * 0.30), int(size * 0.20)), mark,
+                                    fonts, (255, 255, 255))
             img.save(site_root / name, optimize=True)
             written.append(name)
         if need:

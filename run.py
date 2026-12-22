@@ -46,6 +46,10 @@ _PACK = (os.environ.get("RADAR_PACK") or "").strip()
 # 没显式指定站点目录时：有行业包就写 site/<包名>/，没有就写 site/。
 # 这样 AIDD 这类附加站不会覆盖根站。
 SITE_DIR = ROOT / (os.environ.get("RADAR_SITE") or (f"site/{_PACK}" if _PACK else "site"))
+if _PACK:
+    # 附加站（如 aidd）用 /aidd 前缀渲染：链接、logo、切换器都会正确指向子站
+    from collector import theme as _theme
+    _theme.set_base("/" + _PACK)
 
 
 def _stage(name: str, day: str):

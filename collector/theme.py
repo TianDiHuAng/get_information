@@ -509,14 +509,18 @@ def nav_html(active: str = "/") -> str:
             f'{icon("grid", 14)} GitHub 开源</a>'
             '<button class="themebtn" type="button" id="themebtn">◐ 跟随系统</button>'
             '</div>')
+    import os as _os
+    # AIDD 站用 AIDD 版 logo：既认 base 前缀，也认 RADAR_PACK（run.py 渲染时 base 为空）
+    is_aidd = ("aidd" in _BASE.lower()
+               or _os.environ.get("RADAR_PACK", "").strip().lower() == "aidd")
     brand = ('<a class="brand" href="@@ROOT@@{base}/" aria-label="{name} 首页">'
              '<img class="brand-mark" src="@@ROOT@@/logo-mark.png" alt="{name}">'
              '<img class="brand-full brand-light" src="@@ROOT@@{text}" alt="{name}">'
              '<img class="brand-full brand-dark" src="@@ROOT@@{text_dark}" alt="{name}">'
              '</a>').format(base=_BASE, name=esc(BRAND),
-                            text="/logo-text-aidd.png" if "aidd" in _BASE.lower()
+                            text="/logo-text-aidd.png" if is_aidd
                             else "/logo-text.png",
-                            text_dark="/logo-text-aidd-dark.png" if "aidd" in _BASE.lower()
+                            text_dark="/logo-text-aidd-dark.png" if is_aidd
                             else "/logo-text-dark.png")
     sw = (f'<div class="switcher">'
           f'<a class="{"on" if not _BASE else ""}" href="@@ROOT@@/">AI</a>'
