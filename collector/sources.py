@@ -231,21 +231,29 @@ def rss_source(url: str, source: str, layer: str = "broad", limit: int = 12, lan
 
 
 def smolai(limit: int = 4) -> list[Item]:
-    """smol.ai 的 AINews：每天一篇长文汇总。RSS 已停更，改解析首页卡片。"""
-    soup = BeautifulSoup(get_text("https://news.smol.ai/", timeout=40), "html.parser")
+    """smol.ai 的 AINews：每天一篇长文汇总。
+
+    2026-12 起页面结构改为 <article class="news-issue"> + <h2 a> + <time>；
+    它的 RSS 停在 2026-09 已废弃，所以仍解析首页，只是选择器随之更新。
+    """
+    try:
+        soup = BeautifulSoup(get_text("https://news.smol.ai/", timeout=40), "html.parser")
+    except Exception as e:
+        print(f"  [smolai] 拉取失败: {type(e).__name__}: {str(e)[:50]}")
+        return []
     items: list[Item] = []
-    for card in soup.select("article.post-card")[:limit]:
-        a = card.select_one("h3 a") or card.select_one('a[href^="/p/"]')
+    for card in soup.select("article")[:limit]:
+        a = card.select_one("h2 a") or card.select_one('a[href^="/p/"]')
         if not (a and a.get("href") and a.get_text(strip=True)):
             continue
         href = a["href"]
-        # news.smol.ai 是镜像，/p/ 详情页 404；正文在 latent.space，slug 相同
+        # news.smol.ai 的 /p/ 详情页 404，正文在 latent.space，slug 相同
         url = href.replace("https://news.smol.ai", "https://www.latent.space")
         if url.startswith("/"):
             url = "https://www.latent.space" + url
         published = ""
         t = card.select_one("time[datetime]")
-        if t:
+        if t and t.get("datetime"):
             try:
                 published = _iso(datetime.fromisoformat(t["datetime"].replace("Z", "+00:00")))
             except Exception:
@@ -260,19 +268,6 @@ def smolai(limit: int = 4) -> list[Item]:
                 lang="en",
             )
         )
-
-    # 卡片没有摘要，抓详情页 og:description 补上（失败不影响）
-    for it in items:
-        try:
-            page = get_text(it.url, timeout=25)
-            m = re.search(
-                r'<meta[^>]+(?:name|property)="(?:description|og:description)"[^>]+content="([^"]{20,400})"',
-                page,
-            )
-            if m:
-                it.summary = _clean(m.group(1))[:200]
-        except Exception:
-            pass
     return items
 
 

@@ -285,3 +285,19 @@ GET https://inbrief.info/api/feed/?hours=24&lang=zh&limit=50[&api_key=...]
   的 `/2/profile/{handle}/statuses`，账号名单在 `config/bsky.yaml`（实测 5 个
   AI 账号：simonwillison.net / karpathy / andrewng / emollick / natolambert）。
 - 若要更强的 X 能力，只能自建 FxEmbed 实例（它有 deployment 文档），成本较高，暂不做。
+
+---
+
+## 八、7 个 AI 资讯/榜单源核对 —— 2026-12-22
+
+| # | 源 | 状态 | 说明 |
+|---|---|---|---|
+| 1 | AI News (smol.ai) | 已修复 | 页面结构改为 article.news-issue + h2 a + time；其 RSS 停在 2026-09 已废弃，故解析首页新结构，现取到 12-22 最新 |
+| 2 | The Batch | 在跑 | deeplearning.ai 列表页解析，4 条 |
+| 3 | HF Papers | 在跑 | huggingface daily papers，8 条 |
+| 4 | alphaXiv | 未接入 | 站点可达但是 SPA(JS 渲染)，仅提供 MCP Server(/docs/mcp)；无简单 REST，直连/代理均 SSL 失败，暂不做 |
+| 5 | arXiv | 在跑 | cs.AI/CL RSS，12 条 |
+| 6 | LMArena | 已接入(榜单) | 读 HF 数据集 lmarena-ai/leaderboard-dataset，10 模型，日期 2026-12-20 |
+| 7 | Artificial Analysis | 待 key | 官方免费 API api/v2/language/models/free 需 x-api-key(artificialanalysis.ai 免费注册)；填 config/aa.yaml 即用 |
+
+smol.ai 的坑：它同时有 RSS 和网页，但 RSS 是旧的(停在 9 月)，网页才有最新——别被 RSS 骗了。
