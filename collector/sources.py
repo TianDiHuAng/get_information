@@ -748,6 +748,7 @@ REGISTRY: list[dict] = [
     {"id": "xfeedai", "name": "XFeed AI 创作者", "layer": "rank", "access": "直连", "status": "ok", "enabled": True},
     {"id": "hackernews", "name": "Hacker News", "layer": "rank", "access": "直连", "status": "ok", "enabled": True},
     {"id": "inbrief", "name": "InBrief 长话短说", "layer": "rank", "access": "API", "status": "ok", "enabled": True},
+    {"id": "bsky", "name": "Bluesky 社媒", "layer": "social", "access": "API", "status": "ok", "enabled": True},
     {"id": "github", "name": "GitHub 新项目", "layer": "rank", "access": "直连", "status": "ok", "enabled": True},
     {"id": "bilibili", "name": "B站科技区", "layer": "rank", "access": "直连", "status": "ok", "enabled": True},
     {"id": "toutiao", "name": "头条热榜", "layer": "rank", "access": "直连", "status": "ok", "enabled": True},
@@ -934,6 +935,10 @@ def build_fetchers() -> list[tuple[str, callable]]:
             from . import inbrief as _ib
 
             fetchers.append((sid, (lambda: _ib.fetch(hours=24, lang="zh", limit=50))))
+        elif sid == "bsky":
+            from . import bsky as _bs
+
+            fetchers.append((sid, _bs.fetch))
         elif sid == "github":
             fetchers.append((sid, github_trending))
         elif sid == "bilibili":

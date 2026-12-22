@@ -258,3 +258,30 @@ GET https://inbrief.info/api/feed/?hours=24&lang=zh&limit=50[&api_key=...]
 
 6 条（tier=guest，分类 news/discussion/opensource），每条带
 `importance_score`（100/99/91/89…）与中文摘要。
+
+---
+
+## 七、FxEmbed（api.fxtwitter.com / api.fxbsky.app）—— 2026-12-22
+
+**来源**：`https://docs.fxembed.com/api/introduction/`。要点：**FxEmbed 就是本项目
+一直在用的 `api.fxtwitter.com`**，不是新源——这份文档解释了它现在哪些能用、哪些不能用。
+
+### 实测（2026-12-22）
+
+| 端点 | 结果 |
+|---|---|
+| X `/2/profile/{h}/statuses`（用户时间线） | **500 / 404，普遍坏**（原 X 源全挂的根因） |
+| X `/2/search`（关键词搜索） | **官方标记 unavailable**（近期 503 的来源） |
+| X `/2/trends` | 200，但返回 0 条 |
+| Bluesky `/2/profile/{h}/statuses` | **200，可稳定取到近期帖子** ✅ |
+| Bluesky `/2/profile/{h}` | 200 ✅ |
+| Bluesky `/2/trends` | 200，20 条（含 AI 话题） |
+| Bluesky `/2/search` | 500 |
+
+### 结论与做法
+
+- **X 用户时间线坏了**（上游 500/404），搜索官方停了 → X 源目前只能靠 Apify 兜底。
+- **Bluesky API 是好的** → 新增 `collector/bsky.py`，走 `api.fxbsky.app`
+  的 `/2/profile/{handle}/statuses`，账号名单在 `config/bsky.yaml`（实测 5 个
+  AI 账号：simonwillison.net / karpathy / andrewng / emollick / natolambert）。
+- 若要更强的 X 能力，只能自建 FxEmbed 实例（它有 deployment 文档），成本较高，暂不做。

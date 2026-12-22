@@ -1,0 +1,23 @@
+# Bluesky 社媒源（走 FxEmbed 的 api.fxbsky.app，公开只读）
+#
+# 背景：原 X 源走 api.fxtwitter.com 的用户时间线，2026-12 上游普遍 500/404
+# 且搜索被官方标为 unavailable；同一家 FxEmbed 的 Bluesky API 仍稳定可用，
+# 因此把社媒这条线补到 Bluesky。
+#
+# users：下面的账号都实测能取到近期帖子（2026-12 验证）。加号直接追加即可，
+#        格式是 Bluesky handle（不带 @）。取不到的新号会被跳过，不影响其它号。
+
+enabled: true
+
+users:
+  - simonwillison.net
+  - karpathy.bsky.social
+  - andrewng.bsky.social
+  - emollick.bsky.social
+  - natolambert.bsky.social
+
+per_user: 8          # 每个账号最多取几条（已按点赞门槛与时间窗过滤）
+min_likes: 5         # 点赞低于它的丢弃（过滤自言自语）
+min_chars: 20        # 去链接后正文少于这么多字丢弃
+window_hours: 72     # 只看近 N 小时
+use_proxy: false     # api.fxbsky.app 直连可用；如需代理改 true
