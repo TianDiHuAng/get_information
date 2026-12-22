@@ -5,115 +5,115 @@
 <link>http://10.4.2.231:8124/</link>
 <description>每天一份 AI 情报日报：五轴评分、事件聚簇、规则编排。</description>
 <language>zh-CN</language>
-<lastBuildDate>Tue, 22 Dec 2026 07:34:57 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 08:41:03 +0000</lastBuildDate>
 <atom:link href="http://10.4.2.231:8124/feed.xml" rel="self" type="application/rss+xml"/>
 <item>
-<title>STAT+：FDA批准Novo Nordisk新一代减重疗法（2 篇报道）</title>
-<link>https://www.statnews.com/2026/12/17/fda-approves-cagrisema-weight-loss-treatment-glemway</link>
-<guid isPermaLink="true">https://www.statnews.com/2026/12/17/fda-approves-cagrisema-weight-loss-treatment-glemway</guid>
-<pubDate>Thu, 17 Dec 2026 22:22:42 +0000</pubDate>
-<description>Novo Nordisk的新一代减重疗法获FDA批准，成为首款靶向淀粉样蛋白激素的获批肥胖症药物。</description>
+<title>GSK暂停关键ADC试验招募，调查败血症风险</title>
+<link>https://endpoints.news/gsk-stops-new-enrollment-of-key-adc-to-probe-sepsis-concern</link>
+<guid isPermaLink="true">https://endpoints.news/gsk-stops-new-enrollment-of-key-adc-to-probe-sepsis-concern</guid>
+<pubDate>Mon, 21 Dec 2026 19:19:34 +0000</pubDate>
+<description>GSK暂停其从Hansoh获许可的抗体偶联药物所有试验的新受试者招募，并调查致死性败血症病例相关的安全问题。</description>
 <category>industry_event</category>
-<source>stat</source>
+<source>endpoints</source>
 </item>
 <item>
-<title>STAT+：Merck与Moderna的mRNA癌症疫苗显现膀胱癌疗效（3 篇报道）</title>
-<link>https://www.statnews.com/2026/12/17/mrna-cancer-vaccine-shows-efficacy-in-bladder-cancer-merck-moderna</link>
-<guid isPermaLink="true">https://www.statnews.com/2026/12/17/mrna-cancer-vaccine-shows-efficacy-in-bladder-cancer-merck-moderna</guid>
-<pubDate>Thu, 17 Dec 2026 11:45:00 +0000</pubDate>
-<description>Merck和Moderna表示，这款曾在黑色素瘤三期试验中取得强劲结果的mRNA癌症疫苗，在一种膀胱癌中也显示出初步疗效。</description>
+<title>NIH启动首项面向年轻人的长新冠药物试验</title>
+<link>https://www.statnews.com/2026/12/21/nih-long-covid-clinical-trial-new-treatment-naltrexone</link>
+<guid isPermaLink="true">https://www.statnews.com/2026/12/21/nih-long-covid-clinical-trial-new-treatment-naltrexone</guid>
+<pubDate>Mon, 21 Dec 2026 17:53:08 +0000</pubDate>
+<description>长新冠患者多年来呼吁开展更多临床试验。这项试验将评估一种成瘾治疗药物能否减轻炎症，进而缓解疲劳。</description>
 <category>research_paper</category>
 <source>stat</source>
 </item>
 <item>
-<title>CHMP支持批准Moderna流感疫苗</title>
-<link>https://pharmatimes.com/news/chmp-backs-moderna-flu-vaccine-approval</link>
-<guid isPermaLink="true">https://pharmatimes.com/news/chmp-backs-moderna-flu-vaccine-approval</guid>
-<pubDate>Thu, 17 Dec 2026 11:55:44 +0000</pubDate>
-<description>首款mRNA流感疫苗获积极意见。</description>
-<category>industry_event</category>
-<source>pharmatimes</source>
-</item>
-<item>
-<title>REFLEX支持靶向mRNA捕获与大规模细胞状态分析</title>
-<link>https://www.nature.com/articles/s41592-026-03331-3</link>
-<guid isPermaLink="true">https://www.nature.com/articles/s41592-026-03331-3</guid>
-<pubDate>Thu, 17 Dec 2026 00:00:00 +0800</pubDate>
+<title>基于智能体AI的脑空间分子基础模型</title>
+<link>https://www.nature.com/articles/s41592-026-03322-4</link>
+<guid isPermaLink="true">https://www.nature.com/articles/s41592-026-03322-4</guid>
+<pubDate>Mon, 21 Dec 2026 00:00:00 +0800</pubDate>
 <description></description>
 <category>research_paper</category>
 <source>nature_methods</source>
 </item>
 <item>
-<title>Perceptive Advisors 募集19亿美元助力药物上市</title>
-<link>https://endpoints.news/perceptive-advisors-builds-1-9b-credit-fund-to-help-bring-drugs-to-market</link>
-<guid isPermaLink="true">https://endpoints.news/perceptive-advisors-builds-1-9b-credit-fund-to-help-bring-drugs-to-market</guid>
-<pubDate>Thu, 17 Dec 2026 12:00:03 +0000</pubDate>
-<description>Perceptive Advisors 的第五只信贷机会基金募得19亿美元，超过目标4亿美元。</description>
+<title>动脉粥样硬化性心血管病与妊娠期糖尿病的共同遗传架构</title>
+<link>https://www.nature.com/articles/s41525-026-00646-0</link>
+<guid isPermaLink="true">https://www.nature.com/articles/s41525-026-00646-0</guid>
+<pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+<description>研究探讨了动脉粥样硬化性心血管病与妊娠期糖尿病共有的遗传基础。</description>
+<category>research_paper</category>
+<source>nature_compbio</source>
+</item>
+<item>
+<title>STAT+：FDA担忧Praxis试验存在偏倚</title>
+<link>https://www.statnews.com/2026/12/21/biotech-news-fda-raises-concerns-about-praxis-trial-bias</link>
+<guid isPermaLink="true">https://www.statnews.com/2026/12/21/biotech-news-fda-raises-concerns-about-praxis-trial-bias</guid>
+<pubDate>Mon, 21 Dec 2026 14:51:02 +0000</pubDate>
+<description>FDA拒绝批准Praxis Precision Medicines的癫痫疗法，并公开了说明拒批理由的完整回复函。</description>
 <category>industry_event</category>
+<source>stat</source>
+</item>
+<item>
+<title>Novartis的ianalumab一线治疗免疫性血液病试验失败</title>
+<link>https://endpoints.news/novartis-ianalumab-fails-as-frontline-therapy-for-immune-blood-disorder</link>
+<guid isPermaLink="true">https://endpoints.news/novartis-ianalumab-fails-as-frontline-therapy-for-immune-blood-disorder</guid>
+<pubDate>Mon, 21 Dec 2026 12:09:55 +0000</pubDate>
+<description>Novartis周一表示，其抗体药物ianalumab在原发性免疫性血小板减少症患者中的三期试验未获成功。</description>
+<category>research_paper</category>
 <source>endpoints</source>
 </item>
 <item>
-<title>晶泰科技与韩国头部药企 JW 达成战略合作，加速 AI 自主实验室全球商业化（2 篇报道）</title>
-<link>https://www.xtalpi.com/xtalpi-jwholdings-strategic-cooperation-202612</link>
-<guid isPermaLink="true">https://www.xtalpi.com/xtalpi-jwholdings-strategic-cooperation-202612</guid>
-<pubDate>Wed, 16 Dec 2026 02:30:20 +0000</pubDate>
-<description>12月16日，晶泰科技（XtalPi Holdings Limited，2228.HK）宣布与韩国知名制药集团控股平台JW Holdings（096760.KS）达成五年战略合作。双方将携手推进晶泰科技AI驱动的自主实验室平台在韩国市场的本地化推广与商业化应用，覆盖生物医药、化工材料等多元研发场景。 根据合作协议，JW Holdings将作为晶泰科技在韩国的</description>
+<title>基底层角质形成细胞的转录表型与鳞状细胞癌免疫治疗应答相关</title>
+<link>https://www.nature.com/articles/s41698-026-01882-4</link>
+<guid isPermaLink="true">https://www.nature.com/articles/s41698-026-01882-4</guid>
+<pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+<description>研究发现，基底层角质形成细胞的转录表型与鳞状细胞癌的免疫治疗应答相关。</description>
+<category>research_paper</category>
+<source>nature_compbio</source>
+</item>
+<item>
+<title>新型PDE10抑制剂ADT-030对胰腺导管腺癌显示抗肿瘤活性</title>
+<link>https://www.nature.com/articles/s41392-026-03050-3</link>
+<guid isPermaLink="true">https://www.nature.com/articles/s41392-026-03050-3</guid>
+<pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+<description>研究报告，新型PDE10抑制剂ADT-030对胰腺导管腺癌表现出较强的抗肿瘤活性。</description>
+<category>research_paper</category>
+<source>nature_drugdisc_aidd</source>
+</item>
+<item>
+<title>本科生改造蛋白质以研究肺癌</title>
+<link>https://www.genengnews.com/topics/cancer/undergrad-researcher-engineers-proteins-to-study-lung-carcinoma</link>
+<guid isPermaLink="true">https://www.genengnews.com/topics/cancer/undergrad-researcher-engineers-proteins-to-study-lung-carcinoma</guid>
+<pubDate>Mon, 21 Dec 2026 16:29:51 +0000</pubDate>
+<description>斯坦福大学生物工程专业学生Brian Bahr Goldshtein从高中起便开展研究，通过改造SIRT7蛋白探索其与肺癌的关系。</description>
+<category>opinion_analysis</category>
+<source>gen</source>
+</item>
+<item>
+<title>GABA能信号维持免疫稳态并抵御真菌感染</title>
+<link>https://www.nature.com/articles/s41423-026-01517-5</link>
+<guid isPermaLink="true">https://www.nature.com/articles/s41423-026-01517-5</guid>
+<pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+<description>GABA能信号通过控制炎症损伤和促进Th17细胞分化，维持免疫稳态并抵御真菌感染。</description>
+<category>research_paper</category>
+<source>nature_drugdisc_aidd</source>
+</item>
+<item>
+<title>CordenPharma加入770万欧元法国联盟，加快mRNA疫苗研发</title>
+<link>https://www.manufacturingchemist.com/cordenpharma-joins-french-consortium-mrna-vaccine-far-m100</link>
+<guid isPermaLink="true">https://www.manufacturingchemist.com/cordenpharma-joins-french-consortium-mrna-vaccine-far-m100</guid>
+<pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
+<description>CordenPharma将为法国FAR-M100计划提供脂质设计、生产规模扩大和符合GMP要求的供应方面的专业支持。</description>
 <category>industry_event</category>
-<source>xtalpi</source>
+<source>manufacturingchemist</source>
 </item>
 <item>
-<title>Airfield 获2.85亿美元融资并由 Chip Baird 掌舵</title>
-<link>https://endpoints.news/airfield-launches-with-285m-a-tslpxil-33-bispecific-from-china-and-chip-baird-at-the-helm</link>
-<guid isPermaLink="true">https://endpoints.news/airfield-launches-with-285m-a-tslpxil-33-bispecific-from-china-and-chip-baird-at-the-helm</guid>
-<pubDate>Thu, 17 Dec 2026 12:00:46 +0000</pubDate>
-<description>Airfield 拥有一款来自中国的 TSLP×IL-33 双特异性抗体。Poplar Therapeutics 在追加A轮融资后不到一年关闭，多名原高管在新公司重聚。</description>
-<category>industry_event</category>
-<source>endpoints</source>
-</item>
-<item>
-<title>抑郁症试验结果超预期，Xenon股价反弹</title>
-<link>https://www.biopharmadive.com/news/xenon-azetukalner-depression-drug-data/886014</link>
-<guid isPermaLink="true">https://www.biopharmadive.com/news/xenon-azetukalner-depression-drug-data/886014</guid>
-<pubDate>Wed, 16 Dec 2026 16:50:00 +0000</pubDate>
-<description>该药物项目近期因安全性顾虑放缓，但后期试验疗效超出投资者预期，缓解了部分担忧。</description>
+<title>面向预测迁移和基因级解读的总体转录组基础建模</title>
+<link>https://pubmed.ncbi.nlm.nih.gov/43218852</link>
+<guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43218852</guid>
+<pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+<description>Pandora是面向总体RNA测序数据的自监督基础模型。转录组基础模型支持预测迁移，但其样本级表征往往难以在基因层面解读。</description>
 <category>research_paper</category>
-<source>biopharmadive</source>
-</item>
-<item>
-<title>PopFloor：单细胞扰动基准中有限样本Wasserstein偏差的折半诊断</title>
-<link>https://arxiv.org/abs/2612.25764</link>
-<guid isPermaLink="true">https://arxiv.org/abs/2612.25764</guid>
-<pubDate>Thu, 17 Dec 2026 05:00:00 +0000</pubDate>
-<description>单细胞扰动模型通过比较预测与实测的细胞群体来评估。研究关注直接估计Wasserstein距离时的有限样本偏差。</description>
-<category>research_paper</category>
-<source>arxiv_qbio</source>
-</item>
-<item>
-<title>获J&amp;J支持，Airfield携2.85亿美元及中国肺病药物创立</title>
-<link>https://www.biopharmadive.com/news/airfield-bio-copd-drug-china-il33-tslp/886150</link>
-<guid isPermaLink="true">https://www.biopharmadive.com/news/airfield-bio-copd-drug-china-il33-tslp/886150</guid>
-<pubDate>Thu, 17 Dec 2026 16:04:00 +0000</pubDate>
-<description>凭借今年规模较大的风险投资融资之一，该公司加入众多生物技术公司的行列，竞相寻找更好的慢阻肺治疗方案。</description>
-<category>industry_event</category>
-<source>biopharmadive</source>
-</item>
-<item>
-<title>Rawk：通过代谢反应网络随机游走进行代谢通路局部富集分析</title>
-<link>https://journals.plos.org/ploscompbiol/article/asset?id=10.1371%2Fjournal.pcbi.1014973.XML</link>
-<guid isPermaLink="true">https://journals.plos.org/ploscompbiol/article/asset?id=10.1371%2Fjournal.pcbi.1014973.XML</guid>
-<pubDate>Thu, 17 Dec 2026 14:00:00 +0000</pubDate>
-<description>Rawk利用代谢反应网络中的随机游走，分析代谢通路的局部富集情况。</description>
-<category>research_paper</category>
-<source>plos_compbiol</source>
-</item>
-<item>
-<title>Skuld：融合基因组和蛋白质证据的原核基因识别工具</title>
-<link>https://arxiv.org/abs/2612.25540</link>
-<guid isPermaLink="true">https://arxiv.org/abs/2612.25540</guid>
-<pubDate>Thu, 17 Dec 2026 05:00:00 +0000</pubDate>
-<description>Skuld是开源原核基因识别工具及可扩展框架，综合利用基因组、蛋白质谱型和蛋白质语言模型提供的证据。</description>
-<category>research_paper</category>
-<source>arxiv_qbio</source>
+<source>pubmed_aidd_llm</source>
 </item>
 </channel>
 </rss>

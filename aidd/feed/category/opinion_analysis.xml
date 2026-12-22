@@ -5,16 +5,16 @@
 <link>http://10.4.2.231:8124/</link>
 <description>按结构化分类过滤：opinion_analysis</description>
 <language>zh-CN</language>
-<lastBuildDate>Mon, 14 Dec 2026 01:29:32 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 08:41:03 +0000</lastBuildDate>
 <atom:link href="http://10.4.2.231:8124/feed/category/opinion_analysis.xml" rel="self" type="application/rss+xml"/>
 <item>
-<title>“零人药企”要来了？前微软研究员预言：AI实验室或成新一代制药巨头 - 财联社</title>
-<link>https://news.google.com/rss/articles/CBMiSEFVX3lxTE93NTlyeUJ0ejJJZXFud2hLSEF5Vk10djdnUlU3NUZ3Z1F5LUd6WjdwRzRpakxUYXJFdkVHdlMwUEJ2S1hGUUlETg?oc=5</link>
-<guid isPermaLink="true">https://news.google.com/rss/articles/CBMiSEFVX3lxTE93NTlyeUJ0ejJJZXFud2hLSEF5Vk10djdnUlU3NUZ3Z1F5LUd6WjdwRzRpakxUYXJFdkVHdlMwUEJ2S1hGUUlETg?oc=5</guid>
-<pubDate>Sun, 13 Dec 2026 05:14:00 +0000</pubDate>
-<description>“零人药企”要来了？前微软研究员预言：AI实验室或成新一代制药巨头 财联社</description>
+<title>本科生改造蛋白质以研究肺癌</title>
+<link>https://www.genengnews.com/topics/cancer/undergrad-researcher-engineers-proteins-to-study-lung-carcinoma</link>
+<guid isPermaLink="true">https://www.genengnews.com/topics/cancer/undergrad-researcher-engineers-proteins-to-study-lung-carcinoma</guid>
+<pubDate>Mon, 21 Dec 2026 16:29:51 +0000</pubDate>
+<description>斯坦福大学生物工程专业学生Brian Bahr Goldshtein从高中起便开展研究，通过改造SIRT7蛋白探索其与肺癌的关系。</description>
 <category>opinion_analysis</category>
-<source>gn_aidd_rd</source>
+<source>gen</source>
 </item>
 </channel>
 </rss>
