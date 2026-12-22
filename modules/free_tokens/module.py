@@ -12,7 +12,12 @@ from __future__ import annotations
 from pathlib import Path
 from typing import Any
 
+import json
+import time
+from datetime import datetime
+
 from collector import evidence, obtain, store, theme
+from collector.net import get_text
 
 NAME = "free_tokens"
 TITLE = "Token 羊毛"
@@ -54,7 +59,7 @@ def _collect(day: str, days: int) -> list[dict[str, Any]]:
         except Exception:
             batch = []
         for it in batch:
-            if not (it.get("source") in ("deals", "openrouter_free", "deepflood") or it.get("deal")):
+            if not (it.get("source") in ("deals", "openrouter_free", "deepflood", "saibodan", "zichuanlan") or it.get("deal")):
                 continue
             # 证据校验：deals 源也会发新闻（财报/期货/政策），
             # 没有价格或领取证据的一律不算羊毛。
@@ -95,6 +100,71 @@ def _card(it: dict[str, Any]) -> str:
         + "</article></li>")
 
 
+
+
+# ---- 赛博鸡蛋排行榜：RSS 每天只 1 条摘要，这里直接抓排行榜拿全量福利 ----
+_SBD_CACHE = Path(__file__).parent.parent.parent / "data" / "saibodan_deals.json"
+_SBD_TTL = 6 * 3600
+
+
+def _saibodan_deals(limit: int = 80) -> list[dict]:
+    """抓 saibodan.com/rank/ 的福利条目（免费/额度/试用类），带 6 小时缓存。"""
+    import re as _re
+    now = time.time()
+    try:
+        if _SBD_CACHE.exists():
+            cached = json.loads(_SBD_CACHE.read_text(encoding="utf-8"))
+            if now - float(cached.get("ts") or 0) < _SBD_TTL and cached.get("items"):
+                return cached["items"][:limit]
+    except Exception:
+        pass
+    try:
+        html = get_text("https://saibodan.com/rank/", timeout=30)
+    except Exception:
+        # 网络失败：退回旧缓存（若有）
+        try:
+            return json.loads(_SBD_CACHE.read_text(encoding="utf-8")).get("items", [])[:limit]
+        except Exception:
+            return []
+    items, seen = [], set()
+    for m in _re.finditer(r'<a class="rank-row[^"]*"[^>]*href="([^"]+/deals/[^"]+)"[^>]*>(.*?)</a>', html, _re.S):
+        url, body = m.group(1), m.group(2)
+        if url in seen:
+            continue
+        name = _re.search(r'class="rr-name">(.*?)</span>', body, _re.S)
+        val = _re.search(r'class="rr-val">(.*?)</span>', body, _re.S)
+        tag = _re.search(r'class="rr-tag">(.*?)</span>', body, _re.S)
+        title = _re.sub(r"<[^>]+>", "", name.group(1)).strip() if name else ""
+        if not title:
+            continue
+        desc = _re.sub(r"<[^>]+>", "", val.group(1)).strip() if val else ""
+        tagtxt = _re.sub(r"<[^>]+>", "", tag.group(1)).strip() if tag else ""
+        # 只留免费/额度/试用类，去掉付费
+        blob = title + tagtxt + desc
+        if ("付费" in tagtxt or "需付费" in tagtxt) and "免费" not in blob:
+            continue
+        if not any(k in blob for k in ("免费", "额度", "试用", "白拿", "白嫖", "0元", "零元", "送", "领")):
+            continue
+        seen.add(url)
+        items.append({"title": title, "url": url, "desc": desc, "tag": tagtxt})
+    if items:
+        try:
+            _SBD_CACHE.parent.mkdir(exist_ok=True)
+            _SBD_CACHE.write_text(json.dumps({"ts": now, "items": items}, ensure_ascii=False), encoding="utf-8")
+        except Exception:
+            pass
+    return items[:limit]
+
+
+def _sd_card(d: dict) -> str:
+    tag = f'<span class="ob-badge">{theme.esc(d.get("tag") or "")}</span>' if d.get("tag") else ""
+    desc = f'<div class="muted small" style="margin-top:4px">{theme.esc(d.get("desc") or "")}</div>' if d.get("desc") else ""
+    return ('<li class="slot"><article class="cardrow"><header class="hd"><span class="src">'
+            f'<span>赛博鸡蛋</span>{tag}</span></header>'
+            f'<h3><a href="{theme.esc(d.get("url") or "")}" target="_blank" rel="noopener">'
+            f'{theme.esc(d.get("title") or "")}</a></h3>{desc}</article></li>')
+
+
 def build(root: Path, payload: dict[str, Any] | None = None,
           day: str | None = None, days: int = 14) -> dict[str, Any]:
     day = store.content_day(day)
@@ -116,6 +186,16 @@ def build(root: Path, payload: dict[str, Any] | None = None,
             f'<h2 class="ob-sec" id="ob-{k}"><span>{theme.esc(obtain.label(k))}</span>'
             f'<span class="n">{len(group)} 条</span>'
             f'<span class="hint">{theme.esc(obtain.hint(k))}</span></h2>'
+            f'<ol class="feed">{cards}</ol>')
+
+    # 赛博鸡蛋排行榜（实时抓，RSS 只有 1 条摘要）
+    _sbd = _saibodan_deals(80)
+    if _sbd:
+        cards = "".join(_sd_card(d) for d in _sbd)
+        blocks.append(
+            '<h2 class="ob-sec" id="ob-saibodan"><span>赛博鸡蛋 · 福利榜</span>'
+            f'<span class="n">{len(_sbd)} 条</span>'
+            '<span class="hint">来自 saibodan.com/rank（每日核对）</span></h2>'
             f'<ol class="feed">{cards}</ol>')
 
     if not blocks:
