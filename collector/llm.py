@@ -112,20 +112,29 @@ def ping(timeout: float = 5.0) -> tuple[bool, str]:
 
     不加这道检查的话，网关挂了整条链路会静默降级 —— 抓到的内容全评不上分，
     站点看起来"跑完了"其实是空的。
+
+    代理是间歇性的（偶尔 handshake timeout），所以这里重试几次再判死，
+    避免一次抖动就把整轮采集挡在门外。
     """
     cfg = settings()
     base = str(cfg.get("base_url") or "").rstrip("/")
     if not base:
         return False, "没有配置 base_url"
     url = base + "/models"
-    try:
-        r = _session().get(url, timeout=timeout,
-                           headers={"Authorization": f"Bearer {cfg.get('api_key') or ''}"})
-        if r.status_code < 500:
-            return True, f"{base} 可连通（HTTP {r.status_code}）"
-        return False, f"{base} 返回 HTTP {r.status_code}"
-    except Exception as e:
-        return False, f"{base} 连不上：{type(e).__name__}: {e}"
+    last = ""
+    for attempt in range(3):
+        try:
+            r = _session().get(url, timeout=timeout,
+                               headers={"Authorization": f"Bearer {cfg.get('api_key') or ''}"})
+            if r.status_code < 500:
+                return True, f"{base} 可连通（HTTP {r.status_code}）"
+            last = f"{base} 返回 HTTP {r.status_code}"
+        except Exception as e:
+            last = f"{base} 连不上：{type(e).__name__}: {e}"
+        if attempt < 2:
+            import time as _t
+            _t.sleep(3)
+    return False, last
 
 
 def available() -> bool:

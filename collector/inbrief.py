@@ -58,11 +58,21 @@ def fetch(hours: int = 24, lang: str = "zh", limit: int = 50,
     if api_key:
         params += f"&api_key={api_key}"
     url = API + params
+    # inbrief.info 直连偶发 SSL 断（Cloudflare），失败时自动改用本机代理重试一次
+    payload = None
     try:
         payload = get_json(url, use_proxy=use_proxy, timeout=25)
-    except Exception as e:  # 429 / 5xx / 网络问题都不阻断整轮
-        print(f"      [inbrief] 拉取失败: {type(e).__name__}: {str(e)[:80]}")
-        return []
+    except Exception as e1:
+        if not use_proxy:
+            try:
+                payload = get_json(url, use_proxy=True, timeout=25)
+            except Exception as e2:
+                print(f"      [inbrief] 拉取失败(直连+代理): "
+                      f"{type(e1).__name__} / {type(e2).__name__}")
+                return []
+        else:
+            print(f"      [inbrief] 拉取失败: {type(e1).__name__}: {str(e1)[:60]}")
+            return []
 
     if not isinstance(payload, dict) or payload.get("status") != "success":
         print(f"      [inbrief] 返回异常: {str(payload)[:120]}")
